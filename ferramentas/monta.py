@@ -544,7 +544,7 @@ def le(n):
     return {int(l.split(' ',1)[0],16):l.rstrip('\n').split(' ',1)[1] for l in open(f) if l.strip() and l[0]!='#'}
 REC={}
 def monta(saida):
-    D=bytearray(open(B0+'orig/DAT/DATA.BIN','rb').read())
+    D0=open(B0+'orig/DAT/DATA.BIN','rb').read();D=bytearray(D0)
     tam={}
     def grava(i,novo):
         a=W[i]&~0x7ff;fim=W[i+1]&~0x7ff;assert len(novo)<=fim-a,(i,len(novo),fim-a);D[a:a+len(novo)]=novo;D[a+len(novo):fim]=bytes(fim-a-len(novo))
@@ -552,6 +552,12 @@ def monta(saida):
     f=enc(motor(dec(raw(2))));print('motor',len(f),len(raw(2)));grava(2,f)
     import combate as C
     _,E_=codigo();_,F_=codigo2(E_);f=enc(C.aplica(COMB(),sys.modules[__name__],F_,*F_['titulos']));print('combate',len(f));grava(1045,f)
+    import monstros as Z
+    P=Z.nomes(B0);grava(Z.LIVRO,Z.livro(raw(Z.LIVRO),sys.modules[__name__],P))
+    import imagens as I
+    grava(0,I.tudo(0,bytes(D[W[0]&~0x7ff:W[1]&~0x7ff]),sys.modules[__name__])[0])
+    for i in I.ENT:grava(i,I.tudo(i,D0[W[i]&~0x7ff:W[i+1]&~0x7ff],sys.modules[__name__])[0])
+    for i in Z.LUTA:grava(i,Z.luta(D0[W[i]&~0x7ff:W[i+1]&~0x7ff],sys.modules[__name__],P))
     for n,(x,l) in enumerate(todos()):
         pt=le(n)
         if not pt:continue

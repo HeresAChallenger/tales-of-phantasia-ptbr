@@ -24,8 +24,8 @@ a.baixar{display:inline-block;background:var(--acao);color:var(--sobre);text-dec
 <body>
 <main>
 <h1>Tales of Phantasia (PS1) em português do Brasil</h1>
-<p><strong>Versão beta 2.</strong> A história inteira, os menus, os itens e as mensagens de combate estão em português.</p>
-<p class="suave">Os nomes dos monstros, quatro ícones do menu de combate e as vozes continuam em japonês. Isso é esperado e não precisa ser relatado.</p>
+<p><strong>Versão beta 3.</strong> A história, os menus, os itens, os combates, os monstros e os letreiros estão em português.</p>
+<p class="suave">As vozes continuam em japonês e a tela de título, em inglês, como no original. Isso é esperado e não precisa ser relatado.</p>
 <p class="suave">Tudo acontece no seu computador. Nada é enviado pela internet e a sua imagem original não é alterada: a página cria uma cópia traduzida.</p>
 <label class="escolha" id="zona"><strong>Escolha o arquivo .bin do jogo original japonês</strong>
 <input type="file" id="arq" multiple></label>
@@ -249,7 +249,7 @@ async function processa(f, avisa) {
   return { blob: new Blob(partes, { type: 'application/octet-stream' }), trocados };
 }
 /* ---------- tela ---------- */
-const $ = id => document.getElementById(id), NOME = 'Tales of Phantasia (PT-BR, beta 2)';
+const $ = id => document.getElementById(id), NOME = 'Tales of Phantasia (PT-BR, beta 3)';
 let urls = [];
 function link(blob, nome, rotulo) {
   const a = document.createElement('a'); a.className = 'baixar'; a.download = nome; a.href = URL.createObjectURL(blob); a.textContent = rotulo; urls.push(a.href); $('links').append(a);

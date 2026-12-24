@@ -41,3 +41,12 @@ O aplicador guarda só o texto e o código novos, mais as instruções para remo
 ## Testes
 
 Feitos com To-Recomp/ps2recomp no modo interpretado, com uma imagem sem vídeos e sem músicas. A lista do que falta testar está no [README](../README.md).
+
+## Monstros, livros e letreiros (beta 3)
+
+- **Nomes nas lutas:** entradas 754 a 993, um bloco compactado cada, com o nome em Shift-JIS nos 20 primeiros bytes. O nome vira `01` + códigos portugueses + `00` (até 18 letras) e o bloco é recompactado no mesmo lugar. O conversor de Shift-JIS do combate (0x80132ee0) virou uma cópia simples.
+- **Livro dos Monstros:** entrada 17, sem compactação, base 0x801ede00. Tabela de nomes em 0x5aa0, nomes em 0x5ca0, rótulos em 0x5930 e 0x5960 (320 bytes no máximo). `pt/_monstros.txt` guarda um resumo sha1 do nome original e o nome em português.
+- **Mapa-múndi:** programa na entrada 18; as listas são texturas nas entradas 35 (passado) e 36 (futuro), em linhas de 128 x 12 pontos.
+- **Letreiros do combate:** textura da entrada 994 (bloco em 100) e tabela de recortes no bloco em 9356 (u, v, largura, altura, dx, dy). Cada letreiro usa 48 x 13 pontos.
+- **Outros desenhos:** entrada 0 (bloco em 9348: botões de itens, balões, elementos), entrada 23 (créditos) e entrada 4 (título). Tudo em `ferramentas/imagens.py`.
+- **Tipo do equipamento:** no original vem em uma linha com barra larga; duas linhas cobriam a descrição, por isso usa hífen.

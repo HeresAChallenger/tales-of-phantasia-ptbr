@@ -124,34 +124,34 @@
 130 Ferramenta
 131 Remédio
 132 Frasco
-133 Espada<6:0>/<6:2>Arma
-134 Lança<6:0>/<6:2>Arma
-135 Machado<6:0>/<6:2>Arma
-136 Alabarda<6:0>/<6:2>Arma
-137 Arco<6:0>/<6:2>Arma
-138 Cajado<6:0>/<6:2>Arma
-139 Livro<6:0>/<6:2>Arma
-140 Vassoura<6:0>/<6:2>Arma
-141 Adaga<6:0>/<6:2>Arma
-142 Espada especial<6:0>/<6:2>Arma
-143 Armadura<6:0>/<6:2>Corpo
-144 Roupa<6:0>/<6:2>Corpo
-145 Escudo<6:0>/<6:2>Escudo
-146 Elmo<6:0>/<6:2>Cabeça
-147 Chapéu<6:0>/<6:2>Cabeça
-148 Fita<6:0>/<6:2>Cabeça
-149 Manopla<6:0>/<6:2>Braços
-150 Luvas<6:0>/<6:2>Braços
-151 Amuleto<6:0>/<6:2>Outro
-152 Capa curta<6:0>/<6:2>Outro
-153 Botas<6:0>/<6:2>Outro
-154 Capa<6:0>/<6:2>Outro
-155 Invocação<6:0>/<6:2>Outro
-156 Anel<6:0>/<6:2>Outro
-157 Boneco<6:0>/<6:2>Outro
-158 Joia<6:0>/<6:2>Outro
-159 Emblema<6:0>/<6:2>Outro
-160 Acessório<6:0>/<6:2>Outro
+133 Espada<6:0> - <6:2>Arma
+134 Lança<6:0> - <6:2>Arma
+135 Machado<6:0> - <6:2>Arma
+136 Alabarda<6:0> - <6:2>Arma
+137 Arco<6:0> - <6:2>Arma
+138 Cajado<6:0> - <6:2>Arma
+139 Livro<6:0> - <6:2>Arma
+140 Vassoura<6:0> - <6:2>Arma
+141 Adaga<6:0> - <6:2>Arma
+142 Especial<6:0> - <6:2>Arma
+143 Armadura<6:0> - <6:2>Corpo
+144 Roupa<6:0> - <6:2>Corpo
+145 Escudo<6:0> - <6:2>Escudo
+146 Elmo<6:0> - <6:2>Cabeça
+147 Chapéu<6:0> - <6:2>Cabeça
+148 Fita<6:0> - <6:2>Cabeça
+149 Manopla<6:0> - <6:2>Braços
+150 Luvas<6:0> - <6:2>Braços
+151 Amuleto<6:0> - <6:2>Outro
+152 Manto<6:0> - <6:2>Outro
+153 Botas<6:0> - <6:2>Outro
+154 Capa<6:0> - <6:2>Outro
+155 Invocação<6:0> - <6:2>Outro
+156 Anel<6:0> - <6:2>Outro
+157 Boneco<6:0> - <6:2>Outro
+158 Joia<6:0> - <6:2>Outro
+159 Emblema<6:0> - <6:2>Outro
+160 Acessório<6:0> - <6:2>Outro
 161 Peça de coleção
 162 Põe os itens mais novos primeiro
 163 Põe primeiro os itens de combate

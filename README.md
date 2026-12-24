@@ -2,7 +2,7 @@
 
 Tradução de fãs de **Tales of Phantasia** (Namco, PlayStation, 1998), feita a partir da versão japonesa, com acentos, cedilha e letras minúsculas.
 
-> **Status: beta 2.** A história inteira está em português, em primeira versão. Falta jogar tudo do começo ao fim para achar erros. [Diga o que achou](../../issues/new/choose).
+> **Status: beta 3.** Todo o texto do jogo está em português, em primeira versão. Falta jogar tudo do começo ao fim para achar erros. [Diga o que achou](../../issues/new/choose).
 
 ## O que está traduzido
 
@@ -12,15 +12,20 @@ Tradução de fãs de **Tales of Phantasia** (Namco, PlayStation, 1998), feita a
 | Menus, ajustes, salvar e carregar | Em português |
 | Itens, técnicas, títulos e receitas | Em português |
 | Nomes dos heróis e mensagens do combate | Em português |
-| Nomes dos monstros | Em japonês |
-| Quatro ícones do menu de combate | Em japonês (são desenhos). Significam Técnicas, Estratégia, Formação e Itens |
+| Nomes dos monstros e Livro dos Monstros | Em português |
+| Letreiros do menu de combate | Em português (Técnicas, Estratégia, Formação e Itens) |
+| Créditos da abertura | Nomes dos personagens como na tradução, dubladores em letras latinas |
+| Lista de cidades e lojas do Mapa-múndi | Em português |
+| Botões da tela de itens, balões de sim e não e símbolos dos elementos | Redesenhados |
 | Tela de título | Em inglês, como no original |
-| Créditos da abertura e outros letreiros desenhados | Como no original |
+| Placas numeradas de uma caverna, parte do cenário | Em japonês, como no original |
 | Vozes | Em japonês, sem dublagem |
 
 ## O que já foi testado e o que não foi
 
 **Testado, em um único emulador:** abertura, Toltus, entrada da floresta, primeiros combates (vitória, fuga e derrota), menus, salvar e carregar. As falas até Belladam foram vistas na tela uma a uma. Do restante, foi vista na tela uma amostra, com todas as falas que levam números, títulos ou botões.
+
+Também foram vistos na tela: os letreiros do combate, os créditos da abertura, o Livro dos Monstros, o Livro de Coleção, os botões da tela de itens e a lista de lojas do Mapa-múndi. Os balões e os símbolos dos elementos foram conferidos só no desenho, fora do jogo.
 
 **Ainda não testado:**
 
@@ -63,7 +68,7 @@ Captura de tela:
 
 Se o jogo travar, conte também se aconteceu de novo ao repetir.
 
-**Não precisa relatar:** nomes de monstros em japonês e os quatro ícones do combate. **Relate, sim,** qualquer fala em japonês.
+**Não precisa relatar:** vozes em japonês, tela de título em inglês, palavras em inglês do combate (como "Level up!") e a ordem do botão A-Z, que ainda segue a ordem do alfabeto japonês. **Relate, sim,** qualquer texto em japonês.
 
 ## Créditos e aviso legal
 

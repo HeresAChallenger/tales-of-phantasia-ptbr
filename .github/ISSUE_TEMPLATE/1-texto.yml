@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Obrigado por ajudar! Por favor, não envie a imagem do jogo nem links para ela. Nomes de monstros em japonês e os quatro ícones do menu de combate já são conhecidos e não precisam de relato.
+        Obrigado por ajudar! Por favor, não envie a imagem do jogo nem links para ela. As vozes em japonês e a tela de título em inglês são assim mesmo e não precisam de relato.
   - type: textarea
     id: apareceu
     attributes:
@@ -30,6 +30,6 @@ body:
     id: versao
     attributes:
       label: Versão da tradução
-      value: beta 2
+      value: beta 3
     validations:
       required: true

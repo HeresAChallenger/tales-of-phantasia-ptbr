@@ -47,8 +47,21 @@ def entrada(i):
         nonlocal pos
         assert o[src:src+t]==n[pos:pos+t];P.append(['c',a+src,t]);pos+=t
     if i in(2,1045):b(0,0)
+    elif i==17:
+        for p in delta(o,n):
+            if isinstance(p,list):P.append(['c',a+p[0],p[1]])
+            else:P.append(['l',p])
+        pos=len(n)
+    elif 754<=i<994:
+        import monstros as Z
+        q,t,_=Z.bloco(o,dec);c(0,q);b(q,q);z(q+t);c(q+t,len(o)-q-t)
+    elif i in(4,23,35,36,994):
+        # letreiros: blocos trocados no mesmo lugar, completados com zeros
+        for q in {4:(17816,),23:(17816,21652,25444),35:(4176,6644),36:(4176,6860),994:(100,9356)}[i]:
+            c(pos,q-pos);b(q,q);z(q+tam(o,q))
+        c(pos,len(o)-pos)
     elif i==0:
-        c(0,0x24);b(0x24,0x24);z(0x2484);c(0x2484,0x5bb8-0x2484);b(0x5bb8,0x5bb8);z(0x5bb8+tam(o,0x5bb8));c(pos,len(raw(0))-pos)
+        c(0,0x24);b(0x24,0x24);z(0x2484);b(0x2484,0x2484);z(0x2484+tam(o,0x2484));c(pos,0x5bb8-pos);b(0x5bb8,0x5bb8);z(0x5bb8+tam(o,0x5bb8));c(pos,len(raw(0))-pos)
     else:
         k=struct.unpack_from('<I',o)[0];h=4+8*k;To=[struct.unpack_from('<II',o,4+8*q) for q in range(k)];Tn=[struct.unpack_from('<II',n,4+8*q) for q in range(k)]
         P.append(lit(n[:h]));pos=h;fim=(W[i]&0x7ff);feito=set()

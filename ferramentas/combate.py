@@ -89,6 +89,8 @@ def aplica(d,M,F,TT,o):
         n=M.asm(antigo,a);p=a-BASE;assert d[p:p+len(n)]==n,(hex(a),d[p:p+len(n)].hex());b=M.asm(t,a);d[p:p+len(b)]=b
     for a in(0x801332f4,0x80133634):por(a,f"jal {F['procura']}",'jal 0x80132f48')
     for a in(0x801333e8,0x80133728):por(a,f"jal {F['anda']}\nlhu $v0,0x10($sp)\nsh $v0,0x10($sp)\nnop",'lhu $v0,0x10($sp)\nnop\naddiu $v0,$v0,8\nsh $v0,0x10($sp)')
+    # nomes dos monstros já vêm prontos: só copia (antes convertia de Shift-JIS)
+    por(0x80132ee0,'CN:\nlbu $v0,0($a1)\naddiu $a1,$a1,1\nsb $v0,0($a0)\nbnez $v0,CN\naddiu $a0,$a0,1\njr $ra\nnop','lbu $v0,0($a1)')
     por(0x800f0c58,'addiu $v0,$v0,0x56','addiu $v0,$v0,0x40')   # quantidade dos itens mais à direita
     p=0x80133600-BASE;assert d[p:p+4]==bytes.fromhex('53004014'),d[p:p+4].hex();d[p:p+4]=bytes(4)   # nomes que eram em kanji de 12x12 usam a letra pequena
     por(0x80132944,f'lui $v0,{M.hi(TT)}\naddiu $v0,$v0,{M.lo(TT)}','lui $v0,0x8013\naddiu $v0,$v0,0x4ef0')
