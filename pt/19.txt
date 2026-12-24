@@ -1,0 +1,125 @@
+0000 Pousada "Euclid Inn"
+001c Quitanda "Vegit"
+0030 Armazém "Olho de Gato"
+0040 Armas e armaduras "Bispo"
+0056 Instituto {4} de Pesquisa Mágica
+0066 Mercador>Aqui só tem coisa boa!|Vem tudo direto de Venezia, a cidade do comércio.
+00d4 1>Com licença, você é o Elwin?|Elwin>Sou, sim.|Como sabe o meu nome?|1>É que há uma moça que gosta de você.|Elwin>Puxa, que honra!|Como ela é? E como se chama?|1>Hã? Bem...
+01f6 Elwin>Como será que ela é...?
+0220 1>Ela se chama Nancy. É filha dos donos da quitanda desta vila.|Elwin>Ah, então ela se chama Nancy...|Mas me encontrar com ela...|2>Por que não?|Elwin>Eu trabalho em uma importadora de Venezia.|Só estou nesta vila a trabalho...|...e logo tenho que voltar para Venezia.|Além disso, o presidente... quer dizer, meu pai nunca deixaria.|1>Mas que tal encontrá-la ao menos uma vez?|Elwin>Não. Se eu a encontrar uma vez, vou querer vê-la de novo...|Mande lembranças minhas a ela.|Bom, ao trabalho.
+04b4 Elwin>Bom, ao trabalho.
+04d2 Menino>Quero brincar lá fora!|Mas meu pai mandou eu ajudar na loja...
+052c Menino>O Elwin voltou para Venezia.
+055e Lojista>Bem-vindo!
+0578 Lojista>Obrigado, volte sempre!
+05a0 Armeiro>Olá!
+05b8 Armeiro>Obrigado, viajante!
+05d8 Maggie, mãe de Nancy>Nancy foi embora e me deixou.|Mas é pelo homem que ela ama...|O melhor é fazer o que não vá deixar arrependimento.|Já estou velha, mas também sou mulher...|Não tive como impedir.
+06fa Maggie, mãe de Nancy>Bem-vindo! Só tem coisa boa!
+073c Maggie>Muito obrigada!
+0756 Quitandeira>Bem-vindo! Só tem coisa boa!
+0792 Quitandeira>Muito obrigada!
+07b4 Aldeã>Bem, o que vai ser o jantar de hoje...?
+07dc Aldeã>Ouvi dizer que em um país distante estão formando um exército gigantesco.
+0832 Viajante>Eu sou viajante.|No caminho, vi um vale chamado Vale Solitário. Lá sopra um vento forte o tempo todo.|Ah, sim, dizem que um tal de Bart mora lá e prevê o tempo.|Na cidade de Hamel, dizem que ele acerta sempre.
+0946 Cozinheiro>Tem feito sanduíche?
+096e Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+0a06 Cozinheiro>Vou lhe ensinar este prato!
+0a2c Você aprendeu a cozinhar Sanduíche.
+0a62 Cozinheiro>Oh, que lástima!
+0a88 Dono da pousada>Bem-vindo! Vai passar a noite?|São <10:18> galds por noite.
+0ae2 Dono da pousada>Fique à vontade.
+0b06 Dono da pousada>Sinto muito, mas o seu dinheiro não dá.
+0b38 Dono da pousada>Volte sempre!
+0b54 Dona de casa>Ah, desculpe!|Estou preparando a comida do gato.|1>...Que trabalheira!|Dona de casa>Para mim ele é como um filho, então nem ligo.
+0bfc Amigo dos cães>Prefiro cachorros...
+0c26 1>...Será que ele mesmo é um cachorro?
+0c48 Velho dos gatos>Eu sou o velho que adora gatos.
+0c7e Velho dos gatos>Hummm, gatinho♥
+0cac Mirald>Então Yggdrasil, a árvore do mundo, reviveu?|Quer dizer que a viagem acabou?|4>Não, ainda preciso fazer uma coisa.|Talvez...|Mirald>Talvez?|4>Não, nada.|Cuide de tudo por aqui.|Mirald>Está bem...
+0dcc Mirald>Hum, um jeito de salvar Yggdrasil...|Eu não sei.|Desculpe.
+0e46 Mirald>Bem, tomem cuidado.
+0e6e Mirald>Cuidem bem de {4} por mim.
+0e9c 4>Ei, ei, eu sou o mais velho aqui!|Mirald>Ora, idade não tem nada a ver com isso.
+0ef8 Mirald>Ah, é mesmo. Este é o meu presente de despedida.|4>...|Vou aceitar, já que insiste.
+0f66 Você obteve <8:16a>.<6:0>|Mirald>Ai, você nunca admite, não é?
+0fb2 Aldeão>Sabe a caverna a leste da vila de Belladam?|Alguém que entrou lá me contou que havia um monte de homenzinhos.|Será que são espíritos?
+105c Viajante>Eu sou viajante.|Venho lá de Venezia.|1>N-não foi perigoso?|Uma mulher viajando sozinha...|Viajante>Tenho a proteção de Deus.|E levo muitos Frascos Sagrados.|Dizem que o Frasco Sagrado guarda um poder divino.|Com ele, nem os demônios chegam perto.
+11dc 1>Vou dar uma olhada dentro da lareira.
+1200 1>Ai, que quente!!
+1218 "Os Quatro Elementos e os Espíritos"|Cada espírito rege um elemento: terra, água, fogo ou vento. São os chamados quatro elementos.
+1294 "Definição de Espíritos e Elementos"|Há muitos tipos de espírito.|Há os ligados aos quatro elementos: terra, água, fogo e vento.|E há os do mundo espiritual, como os das estrelas, da lua, das trevas e da luz. São muito variados.
+1344 "Os Espíritos e o Mundo Físico"|Estes são os principais espíritos que podem existir no nosso mundo físico.|<9:d1>, da terra. <9:d0>, da água. <9:d2>, do fogo. <9:cf>, do vento.|E <9:d3>, espírito das moléculas, que comanda os quatro elementos.|Há também <9:d4>, da lua, <9:d5>, das trevas, <9:d6>, da luz, e outros.|Acredita-se que existam ainda muitos espíritos não confirmados.
+146e "A Sociedade dos Espíritos, 1"|Vista como sociedade, a dos espíritos parece se dividir em superiores e inferiores.|Até agora, porém, só se conhecem os quatro grandes espíritos e <9:d3>, que os comanda.
+1516 "A Sociedade dos Espíritos, 2"|Embora não confirmado, <9:d4>, <9:d5> e <9:d6> também teriam espíritos inferiores a seu serviço.|E haveria ainda espíritos com uma organização social totalmente diferente.
+15c8 Há um documento antigo.|Algo que parecem ruínas foi descoberto nas profundezas da mina Moria.|O rei de Alvanista anunciou que enviará logo uma equipe de investigação.|Segundo os arqueólogos, seriam restos de moradias dos anões.
+168a "Os Espíritos e os Anéis"|Para fazer um pacto com um espírito é preciso um anel especial.|Dizem que esses anéis são obra conjunta do elfo Leonard e do mestre anão Gies.
+171c Parece uma carta.
+172e "{4}, infelizmente a arte de fazer Anéis do Pacto parece ter se perdido.|Pesquisei muitas ruínas, mas há pouquíssima informação sobre eles.|Porém, ainda há esperança.|A mina Moria, no reino de Alvanista.|Nas ruínas dos anões descobertas lá, talvez haja um anel sem uso.|Que tal investigar?"
+186c Havia dinheiro aqui.|4>E-ei! Espere aí! Isso é...|>Parece que são as economias secretas de {4}.|Melhor pôr de volta no lugar.
+18e2 1>Parece que não há nenhum livro que ajude.
+1914 1>É um livro de magia!
+1932 {3} aprendeu <9:c2>.
+1954 1>Não há mais nada.
+1970 1>Isto é...|...um livro infantil?
+19a4 1>É um livro de magia!
+19c2 {3} aprendeu <9:bf>.
+19e4 1>Não há mais nada.
+1a00 1>Mas comigo não adianta nada. Vou pôr de volta.
+1a3e ???>Mirald?|Se for o chá, pode deixar naquela mesa.
+1a98 2>Com licença, o senhor é {4}?
+1ac8 ???>Hum?
+1ada 4>Sou, sim...
+1af6 4>O que deseja comigo, "mocinha"?
+1b30 2>Queremos aprender com os seus conhecimentos de magia.
+1b6c 4>Magia?|Ah, querem fazer o curso.
+1ba6 4>Então falem com Mirald, lá no fundo.|O curso custa <14:610c>{c000}0 mil galds, adiantados.|2>Quê? Dinheiro?|Não temos tudo isso...
+1c3e 4>Então não posso ensinar.|Volte outro dia, mocinha.|2>...|Pare de me chamar assim, por favor.|4>Ah, me desculpe.
+1cea 4>É que ainda não sei o seu nome.|Achei que não nos conhecíamos. Será que me enganei?
+1d56 2>Ah, d-desculpe!|Eu me chamo {2} Adenade.|E este é {1}.
+1dd0 1>Senhor {4}, nós precisamos de magia, custe o que custar!|Para derrotar Dhaos!
+1e2c 4>Derrotar Dhaos?|Falam sério?
+1e5e 4>Hunf. Como desculpa para aprender magia de graça, é um belo exagero.
+1ebe 1>O quê?!|2>Que maldade...
+1eea ???>{4}!|Isso é jeito de falar?!
+1f26 4>Mirald!|Mirald>Ora, francamente!|Por que você tem que ser tão grosso, tão bruto, tão insensível?|Você nem os conhece!|Eles vieram pedir a sua ajuda!|Não dá para ser um pouco mais gentil?|Seu bobo, bobo, bobo!!|Francamente!
+2074 Mirald>Desculpem.|Por dentro, ele ainda é uma criança.
+20ba Mirald>Já sei!|Vou indicar a vocês alguém bem mais confiável do que esse aí!
+212c Mirald>Do que... esse... aí...
+215a Mirald>Não esse aqui, claro.|4>O q...!
+2188 4>Ei!!|Como assim, "esse aí"?!|"Esse aí"?!!
+21e0 Mirald>Algum problema?|Para quem não é confiável, "esse aí" está de bom tamanho!
+223c 4>Como assim, não sou confiável?!|Quem mais há por aqui além de mim?!
+22aa Mirald>Ora, viu como você sabe?
+22d4 4>(Eu e a minha boca...)
+22f4 Mirald>(Vocês dois, só mais um empurrãozinho!)
+2320 2>Por favor, nós...|1>...precisamos muito da sua ajuda, senhor {4}!
+2370 4>Da minha ajuda?|2>Sim, isso mesmo.
+239c 4>Ufa. Não sei do que se trata, mas parece que há uma história por trás disso...|Vamos, me contem do que se trata.
+2414 4>Hum... Vieram do futuro, é?|Difícil de acreditar...|1>É natural que não acredite...|Eu também não acreditaria...|Seja como for, precisamos de magia para derrotar Dhaos.|2>Por favor, pode nos ajudar?
+2534 4>Infelizmente, eu mesmo não sei usar magia.|Não sou elfo nem meio-elfo. Sou um humano comum.|Minhas orelhas não são pontudas, viram?
+25da 2>O ancião de Belladam também nos disse isso.
+261c 2>Mas... disse também que o senhor com certeza nos ajudaria.
+2660 4>...|...Na verdade, não são só os elfos que usam magia.|Os espíritos também têm um poder equivalente.|Eu pesquiso um meio de usar magia com a força emprestada dos espíritos.
+2744 4>O nome disso é arte da invocação...|Mirald>Mas ele ainda não consegue usar.
+278e 4>Que mania de se meter...
+27ae 4>Na teoria, já sei que é possível.|Se eu conseguir um pacto com um espírito, terei uma força igual à da magia.|...Mas o pacto traz muitos perigos.
+2872 4>Afinal, os espíritos costumam estar em lugares onde quase ninguém põe os pés.|{1} e {2}, não é isso?
+28fa 4>Então, o negócio é o seguinte...|Se vocês me ajudarem...|...eu uso a minha arte da invocação pela causa de vocês.|Que tal?
+29ae 1>S-sim!|2>Muito obrigada!!|4>Então, venham já comigo ao Vale Solitário.|É lá que mora <9:cf>, o espírito do vento.
+2a66 4>Mirald, pegue o meu chapéu.
+2a8e 4>...|Talvez eu demore para voltar...|Mirald>Não se preocupe comigo.|Ah, quando voltar, faço para você a torta nova que estou inventando.|4>Então vou me esforçar, pensando nela.|Bem, estou indo.|Mirald>{4}, não se esqueça disto.
+2bb8 Você obteve <8:9f>.
+2bd8 Mirald>Ah, {1}, {2}!|Os livros daqui são quase todos sobre magia e espíritos.|Por que não leem alguns?
+2c62 2>Mamãe!
+2c76 Meryl, mãe de {2}>O que foi?|2>Que bonito...|Meryl>Ah, isto?|2>É!|Isso aí na orelha... Eu quero!
+2d12 Meryl>Desculpe.|Este brinco eu não posso dar.|2>Por quê?|Meryl>Ele é o símbolo dos clérigos, muito, muito importante. Ganhei da minha mãe.
+2dd0 2>É muito importante para você, mamãe?|Meryl>É, sim.
+2e0a 2>Ele parece um cavalinho!|Meryl>É um unicórnio.|Este cavalo é o símbolo dos clérigos.|2>Sím... bolo?|Meryl>Em vez de <8:17c>, dou para você este chapéu. Está bem?
+2ede 2>Obrigada, mamãe!|Meryl>Acho que ficou meio grande...|Mas combina muito com você.|Agora você já é uma clériga de verdade.|2>Sou!
+2f7a 2>Eu vou ser clériga igual à mamãe!
+2fac Mirald>Bem, a aula de hoje fica por aqui.|Com isso, vimos quase todo o básico.|Aluno>Muito obrigado!|A propósito...
+305a Aluno>Quando o mestre {4} vai voltar?
+308a Aluno>Ele derrotou aquele Dhaos, não foi?|O ancião está radiante e quer dar uma festa com a vila inteira!|Mirald>Quem sabe?|Aquele ali é duro na queda feito um zumbi. Uma hora ele volta.|Aluno>Haha, se a senhora diz...|Bem, até amanhã!|Mirald>Até amanhã.
+31ec Mirald>Por onde será que ele anda, francamente?|Será que está sendo útil ao menos um pouquinho?
+326a Mirald>Bom, eu espero com calma.

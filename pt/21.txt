@@ -1,0 +1,109 @@
+0000 Cidade de Venezia
+000e Porto de Venezia
+001c Capitão>É só pagar que eu levo vocês a qualquer lugar. Contem comigo!
+006e Porto de Venezia
+007c        ~ Barco de travessia ~/O botão de cancelar acelera o barco!
+00c6    ~ Transportes de Venezia ~/Que tal uma agradável viagem pelo mar?
+0100 Navio regular para o reino de Alvanista/Só ida, por pessoa: <10:aa> galds
+0140 "Partidas suspensas devido ao aumento de monstros. Pedimos a sua compreensão. Comissão Naval de Venezia"
+019e Morador>Em Euclid, quase todo mundo adora Yggdrasil como um deus.|Dizem que Yggdrasil, espírito da terra, protege o mundo.
+0240 Moça>É uma cidade portuária enorme, não é?|Aqui há todo tipo de gente e todo tipo de encontro.
+02aa Criança>Eu queria saber usar magia...|Mas não sou elfo, então não dá.
+0300 Morador>Dizem que há uma aldeia de elfos em algum lugar do mundo.|Onde será?
+0360 Velhinho>Antigamente havia muitos elfos nesta cidade...
+03aa Velhinha>Que dia bonito!
+03c8 Homem>Ah, o mar!|Como direi... Sente-se o romantismo no ar!
+0420 Marinheiro>Ultimamente não tenho nada para fazer.
+0446 Marinheiro>Este é o navio regular para Alvanista.|Quando ele parte? Nem eu sei.|Pergunte ao capitão.
+04ce Marinheiro>Anda tudo tão perigoso que quase não há mais carga para levar.|Francamente...
+0532 Marinheiro>Ah, este é o navio regular para Midgards.|A guerra acabou, mas a rota continua fechada.|Queria zarpar logo...
+05da Marinheiro>Ah, este era o navio regular para Midgards.|Com a guerra, não dá mais para entrar lá.|Para ser sincero, estou sem trabalho...
+0680 Marinheiro>Por acaso querem ir a algum lugar?|Falem com o capitão. Talvez ele dê um jeito.|Afinal, está à toa...
+0710 Nancy>Será que ele vem mesmo?|1>Claro que vem!|Nancy>...|1>Olhe, ele chegou!
+078c Elwin>Você é...|...a Nancy?|Nancy>Sou...|2>Vamos, está na hora de irmos.|1>É mesmo.
+0820 Nancy>É que... eu...
+0840 Nancy>Eu não sei o que fazer...
+0864 Elwin>Obrigado!|Eu devia ter encontrado antes uma pessoa tão encantadora.
+08c4 Elwin>O que será que eu devo fazer?|<6:2>Quer animar Elwin?
+0928 1>Elwin, anime-se!|Elwin>Mas o meu pai não vai deixar...|4>Bom, fugir com ela também é uma saída.
+09ce 2>{4}, não diga essas coisas sem pensar!
+0a06 Elwin>Não, eu também já tinha pensado nisso.|2>Mas isso é...|Elwin>Do jeito que está, Nancy e eu seremos sempre infelizes.|Pode ser difícil, mas vamos tentar juntos.
+0ae6 4>Bom, aqueles dois vão se arranjar.|1>Será que é assim mesmo?|4>As coisas entre homem e mulher são assim.|Um dia vocês também vão entender.
+0bac Marinheiro>Mamããããe!
+0bc8 Marinheiro>Se ninguém der um jeito em Dhaos logo, vamos ficar desempregados...
+0c0c Marinheiro>O navio para Alvanista não pode zarpar.|A Comissão Naval de Venezia parou todos os navios...|Que problema!
+0cbc Marinheiro>Pelo menos a limpeza eu tenho que fazer.
+0ce0 Homem>Dizem que em algum lugar do mundo há um continente coberto de trevas.|Será obra de Dhaos também?
+0d4a Moça>Ah, como eu sou linda...|Toda vez que me vejo na água, eu me apaixono...|1>(Que narcisista...)
+0de4 Menino>É só um boato, mas parece que há uma aldeia escondida em alguma floresta.|Que tipo de gente será que mora lá?
+0e58 Homem>Dizem que perto de Alvanista e de Ymir há espadachins e magos em treinamento.
+0eb6 Menina>Matei a aula de hoje!|Crianças boazinhas, não me imitem, viu?
+0f0e Capitão>Ai, que tédio...
+0f2c Capitão>O que é? Querem alguma coisa?|Se não querem nada, saiam já do navio!
+0f7e Capitão>O que é? Querem alguma coisa?|Se não querem nada, saiam já do navio!|1>Queríamos que o senhor nos levasse neste navio...|Capitão>Ah, são clientes! Mil perdões!
+1028 Capitão>Ah, são vocês...|Querem ir a algum lugar?
+106e 1. Ilha isolada do oeste/2. Ilha isolada do mar do norte/3. Posição de Thor no mar
+10b2 1. Ilha isolada do oeste/2. Ilha isolada do mar do norte
+10e0 4>Queremos ir até a ilha isolada do oeste.|Capitão>A ilha do oeste?|Aquela onde dizem que mora Demitel?
+1154 Capitão>A passagem de ida, com comida e seguro, sai por <14:5122>{c000} galds cada.|Para todos, são <14:5124>{c000} galds.
+11bc Capitão>A passagem de ida e volta, com comida e seguro, sai por <14:5122>{c000} galds cada.|Para todos, são <14:5124>{c000} galds.
+1224 Capitão>Vamos?
+123a Capitão>Sem dinheiro, não posso fazer nada.
+126e 4>Ei, ainda não fizemos Yggdrasil reviver!
+12ac 2>{1}, temos que levar {3} também.
+12da Capitão>Então, zarpar!
+12f2 Capitão>Voltem quando quiserem. Eu estou sempre à toa mesmo.
+1328 Capitão>O navio não vai sair.|Queria ver a cara do louco que zarpa em uma hora destas.
+1376 Capitão>Ah, são vocês!|Este é o navio para Alvanista.
+13c4 1>Quando o navio sai?|Capitão>Boa pergunta...|Dhaos pode atacar Alvanista a qualquer momento.|Não posso mandar o navio para um lugar tão perigoso.|Ai, o que eu faço...?
+14aa Capitão>A passagem, com comida e seguro, sai por <10:aa> galds cada.|Para todos, são <14:5124>{c000} galds. Vamos?
+151e Capitão>Sem dinheiro, não posso fazer nada.
+154e Capitão>Então, zarpar!
+1566 Capitão>Até mais!
+157a Harrison>Eu estava à espera de vocês.|Mas surgiu um problema.|Parece que o navio não pode zarpar.|Capitão>Sinto muito.|Dhaos está estendendo o seu poder até o mar.|É perigoso demais.|1>Mas desse jeito...|Harrison>Não há outro jeito...|Vamos tentar aquele lugar.|4>Existe outro meio?|Harrison>Vocês não passaram por Euclid no caminho?|Não se pode falar muito alto, mas lá existe um instituto nacional de magitecnologia.|1>Magitecnologia...?|Harrison>Se não dá pelo mar, vamos pelo ar!|3>Pelo ar? Vamos voando?!|Harrison>Os detalhes ficam para o instituto.
+1822 Marinheiro>Há algumas décadas, havia um pirata que fazia do mundo todo o seu território.|O nome dele era Aifread.|Não era má pessoa, mas ninguém nunca sabia o que ele pensava. Um homem misterioso!
+18ea Homem>O pirata Aifread foi derrotado pela frota de Midgards.|E o chefe, o próprio Aifread, acabou executado.|Que descanse em paz.
+1998 Barqueiro>Olá! São <10:1e> galds.
+19cc Barqueiro>Mas você está devendo. Com a dívida, são <14:6104>{c000} galds.
+1a20 Barqueiro>Aonde vamos?/<6:2><5:0>1. Armas              2. Armaduras/3. Casa do prefeito  4. Lado sul
+1a7e Barqueiro>Aonde vamos?/<6:2><5:0>1. Lado norte         2. Armaduras/3. Casa do prefeito  4. Lado sul
+1adc Barqueiro>Aonde vamos?/<6:2><5:0>1. Lado norte         2. Armas/3. Casa do prefeito  4. Lado sul
+1b3a Barqueiro>Aonde vamos?/<6:2><5:0>1. Lado norte  2. Armas/3. Armaduras   4. Lado sul
+1b98 Barqueiro>Aonde vamos?/<6:2><5:0>1. Lado norte  2. Armas/3. Armaduras   4. Casa do prefeito
+1bf6 Barqueiro>O dinheiro não dá!|Se é só para olhar, vá olhar em outro lugar!
+1c3e Barqueiro>Se bem que daqui só se sai de barco.|Eu ponho na conta. Pode subir.
+1ca0 Barqueiro>Divirta-se!|E volte comigo!
+1cda Barqueiro>Valeu, obrigado!
+1cf8 Barqueiro>Divirta-se!|E volte comigo!
+1d32 1>{3}?|3>Ei, capitão♥|Não quer atender a um pedido da {3}...?
+1d92 3>Se atender, depois eu faço uma coisa bem boa com você♥|Capitão>...
+1dee Capitão>Eu já não ouvi essa conversa antes?
+1e20 Capitão>Bom, com vocês a bordo, dá para encarar um pouco de perigo.
+1e62 Capitão>...Ouvir isso de uma criança não me diz nada...
+1e9e 3>Aaah, que grosseria!!|4>Capitão, nós pagamos. Leve-nos ao reino de Alvanista.|Capitão>...|Está bem.
+1f2a {3} recebeu o título "<9:1ab>".
+1f58 Padre>Na saúde e na doença...|...você promete unir forças e viver ao lado dele?|Nancy>Prometo.|Padre>Você promete amar para sempre a sua esposa?|Elwin>Prometo.|Padre>Então, o beijo da promessa.
+2062 3>Oba, que sorte~
+207e Elwin>Pai, nós dois vamos apoiar você.
+20c0 Doug>Buááá, Elwin!|Nancy>Meu sogro, não chore!|Eu também vou me esforçar para ajudar Elwin.|Doug>Que bom, Elwin, que bom!
+217a Doug>Agora a sua mãe também...
+21a4 Doug>Buáááá!|Elwin>Pai, se acalme!
+21e2 Maggie, mãe de Nancy>Cuide bem da Nancy.
+2222 2>Os dois parecem tão felizes...|Que bom...
+225e Elwin>{2}, {1}, muito obrigado mesmo!|Nancy>Foi {2} quem me deu coragem naquele dia.|{2}, por favor, aceite isto.
+2308 Você obteve Luvas Brancas.
+2336 Nancy>A próxima é você, {2}♥
+2364 2>O quê...?!
+237c 4>Na saúde e na doença...|Ou seja, é na hora da dificuldade que o verdadeiro amor é posto à prova.|1>Aqueles dois vão ficar bem.|Afinal, já superaram uma dificuldade juntos...
+2466 3>Viu só, {2}?!|Eu também queria usar um vestido daqueles!|Fiquei com vontade de me casar agora mesmo!
+24d8 3>Ei, {1}... Case comigo♥
+2508 3>Agora mesmo, tá♥
+2524 1>O q...?!
+253c 1>O que você está dizendo?!
+255c O que você responde?/<5:0>1. {3}, case comigo!/2. {2}, case comigo!/3. {4}, socorro!
+25c0 1>(O-o que é que eu estou pensando?!)|(Eu nunca conseguiria dizer isso!)
+261c 1>(O-o que é que eu estou pensando?!)|(Eu nunca conseguiria dizer isso assim, de repente!)
+267e 1>{4}, me ajude!|4>Ora, ora, {1}, não é fácil ser galã, hein?|1>Ah, não! Me ajude!
+26ec 1>E-e-eu...!|3>...
+2722 3>Ai, que bobo! É brincadeira! Brin-ca-dei-ra!
+2752 {2} recebeu o título "<9:199>".

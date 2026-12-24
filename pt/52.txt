@@ -1,0 +1,53 @@
+0000 Torre dos 12 Signos, <14:40a0>{c000}º andar
+0018 "Quem não é humano canta. Desejo uma canção sombria."
+0054 "Quem não é humano canta. Desejo uma canção alegre."
+0090 "Quem não é humano canta. Desejo uma canção serena."
+00cc "Quem não é humano canta. Desejo uma canção valente."
+0108 3>O desenho desta porta é de uma constelação, né?
+0146 3>Em élfico, está escrito: "Quem não tem o fragmento da lua não pode entrar."
+01a0 1>Fragmento da lua?|O que é isso, fragmento da lua?
+01de 3>...
+01f8 3>Bom, quer dizer que agora não dá para entrar!
+0232 1>Hã...
+0248 1>Parece que alguma força a mantém selada.
+0278 Há um interruptor./Quer apertar?
+02a4 1>Parece que não aconteceu nada.
+02c4 1>Aquilo...|Será que é um espírito?
+0302 ???>Eu sou <9:d4>, o espírito da lua.|><9:d4>/Parece que Ártemis lhes causou problemas.|1>Poderia nos devolver o brasão do reino de Alvanista?|><9:d4>/Claro.
+03bc Você recebeu de volta <8:39> de Alvanista.
+03f6 1>Obrigado.|><9:d4>/Desculpem. Perdoem Ártemis, por favor.|<9:d4>/Adora uma travessura, mas, no fundo, tem bom coração.|1>Com o <8:39> de volta, está tudo bem...|Não vamos culpar ninguém.|><9:d4>/Muito obrigada.
+0508 ???>Eu sou <9:d4>, o espírito da lua.|><9:d4>/Desejam alguma coisa?
+0552 4>Precisamos da sua força para derrotar Dhaos.|Quero fazer o pacto da invocação.|><9:d4>/...|4>Se quer que provemos a nossa força, faremos como desejar...|><9:d4>/Seja quem for o adversário, eu não desejo lutar.|<9:d4>/Mas, se precisam da minha força para salvar este mundo...|<9:d4>/...serei a sua força.|4>Verdade?!|1>Obrigado, <9:d4>!|4>Então, ao pacto...|{1}, afastem-se.|><9:d4>/Ártemis, está me ouvindo, não é?|<9:d4>/Eu preciso ir.|<9:d4>/Vai ser duro ficar sem mim, mas não desanime...|<9:d4>/Então, o anel de pedra da lua...
+07ee 4>Agora rogo ao espírito da lua:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+086e {4} já pode invocar <9:d4>.
+08a0 ???>Quem são vocêêês?!!
+08c8 ???>Daqui para a frente é o quarto da mana <9:d4>!!|Não vão entrando assim!!
+0926 Ártemis>Ah, vocês de novooo?
+0950 4>Pode nos deixar passar?|Temos um assunto importante com <9:d4>.
+09a6 1>O q-que é isso?|???>Ah, são vocês!|3>Aaah, é aquele inseto de Midgards!|???>Inseto nada!!
+0a32 1>O q-que é isso?
+0a4a ???>Eu sou Ártemis, a fada que serve à mana <9:d4>!|4>F-fada?!|2>Aquelas das lendas...|4>As fadas, os superseres que teriam sido extintos na guerra do fim da era antiga?|Não acredito que ainda restava uma...|Ártemis>Hunf!|A gente não morre tão fácil!|Enfim, daqui ninguém passa!|4>O q-que temos que fazer para você nos deixar passar?
+0c1e Ártemis>Eu gosto é de garota bem animada!|Se trouxerem uma, posso até deixar passar!|Então, tchauzinho!
+0cb2 4>Q-que criaturinha atrevida!
+0cd2 Ártemis>Mana <9:d4>...
+0cf8 Ártemis>Hum, deixa eu pensar...
+0d1c Ártemis>Então, se essa garota de cabelo cor-de-rosa der um beijo em alguém, eu deixo passar!
+0d7c Ártemis>Pode ser até em mim!
+0da0 3>Hã? Eu?
+0db8 1>{3}?|E-ei, espere aí!
+0dee 3>É para a gente ver <9:d4>, né♥|1>M-mas...
+0e2c 3>Não precisa fazer essa cara, né?
+0e62 1>Não é essa a questão...
+0e82 3>Então, lá vai♥
+0e9a 2>Não! Não pode!
+0eba 3>Por que não?
+0ed2 2>U-um beijo...|Não é uma coisa que se dê assim, à toa!
+0f24 3>Mas aí a gente não vai ver <9:d4>.
+0f4e 2>S-seja qual for o motivo, não pode!
+0f86 ???>Ártemis, pare com as travessuras.
+0fbc Ártemis>T-táááá...|4>Q-quem falou?|???>Ártemis, dê aquele livro a eles.
+1032 Ártemis>Ei, você é maga, não é?|Toma, é para você.|3>Isto é um livro de magia!
+10a4 {3} aprendeu <9:ca>.<6:0>|Ártemis>A mana <9:d4> está no quarto de cima.|Desculpa, tá? Tchauzinho!
+1126 3>Aqueles olhinhos pareciam meio tristes, né...?|4>Será que era a última das fadas?
+11a0 1>Este pergaminho é de arte ninja.
+11c0 {6} aprendeu <9:b4>.

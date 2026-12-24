@@ -1,0 +1,201 @@
+0000 Pousada "Bay Area"
+0014 Armas "Espada d'Água"
+0024 Armaduras "See-Through"
+003a Mercearia "Waterfront"
+0058 Armazém "Mar de Málaga"
+006e Casa do prefeito
+0078 Importadora "Leiot"
+0090 Doug, pai de Elwin>Quem decide com quem você se casa sou eu!!|Doug>Uma caipira dessas, nem pensar!!|Elwin>Por que é você que decide com quem eu me caso?!|Doug>Você só tem que me obedecer!!|Elwin>Eu não sou seu escravo!
+01a6 Elwin>Nancy!!|Doug>Deixe essa moça para lá!!
+01e8 Elwin>Pai, você é um egoísta!|Doug>Não seja insolente!!
+0230 Doug>Elwin!!
+024a Doug>Aquele... tolo...
+0270 Dono da pousada>Bem-vindo!|São <10:30> galds por noite.|Vai passar a noite?
+02ca Dono da pousada>Fique à vontade.
+02e0 Dono da pousada>Sinto muito, o seu dinheiro não dá.
+0312 Dono da pousada>Esperamos a sua volta!
+0342 Armeiro>Bem-vindo!
+035c Armeiro>Obrigado!
+0374 Espadachim>Soube que a guerra acabou.|Agora Alvanista e Midgards vão se dar melhor.
+03dc Espadachim>Alvanista e Midgards sempre foram países amigos...|Mas ultimamente há algo estranho.|Midgards vai entrar em guerra, e Alvanista não faz nada.|Não é esquisito?
+04cc Espadachim>Só podia ser a cidade do comércio! Que boas armas!
+0508 Espadachim>Ah, você usa espada?|Quer comprar este livro de técnica secreta?|1>Hã? Técnica secreta?!|Espadachim>Consegui no mercado negro, mas acho que não vou dar conta de usar.|Que tal?|Faço por 3.000 galds.|<6:2>Quer comprar?
+0606 Espadachim>Tch, que pena...|Achei que ia ganhar um bom dinheiro...
+065e Espadachim>Sem dinheiro, não há o que fazer...
+0698 {1} aprendeu <9:9d>.<6:0>|Espadachim>Foi um prazer negociar♥
+06d8 Armeiro>Bem-vindo!
+06f2 Armeiro>Muito obrigado!
+0716 Estudioso>Você sabe o que são os elfos?
+073e Estudioso>Dizem que os elfos são criaturas belíssimas.|E vivem muito.|Mais de mil anos. Na verdade, ninguém sabe até que idade chegam.|Também usam magia.|E parece que é uma magia incrivelmente poderosa.|Mas os elfos não gostam de conflito, então quase nunca se vê esse poder.|Do ponto de vista humano, são uma raça de dar inveja.|Só que são fechados e quase não abrem o coração para quem é de fora.|Deve ser porque têm o coração puro.
+098e Estudioso>E os meio-elfos, você conhece?
+09c6 Estudioso>Como diz o nome, o meio-elfo é mestiço de humano e elfo.|A aparência fica no meio-termo, e as habilidades também.|Ou seja, vive muito mais que um humano e sabe usar magia.|Mas, quando se fala dos meio-elfos, o problema social é o mais importante.|Como ficam entre as duas raças, muitas vezes são discriminados por ambas.
+0b6a Estudioso>Ah, sim.
+0b80 Recepcionista>Tem hora marcada?
+0ba8 Funcionária>Ai, servir chá também não é fácil...
+0be4 Gerente de vendas>Em Alvanista há a mina Moria, uma antiga mina dos anões.|Os anões?|São um povo subterrâneo que se extinguiu há muito, muito tempo.
+0c8e Gerente de vendas>Ei! Como anda a produção de Alvanista?!
+0cd6 Funcionário>Temos que mandar muitos produtos para Midgards, que sofreu com a guerra.|Vamos ter trabalho!
+0d4e Funcionário>Que problema!|Midgards está para entrar em guerra, e as importações de lá pararam...
+0dca Funcionário>Parece que fazem uma pesquisa incrível em Midgards.|Só não sei bem do que se trata...
+0e42 Funcionário>Dhaos se foi, os negócios entraram nos eixos. Não tenho do que reclamar!
+0e98 Funcionário>Parece que Midgards quer guerrear contra o exército de monstros de Dhaos.
+0ef2 Elwin>Olá! Vocês são...
+0f16 Elwin>Olá! Vocês são...|Querem alguma coisa?|1>A Nancy está nesta cidade.|Elwin>O quê? A Nancy?!|2>Ela quer muito ver você.|Não quer encontrá-la ao menos uma vez?|Elwin>...|Está bem.|Então...|...em frente à fonte da praça central.|1>Certo, vou avisar.
+10b8 Elwin>Já estou indo.
+10d6 Elwin>Primeiro uma menina... e depois um menino...
+111e Elwin>Logo vamos nos casar!|Vocês vêm à cerimônia, não é?
+117e Elwin>Logo vamos nos casar!|Mas eu queria que todos vocês fossem. Venham quando o grupo estiver completo...
+121c Funcionário>Esta é a sala de descanso. Ali fica a sala do presidente.
+1254 Funcionário>Quantos anos Dhaos tem, afinal?|Dizem que ele já apareceu há uns 150 anos...
+12b8 Funcionário>Enfim há paz. Agora só falta o filho do presidente assumir a empresa.
+1308 Funcionário>Enfim há paz, mas, sem o filho do presidente, isto fica triste.
+134a Funcionário>O presidente também sofre.|Por causa da guerra, não temos contato com a filial de Midgards.
+13ae Funcionário>Bom, com o filho do presidente, vai dar tudo certo.|Quem é ele?|É o Elwin, do térreo.|Por enquanto ele é só vendedor.
+1442 Funcionário>Será que esta empresa vai bem?
+1462 Funcionária>Ora, são visitas?|Aceitam um chá preto?
+14a6 Funcionária>Que bom que a guerra acabou.|Mas, no fim, ninguém soube de onde Dhaos veio.
+1512 Funcionária>Tomara que a guerra não chegue até aqui...|A propósito, de onde será que Dhaos veio?
+158e Doug, pai de Elwin>V-vocês sabem do Elwin?!|Doug>Meu filho desapareceu!|4>A causa disso não será o senhor?|Por amar demais o seu filho, o senhor o prendeu...|Estou enganado?|Doug>...|É verdade.|Mas eu mudei.|Se ao menos Elwin voltasse...|<6:2>Quer contar a Doug onde Elwin está?
+175a Doug>Entendo...|Se souberem onde ele está, podem me avisar?|Eu recompenso vocês.
+17cc Doug>Vocês sabem?!|1>Sim, ele estava em Alvanista.|Com a Nancy.
+183c Doug>Ah, é...?|Elwin e aquela moça...|1>E-espere um pouco!|O senhor não tinha mudado?|Doug>...
+18ee Doug>Devo muito a vocês.|Este é o caminho que Elwin escolheu.|Não direi mais nada...
+1958 Doug>Quem são vocês?|Não entrem sem pedir!
+1992 Merceeiro>Bem-vindo!
+19ac Merceeiro>Muito obrigado!
+19d0 Morador>Bem, o que vai ser o jantar de hoje...?
+19f8 Morador>Para entrar na mina Moria é preciso autorização.|Soube disso quando passei por Alvanista, em uma viagem.|Bem, o que vai ser o jantar de hoje...?
+1a9a Menino>Tomara que o papai volte logo...|Ele é pescador e quase nunca está em casa.
+1b18 Criada>Preciso limpar a casa...|Eu?|Eu moro e trabalho aqui.
+1b74 Velhinha>Antigamente até os espíritos apareciam...|Hoje, nem os elfos se veem mais...|Será um presságio de alguma coisa?
+1c16 Meio-elfa>Duzentos anos e ele não aprende a fazer um prato sequer...|Ah, eu sou meio-elfa.|Os elfos e os meio-elfos vivem mais que os humanos.|Aliás, já não nos vimos em algum lugar?
+1d2c Meio-elfo>Bem, o que vou fazer para o jantar...?|A minha mestra está me esperando em casa.|Se eu não voltar logo para cozinhar, ela reclama...|Ah, ela é minha mestra de magia.|E minha irmã mais velha.|Nosso pai era elfo.|Ele foi embora para algum lugar há alguns anos.|Vocês devem pensar: "E abandonou os filhos?" Mas deve ter tido os seus motivos.|Um dia ele volta.
+1f32 Meio-elfa>E a comida?|Anda logo!
+1f72 Meio-elfa>"Uma beldade gentil e inteligente", que todos nesta cidade admiram: euzinha!|Na verdade, eu sou mestra de magia!|1>...
+2012 Meio-elfa>Que tal a magia daquele dia?
+203a Meio-elfa>Ué?|Você é maga?|Quer comprar um livro de magia?|Qual deles vai querer?/<6:2><5:0>1. <9:bb>/2. <9:c6>
+20ee Meio-elfa>São 200 galds, está bem?
+211c {3} aprendeu <9:bb>.
+2140 Meio-elfa>São 1.000 galds, está bem?
+217c {3} aprendeu <9:c6>.
+21a0 Meio-elfa>Ora, que pena...
+21c8 Meio-elfa>Obrigada!
+21e6 Meio-elfa>Ora, o seu dinheiro não dá.
+2212 Meio-elfa>Essa magia você já sabe!
+2248 Meio-elfa>"Uma beldade gentil e inteligente", que todos nesta cidade admiram: euzinha!|Na verdade, eu sou mestra de magia!|1>...
+22e6 Lojista>Bem-vindo!
+2300 Lojista>Valeu!
+2316 Prefeito>Há uma festa lá embaixo.|Não quer participar?
+2356 Prefeito>Eu sou o prefeito de Venezia.|Esta é uma cidade de livre comércio, sem impostos...|Chegam mercadorias do mundo inteiro.|Aqui se consegue tudo o que se quer.|A propósito, de onde vocês vieram?|1>Viemos do sul de Euclid.|Prefeito>Por acaso, de Belladam?|Não havia lá um homem chamado Lenios?|1>Sim, ele é o ancião da vila.|Prefeito>O quê?!|É mesmo...?|Ele virou ancião da vila...|Lenios é meu irmão gêmeo mais novo.|Há dez anos saiu daqui para desbravar o sul de Euclid...|Se o virem de novo, mandem lembranças minhas.
+25f8 Menina>A guerra finalmente acabou...|Agora podemos viajar livremente para o exterior.|Eu queria ver um cavalo branco, ao menos uma vez.|Ele só aparece para donzelas puras. Que romântico!
+26d4 Menina>Ai, eu queria viajar para o exterior de vez em quando...|Midgards não dá, por causa da guerra...|E o navio para Alvanista não sai, porque o capitão é indeciso...|O que está acontecendo com o mundo?
+27ae (Estão jogando conversa fora.)
+27c4 Moradora>Estávamos falando de Demitel.|Demitel era um meio-elfo que usava magia.|Dizem que ele pesquisava magia nesta cidade e ajudava as pessoas.|Mas, há um ano...|...como se fosse outra pessoa, largou as pesquisas e se mudou para uma ilha no extremo oeste.
+2900 Moradora>Por que será?
+291c 1>Uma ilha no oeste?|4>A ilha do oeste...|Só dá para ir de navio.|Vamos ao porto.|Se pedirmos, talvez algum navio nos leve.
+29be (Estão jogando conversa fora.)
+29d4 Moradora>Estávamos falando de Demitel.|Na noite em que foi embora, a expressão dele parecia a de um possuído.
+2a5e (Estão jogando conversa fora.)
+2a74 Criança>A casa do prefeito é enorme!
+2a96 Senhora>Estamos dando uma festa.|Não quer participar?
+2adc Criança>É uma festa de aniversário!|É da irmã do amigo do filho do irmão do prefeito.|Não entendi nada.
+2b62 Irmã do amigo do filho do irmão>Eu sou a irmã!
+2b8a (Estão jogando conversa fora.)
+2ba0 Nancy>Vocês são...
+2bc2 1>Nancy?!|O que faz aqui?|Nancy>Uma viajante me trouxe até aqui.|Eu queria falar com ele pessoalmente...
+2c62 2>E então?|Como vão as coisas com o Elwin?|Nancy>É que...|1>(Parece que aconteceu alguma coisa de novo.)|2>Será que podemos ajudar?|4>Ei, isso é hora de ficar parando no caminho?|<6:2>Quer ajudá-la?
+2d7a Nancy>Eu até consigo...|...chegar à porta da empresa dele...|Mas, de repente, minhas pernas tremem...|...e não consigo entrar.|2>É só marcar um encontro com o Elwin, não é?|Deixe com a gente!
+2e6e 1>Desculpe por não poder ajudar.|Estamos com pressa...
+2eae Nancy>Elwin...
+2ece 1>Marcamos o encontro!|Ele pediu para esperar em frente à fonte da praça central.|Nancy>O-obrigada!|Nem sei como agradecer...|2>O Elwin está esperando.|Vá logo!|Nancy>Vou!
+2fd6 Nancy>Quero ser o apoio do Elwin, como esposa dele.
+301c Criada>A senhorita ganhou um piano de aniversário...|...mas, como vê, ainda falta muito.
+308c Criada>A senhorita só pensa no piano.|Parece que se diverte muito praticando.
+30dc Criada>O progresso da senhorita no piano é incrível!|Ela melhora a cada dia.
+3138 Morador>Agora vai haver uma apresentação de piano. Não quer ouvir?
+317c Moradora>Ela toca piano tão bem!
+31a0 Morador>Só podia ser a filha do prefeito!
+31c4 Menina>Ai, meu irmão só tem olhos para ela...
+3208 Funcionário>Que problema! Os navios pararam de vez.|O jeito é buscar as coisas em Euclid e na cidade de Miguel.
+329c Funcionário>Os negócios vão mal, mas temos os produtos criados por Elwin, o antigo presidente.|Com as vendas deles, acho que escapamos desta.
+332a Funcionário>Aliás...|A equipe que estuda a mina Moria disse que parece haver algo abaixo do último nível.
+33a6 Steven>Bem, vou sair para vender mais um pouco...
+33e4 1>Ué, o que o Elwin faz aqui?!|???>Hã?|O meu nome é Steven...|Steven>Espere aí...|Acho que o meu avô, que foi presidente, se chamava Elwin.|1>D-desculpe, não é nada...
+3518 Gerente financeiro>Temos que superar esta crise de algum jeito...|Dela depende o futuro da empresa.
+357c Zelador>Veio visitar?|Este prédio está à venda.|A empresa que ficava aqui faliu.|Eu sou o zelador.
+360e Professor>Eu sou o professor.
+3626 Criança>Um mais dois são três...
+3644 Criança>Por que, na divisão de frações, a gente vira a de baixo de ponta-cabeça?
+3682 Criança>Pi é 3,1415926535...|O que é pi?
+36d2 Criança>Tomara que chegue logo a hora da merenda...
+36f6 Criança>Agora é aula de matemática.
+3714 Criança>Andam aparecendo monstros ninjas!|De onde será que eles vieram?
+375a Criança>Esqueci a lição de casa e me puseram de castigo.
+3780 Professora>Esta é a Escola de Venezia.
+37a2 Moça>Aqui era uma importadora.|Como ela faliu, aproveitaram o prédio para abrir a escola.
+3810 Professor>Aqui é a sala dos professores.
+382c Morador>De onde vêm os monstros de Dhaos?|Até hoje ninguém sabe.|Se ao menos soubéssemos onde Dhaos está, daria para contra-atacar...
+38e4 Velhinho>A leste daqui há uma cidade de neve chamada Freezekeel.|Lá existe uma igreja...|Queria conhecê-la um dia.
+398c Senhora>Dizem que, bem ao sul da cidade de Miguel, há um continente onde é sempre noite.|Será verdade?
+39f0 Professora de música>Estamos na aula de música.
+3a1e Professora>Muito bem, pessoal!
+3a4e Criança>A, e, i, o, u, a, o, ó!|Está treinando a voz.
+3a98 Criança>Lá, lá, láááá!|Canta com toda a empolgação.|Até que vai bem.
+3ad6 Criança>O sooool de verão, nas costas, oh, yeah!|Futuro letrista>Escrever letra de música é difícil...
+3b48 Criança>Lá, lá, láááá!|Canta com toda a empolgação.|É meio desafinado.
+3b8c Criança>Tenho vergonha de cantar alto...
+3bba Criança>Lá, lá, láááá!|Canta com toda a empolgação.|Até que é afinado.
+3bfc Criança>Dó, ré, mi, fááá!|Canta com toda a empolgação.
+3c2c Menino>Quando eu crescer, vou me casar com a professora!
+3c64 Criança>Moço, você também estuda aqui?
+3c88 Secretária>Sou a secretária do presidente.|1>(Ela é igualzinha à Nancy...)|Secretária>Pois não?|1>Não, nada!
+3cfe Prefeito de Venezia>Ultimamente os negócios da cidade vão de mal a pior...|Que problema...
+3d68 Moça>Pelo câmbio e pelas ações, estamos mesmo em crise.|É tudo culpa de Dhaos!
+3dde Servente>Eu sou o servente da escola...
+3e14 Morador>Há uma história interessante neste cartaz.|"Dizem que neste mundo existem três armas sagradas."|"Uma é um anel, e outra seria uma espada."
+3eb0 Soldado>Sou um soldado enviado de Alvanista.|Vim prevenir crimes na cidade de Venezia.|Na verdade, eu nasci em Belladam.|Dizem que na loja de armas de lá há um livro bem antigo...|Já que é uma loja de armas, talvez ensine alguma técnica incrível de espada.
+3fe6 Espadachim>Mesmo contra monstros, a luta é para valer. Com a mente vazia, nada me abala!
+4046 Criança>Minha mãe me mandou fazer compras.
+406c Colecionador>O que vou colecionar agora...?
+4094 Colecionador>Ai, que fome...|Não quer trocar comida por este <8:184>?|Um melão e... ah, sim, alga kombu também.
+412a Colecionador>Ultimamente, ando preocupado com o meu cabelo...
+4164 Colecionador>Você não tem o melão e a alga kombu.
+418e Colecionador>Então, trocado!|<6:2>Você obteve <8:184>.<6:0>|Obrigado!
+41e4 A mistura das gomas está borbulhando.
+4204 Estão fazendo gomas.
+421a Há gomas que acabaram de ficar prontas.
+4232 Cozinheiro>E aí, tem feito sushi?
+4254 Cozinheiro>Eu sou do "Maravilhoso Mundo do Sabor", tá ligado?|Quero que mais gente prove este meu sabor!|E aí, vai encarar?
+42f6 Cozinheiro>Olha só a minha arte!
+4318 Você aprendeu a cozinhar Sushi.
+4344 Cozinheiro>Ora, essa!
+435e 1>Uma armadura incrível!|"Leve! Forte! Bela! Três em uma! Placas de Mythril!/<5:0>            <5:ff>50.000 galds"
+43d8 Chelsea>Estou praticando. Não me atrapalhe!
+440e Chelsea>Eu toco piano bem, não toco?
+4436 1>Com licença...
+444e Chelsea, filha do prefeito>Estou praticando!|Chelsea>Não fale comigo!
+4492 1>(Ela não toca muito bem...)
+44bc Chelsea>Hum!
+44d6 Chelsea>Então me ensine a tocar melhor!
+4512 1>Hã? Bem, eu...|Chelsea>Hunf!|Eu sabia!|Moça, me ensine você!
+45a2 2>Quem, eu?
+45be 2>...Está bem.
+45dc 2>Então, vamos começar aquecendo os dedos...
+4616 Chelsea melhorou um pouco no piano.
+464e Chelsea>Ah, moça!|Já estou me acostumando com o piano!|2>Então vamos praticar uma música um pouco mais difícil...
+46de Chelsea melhorou um pouco no piano.
+4716 Chelsea>Ah, {2}!|Eu melhorei um pouquinho!|2>Vamos nos esforçar, está bem?
+4788 Chelsea melhorou no piano.
+47ba Chelsea>Ah, {2}!|Eu melhorei um pouquinho!|Foi graças a você, {2}!|2>...Que é isso.
+4850 Chelsea>Venha me ensinar de novo♥
+4878 Chelsea melhorou no piano.
+48aa Chelsea>Ah, professora {2}!|2>Professora? Eu?|Chelsea>Eu melhorei mais ainda!|1>Puxa, que bom!
+4936 Chelsea>Hunf!
+4952 1>(Acho que ela ainda está brava porque eu disse que ela não tocava bem.)
+499a Chelsea>Professora {2}, eu vou me esforçar mais ainda!
+49ce Chelsea melhorou no piano.
+4a00 Chelsea>Professora {2}!|Foi graças a você!|Muito obrigada!|2>...Que é isso.
+4a78 2>Foi porque você se esforçou.
+4aa0 {2} recebeu o título "<9:19e>".
+4acc Chelsea>Sabe, professora {2}...|Para agradecer, quero que fique com uma coisa da minha coleção!|É raríssima, viu?
+4b72 Você obteve <8:18e>.

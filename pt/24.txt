@@ -1,0 +1,80 @@
+0000 4>Por ora, vamos perguntar sobre Edward por onde passarmos.
+0056 Loja do Gies
+0068 Espadachim errante>Estou em treinamento. Preciso me livrar dos pensamentos inúteis...
+00aa Espadachim errante>Você usa espada?|Então fique com este livro de técnica secreta.|Eu já o dominei.
+011c {1} aprendeu <9:96>.
+013e Viajante>Estou aqui em busca da iluminação.|Não me atrapalhe.
+018a Viajante>O que foi?|Por acaso quer este livro de técnica secreta?|Então são 12.000 galds!|<6:2>Quer comprar?
+020c Viajante>Francamente...
+0226 Viajante>O dinheiro não dá!!
+0240 {1} aprendeu <9:97>.<6:0>|Viajante>Hunf!
+0274 Viajante>Quem são vocês?|Aqui não tem nada!
+02b2 Andarilho>Somos andarilhos. Viajamos livres, sem rumo.
+02ea Andarilha>Ah, você usa espada?|Então fique com este livro de técnica secreta.|Eu já o dominei.
+034e {1} aprendeu <9:a1>.
+0370 Andarilho>Faz <14:510c>{c000} anos que viajo em busca do sentido da vida.|Mas até agora não achei.
+03e0 Capitão>O quê? Querem ir para Freyland?
+0414 Capitão>Este é o navio para Alvanista.
+0446 Capitão>A passagem, com comida e seguro, sai por <14:510e>{c000} galds cada. Para todos, <14:5110>{c000} galds.|Vamos?
+04ba Capitão>É uma pena, mas sem dinheiro não posso fazer nada.
+04f4 Capitão>Então, zarpar!
+050a Capitão>Até a próxima!
+0528 Marinheiro>Dizem que na Floresta de Treant mora um espírito.|Como era mesmo o nome?|Acho que era... Oringo...|...ou algo assim.|1>(Será que ele fala de <9:d8>?)
+05dc Marinheiro>A mina Moria?|A entrada fica bem ao norte daqui.
+0630 Marinheiro>Heh...|O mar está me chamando!
+0668 Marinheiro>Espíritos?|Não sei nada disso...|Será que não há algum na vila de Olive?|É uma vila bem antiga.
+0706 Marinheiro>Minha avó me contou uma vez...|...que, na Floresta de Bétulas Brancas, ao norte de Midgards, vive um animal misterioso.
+07a4 Marinheiro>Quer ir à mina Moria?|Mas dizem que ela acaba no quinto subsolo.|Um explorador comentou que talvez seja preciso algum item especial.
+0860 Marinheiro>Meu sonho é caçar tesouros pelos mares do mundo.|Quero largar logo esta vida!!
+08da Marinheiro>A brisa agradável do mar, o sol que brilha forte...|Eu queria fazer uma viagem de navio só com a Emily...|...mas levei um fora.
+0992 Marinheiro>Emilyyyyyy!|Volte para mim!!
+09d2 Marinheiro>A brisa agradável do mar, o sol que brilha forte...|Um dia vou viajar de navio só com a Cynthia.
+0a56 Marinheiro>Cynthiaaaaa!|Eu te amoooo!!!
+0a9c Viajante>A história do espírito?|Ah, eu conheço.|Há muito tempo, quando não havia monstros como hoje...|1>O começo eu já conheço...|Quero saber a continuação.|De quando o espírito da lua foi capturado pelos maus...|Viajante>Ah, sim. Bem...|Os maus prenderam o espírito da lua em um calabouço escuro, aonde o luar não chega.|Até que o veneno se espalhou pelo mundo e a humanidade se extinguiu.|Os maus também, é claro.|Mas não morreram todos.|Uma pequena parte dos humanos usou magia para erguer uma barreira onde o veneno não entrava.|E assim se passaram centenas de anos...|Os sobreviventes se multiplicaram e voltaram a formar um país.|Eu só sei até aqui.|Desculpe.
+0de6 Viajante>Não me atrapalhe.|Estou aqui, mergulhado nas minhas lembranças...
+0e38 Marinheiro>A história do espírito?|Ah, a que minha avó contava...|Há muito, muito tempo, quando não havia monstros como hoje...|1>O começo eu já ouvi...|Quero saber a continuação.|De centenas de anos depois que o veneno se espalhou pelo mundo...|Marinheiro>Ah, sim. Bem...|As pessoas de dentro da barreira esqueceram até para que ela servia.|Achavam que lá fora era o mundo das trevas e que quem saísse nunca mais voltava vivo.|Séculos se passaram assim, até que surgiu um jovem soldado, leal ao seu país.|Um dia, ele foi explorar umas ruínas no subsolo.|E o que encontrou lá foi o espírito da lua!|A beleza do espírito roubou o coração do soldado.|Ele se apaixonou pelo espírito da lua.|Mas o rei daquele país prendeu o espírito outra vez.|Queria usar o seu poder.|Eu só sei até aqui.
+1230 Marinheiro>Olhar o mar parece que deixa o coração maior.
+1270 Sammy>Bem-vindo♥|Esta é a loja do mestre Gies!
+12b2 Sammy>Obrigada, moço♥
+12d8 Senhor>Esta ferraria e loja herdou a arte do mestre anão Gies.|É barato, e a qualidade não tem comparação com a das outras armas.|Vale a pena comprar!|Ah, sim, vou lhes ensinar o segredo de ficar rico.|Sabem as chamadas "mercadorias de comércio"?|São itens cujo preço de venda muda de loja para loja.|Usando isso, dá para ganhar um bom dinheiro!
+14b2 Artesão>Hoje vou terminar o trabalho mais cedo...
+14ea Artesão>E aí?|Você não tem marfim?|Quero fazer uma escultura.|Em troca, eu faço uma coisa boa para você.
+1588 Artesão>Opa, você tem marfim!|E aí, topa o negócio?
+15dc Artesão>Tch, então caia fora!
+15fe Artesão>Certo, negócio fechado!|Esperem umas duas horas.|Vou fazer primeiro a de vocês...
+1678 Artesão>Velho, me dê uma mãozinha aqui!
+16aa Artesão>Dizem que restam poucos elefantes, por causa da caça ao marfim.
+16e0 Ten>Desculpe, acabou tudo!
+1702 Ten>Bem-vindo! Tenho uns itens bem curiosos.
+173a Ten>Obrigado!|Pela compra, eu lhe dou uma peça da minha coleção.|É uma coisa raríssima, viu?
+17d2 Você obteve <8:18d>.
+17ee Ten>Pode parecer caro, mas vale cada gald.
+1830 Artista>Não quer ouvir a nossa imitação "♥♥♥"?
+186a Artista>Então, escute só!
+188a Artista>E aí? Ficou parecido?
+18a8 Artista>Da próxima vez, ouça, hein?
+18c2 Artista>Nós somos os Imitadores!|Não quer ouvir uma imitação de vozes?
+191a Artista>Não quer ouvir a nossa imitação "Dia de Cozinhar"?
+1958 Artista>Então, escute só!
+197a Artista>E aí? Ficou parecido?
+1998 Artista>Da próxima vez, ouça, hein?
+19b6 Ogael>Arte ninja, Jiraiya!
+19d6 Ogael>Uquiu?
+19ee Mitchell>O que vale é o amor!
+1a10 Artista>Não quer ouvir a nossa imitação "???"?
+1a4a Artista>Então, escute só!
+1a6a Artista>E aí? Ficou parecido?
+1a88 Artista>Da próxima vez, ouça, hein?
+1aa2 Artista>Não quer ouvir a nossa imitação "A Luta Sem Fim"?
+1ae6 Artista>Então, escute só!
+1b08 Artista>E aí? Ficou parecido?
+1b26 Artista>Da próxima vez, ouça, hein?
+1b44 Criancinha>Eles sabem fazer um monte de vozes!
+1b7c 3>Se é para falar da última moda em Alvanista, só pode ser...
+1bd8 4>Como falam...|Estou morrendo de tédio.
+1c1e Artesão>Ficou pronto!
+1c34 Artesão>Desculpem a demora!|Marfim é para fazer <8:9d>!|Com o seu material deu para fazer <14:510c>{c000} de <8:9d>!
+1cac Você obteve <8:9d>.<6:0>|Artesão>Se conseguir mais marfim, traga aqui!
+1d04 4>Certo, vamos indo.|Ué, e {5}?|3>Disse que ia esperar lá fora.
+1d62 3>Então, até mais, Sammy!|Sammy>Tchau, moça!
+1dae 5>Até que enfim!|Cansei de esperar!

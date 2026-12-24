@@ -1,0 +1,73 @@
+0000 Ymir, a Floresta do Espelho d'Água
+0010 1>Vamos depressa!!
+0026 Floresta de Bétulas Brancas
+0030 1>{3}!!|Onde está {2}?!|3>Hã?
+0076 3>Então, é que...|4>Vamos logo até lá!
+00ae 3>Vamos embora?
+00c2 3>Vamos embora.
+00d2 3>Ah, eu vou procurar em outro lugar!
+0108 Guarda>Ultimamente, mais humanos andam passando por aqui.|O rei de Alvanista liberou a entrada sem permissão para todos, menos para os meio-elfos.|É, só os meio-elfos ficaram de fora.
+01ba Guarda>Dizem que nenhum meio-elfo pode entrar na aldeia dos elfos.|É melhor sair daqui logo, antes que alguém prenda vocês.
+0234 Guarda>Vocês parecem humanos.|Cuidado com os lagartos que vivem na floresta.
+0290 Você já tem itens demais. Não dá para carregar mais.
+02c2 Você obteve o fungo raro (<8:4e>).
+02ee 4>Hum?
+0300 2>O que foi?|4>Tive a impressão de que algo se mexeu atrás daquela árvore...|1>Não será só impressão?|2>Serão os animais da floresta?|4>É, pode ser...
+03b4 3>Vamos sair desta floresta, né?|Aaai, que tédio!
+03f4 {4}/Que problema...|{4}/<9:d8> está no fundo desta floresta...|{4}/...mas não podemos levar {3} até lá.|{1}/E também não dá para deixar {3} sem companhia...|{3}/Tudo bem, eu espero.|{4}/Desta vez é verdade mesmo?|{3}/Acho que sim...
+04fc 4>É verdade, meio-elfos não podem passar daqui.|1>Mas não podemos deixar {3} para trás...|3>Tudo bem, eu espero.|4>Está bem. Desculpe.
+05aa Guarda>Quem são vocês?|Daqui para a frente, só elfos podem entrar.|Vão embora já!
+061e 1>Temos permissão.|Veja este <8:39>.|Guarda>De fato, é o brasão do reino de Alvanista.|Certo, podem passar!
+06b0 1>Não dá mesmo?
+06ce Guarda>Não!
+06e2 Guarda>Que insistência!
+06f8 1>Vamos ajudar {2}!
+0716 2>Vou indo.
+072e 4>É esta a floresta onde dizem que há um unicórnio?|2>Sim, acho que é...
+078c {1}/{2}, o que foi?|{4}/Bem, {2} deve ter alguma ideia...|{4}/Mas só aparecer para mulheres, e ainda por cima para donzelas puras...|{4}/Pode ser mensageiro dos deuses, mas que cavalo mais caprichoso...
+0856 {2}/Não é um cavalo, é um unicórnio!|{4}/Para mim, dá no mesmo...|{1}/Bom, esta floresta parece segura. Vá com {3}.
+0900 3>E-eu também?|Bem, é que eu...
+093a 3>T-tá bom, já entendi!|{2}, vamos...
+0974 {3}/E-eu vou por ali, e você vai por lá, tá?|{2}/O q-que foi?/{3}?
+09e0 {2}/Ah, espere...|{2}/...O que será que deu em {3}?
+0a34 2>Ah! Um unicórnio... É verdade...
+0a70 2>Será que ele não vai se assustar e fugir?
+0a96 2>Com licença...
+0aac Unicórnio>Deseja algo de mim,|minha encantadora jovem?
+0afa 2>Que bom... Você entende a língua dos humanos.
+0b32 2>Será que poderia me ouvir?|É algo importante, que envolve a vida das pessoas e dos animais deste mundo.
+0bb2 {2}/Eu me chamo {2} Adenade e sou clériga.|{2}/Na verdade...
+0bf8 4>...|1>...|4>Que tédio...|1>É...|4>Quando as duas voltarem, que tal um passeio pela floresta?|1>Boa ideia.
+0cb0 4>Aliás...|1>...?
+0ce0 {4}/{1}, o que você sente por {2}?
+0d14 1>O que eu sinto...?|Como assim?
+0d50 4>Quer dizer...|...
+0d88 4>Não, deixa para lá.
+0da8 1>Agora fiquei curioso...
+0dc8 4>...
+0de0 1>O que foi?|4>Sinto algo maligno na floresta...
+0e22 1>O quê?!
+0e36 2>...|A nossa situação é essa que acabei de contar.
+0e80 2>Não acredita em mim?
+0ea4 2>Não sei explicar melhor do que isso...|Por favor, acredite em mim!
+0f04 Unicórnio>Cuidado!!
+0f22 ???>O NOME DO MEU MESTRE É DHAOS!|POR ORDEM DELE, VIM BUSCAR A SUA ALMA!!
+0f84 1>{2}!!
+0f98 1>{2}, você está bem?!|2>Eu estou bem...|Mas...
+0fec 3>Vocês estão bem?!|O que foi que aconteceu?
+102a 2>Aguente firme...
+1044 Unicórnio>Eu acredito no que você me contou.|2>Hã?|Unicórnio>Não há uma única sombra no seu coração...|Mudarei de forma e serei a sua força...
+110a Você obteve <8:e0>.
+112c 4>O unicórnio é o símbolo da arte sagrada.|Com isso, dá para reviver Yggdrasil!
+118a 2>Sim!|Sinto em <8:e0> o poder sagrado da arte.|1>Certo, então vamos à Floresta dos Espíritos!|Aliás...
+1218 {1}/{3}, por que você estava ali?
+1244 {1}/{3}, aonde você tinha ido?
+126e 3>É, é que...|Eu... eu achei que...|...o unicórnio não ia querer me ver, sabe...|1>Hã?
+1306 3>É q-que eu já tive namorado...|E aí...|1>?????
+1354 3>A-ai, que chato!|Enfim, eu não posso ver o unicórnio e pronto!!|Vamos logo para a Floresta dos Espíritos!!|<6:2>O que vai fazer?/<5:0>1. Ir de uma vez/2. Ir a pé
+141a 1>Você quer sair da floresta?
+1440 1>E {3}?|2>Ah, precisamos procurar...
+1474 {2} recebeu o título "<9:19b>".
+14a2 6>Vamos à vila ninja?
+14c4 6>Então, vamos!
+14e0 6>Entendi...

@@ -1,0 +1,20 @@
+0000 Caverna das Areias Quentes
+000c 1>Vou usar a Chave de Lava.
+0028 1>Está trancada...
+004a 1>Este é...|<9:d2>...|><9:d2>/O que querem de mim?!|4>Quero fazer um pacto com você.|><9:d2>/Hehe...|<9:d2>/Vocês têm um bom olhar.|<9:d2>/Muito bem...|4>Verdade?|><9:d2>/Se conseguirem me vencer!!
+0154 <9:d2>/Hmmm...|<9:d2>/Resistir às minhas chamas, que queimam até rochas...|4>Então, vamos ao pacto.|><9:d2>/Muito bem...|<9:d2>/Mostre o anel de granada.
+0208 4>Agora rogo ao espírito do fogo:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+0288 {4} já pode invocar <9:d2>.
+02ba 1>Isto é...|É um livro de magia!
+02ec {3} aprendeu <9:b8>.
+030e 1>Mas comigo não adianta nada...|Vou pôr de volta...
+0364 1>Isto é...|É um livro de magia!
+0396 {3} aprendeu <9:b9>.
+03b8 1>Mas comigo não adianta nada...|Vou pôr de volta...
+040e Você obteve <8:162>.
+042e 1>Isto...|Para que serve?|4>Não é só um anel?|1>Mas o que ele faz em um lugar destes?
+04a0 1>O q-que é isto?|Saiu uma faísca!|4>Ora, que interessante!|Com isso, talvez dê para acionar coisas de longe.
+052a 1>Droga!
+0540 1>Não abre...
+055c 1>Este pergaminho é de arte ninja.
+057c {6} aprendeu <9:b3>.

@@ -1,0 +1,21 @@
+0000 Fundo da Floresta de Treant
+0014 1>Então este é o tronco sagrado de que o elfo arqueiro falou?|5>Deve ser...|Nunca vi um material tão incrível para arco!|1>Com isto, dá para reforçar o seu arco.|5>É mesmo!
+00e8 Você obteve <8:44>.
+0108 1>Então, vamos voltar?|<5:0><6:2>Quer voltar agora?
+0146 O TP de {4} acabou.|Assim não dá para manter a força de <9:d8>.
+0192 O que vai fazer?/1. Abrir o menu/2. Voltar até a lápide
+01d0 Bushbaby>Ocê já qué voltá?
+01fc Bushbaby>Se ocê pega um baú, os outro some tudo!
+0244 Bushbaby>Pode tê baú escondido onde num dá pra vê, sô!
+028e Bushbaby>Tem mais bicho que nem eu, que fala que nem gente!
+02d4 Bushbaby>Acho mió num saí pegando baú à toa, sô!
+031e Bushbaby>Essa floresta tem um feitiço misterioso!
+0364 Bushbaby>Os tesouro daqui tem tudo noutro canto do mundo. Se perdê um, num carece de chorá!
+03c2 Bushbaby>Foi a força misteriosa da floresta que me ensinô a falá!
+040e Bushbaby>Os baú daqui tão tudo preso por uma força misteriosa!
+045a Bushbaby>Antes de saí, vê se num esqueceu nenhum baú, sô!
+04a4 Jizo/"Aqui é a entrada do fundo de Treant."
+04c6 Jizo/"Eu mostro o caminho no mar de árvores."
+04e4 Jizo/"O leste traz boa sorte."
+04fc Jizo/"Há de haver, há de haver, um belo tesouro."
+052c Jizo/"O tesouro está perto."

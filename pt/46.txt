@@ -1,0 +1,27 @@
+0000 Caverna dos Espíritos
+000c Há um interruptor.|Quer apertar?
+0038 "Se deseja romper o selo, diga a palavra-chave."|<5:0>1. O  2. KI  3. SU  4. YO
+0098 1. A  2. KU  3. TA  4. CHI
+00bc 1. I  2. KA  3. RI  4. RU
+00e0 1. DA  2. DO  3. RA  4. N
+0104 "A porta se abrirá..."
+011c "Errado!"
+0128 "Faz sentido, mas está errado!"
+0142 Ídolo de Argila>Ah, tá aquiii!
+0164 1>Que lugar é este?
+0178 <9:d1>/Queeem entrou no meu territóóório?!
+01ae <9:d1>/Eu me rendooo!|4>Certo, então vamos ao pacto.|><9:d1>/Eu quero o anel de rubiii!
+020e 4>Agora rogo ao espírito da terra:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+028e {4} já pode invocar <9:d1>.
+02c0 Ídolo de Argila>Perdidooo... Perdidooo...
+02e4 Ídolo de Argila>Eu me perdiii...|Me levem até os outrooos!|<6:2>Quer levar o ídolo?
+035a Ídolo de Argila>Me leveeem!
+037e Ídolo de Argila>Brigadooo!
+039e Ídolo de Argila>Falta um de nóóós...|Vocês não viram eleee?
+03f0 Ídolo de Argila>O que é, hein?|Quer brigaaar?|<6:2>Quer lutar?
+0446 Ídolo de Argila>Que chatooo...
+0468 Ídolo de Argila>Inútil, inútil, inútiiil!
+0492 Ídolo de Argila>Uééé?|Por que o alarme tocouuu?
+04da 1>Isto é...|É um livro de magia!
+050c {3} aprendeu <9:c3>.
+052e 1>Mas comigo não adianta nada...|Vou pôr de volta...

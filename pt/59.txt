@@ -1,0 +1,50 @@
+0000 Mapa de treinamento
+000c 1>{5}... Que tal descansar um pouco?
+003a 5>Ah, {1}...
+0054 {1}/Você ficou chateado com o que {3} falou?
+0082 5>Bem, isso também.
+00a4 5>Mas o que mais me incomoda é você.
+00d6 1>...?
+00ec 5>Você com a espada, eu com o arco, mas a gente sempre treinou junto.
+0134 5>Só que você ficou mais forte em um tempo que correu diferente do meu.
+0176 5>Sei lá... isso me deixa aflito...
+01ac 5>Ei, {1}... Você sonha com o pessoal da vila de Toltus?|1>Sonho...
+0214 5>Eu tenho sonhado toda noite.
+0238 5>Penso no dia em que a vila foi atacada e não consigo mais dormir.
+0276 5>Atirar com o arco me distrai um pouco...
+02b8 {5}/{1}... Sabia?|{5}/Ami gostava de você...
+0312 {5} ganha experiência por este treino.
+0342 SUBIU DE NÍVEL!
+035e SUBIU DE NÍVEL!/NOVA TÉCNICA!
+0390 SUBIU DE NÍVEL!
+03ac SUBIU DE NÍVEL!/NOVA TÉCNICA!
+03de {5} recebeu o título "<9:1ca>".
+0408 3>O que você está fazendo?|5>Nada.|3>Nada? No meio da madrugada...?
+046a 5>O que eu faço é problema meu!|3>...Você ficou chateado porque eu disse que você parecia fraquinho.
+04d2 5>Não é nada disso.|3>Então o que é?
+0512 5>Já disse que não é nada! Se não quer nada, vá embora!
+0566 3>...|...Tá bom... Já vou.
+05a2 5>Espere...|...Desculpe, falei alto demais...
+05f0 3>...Eu...|Tenho que pedir desculpas para você...
+0632 5>Você disse alguma coisa?
+064e 3>Nada!
+066a 3>Olha, vê se não pega um resfriado, hein! Vai atrapalhar todo mundo!|5>E você, vê se não come demais de noite e fica com dor de barriga!
+06f8 3>Não é da sua con-ta!|Boa noite!
+0736 {5} ganha experiência por este treino.
+0764 SUBIU DE NÍVEL!
+0780 SUBIU DE NÍVEL!/NOVA TÉCNICA!
+07b2 SUBIU DE NÍVEL!
+07ce SUBIU DE NÍVEL!/NOVA TÉCNICA!
+0800 5>Droga...
+0816 5>Fraquinho?
+082e 5>Ora, faça-me o favor!
+084a 5>Aquela boba!
+0862 5>Eu não vou ser um peso para ninguém!
+0892 5>Não vou mesmo!
+08b4 5>Ela vai ver só...
+08d0 5>Vou mostrar para ela do que sou capaz!
+08f0 {5} ganha experiência por este treino.
+0920 SUBIU DE NÍVEL!
+093c SUBIU DE NÍVEL!/NOVA TÉCNICA!
+096e SUBIU DE NÍVEL!
+098a SUBIU DE NÍVEL!/NOVA TÉCNICA!

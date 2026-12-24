@@ -1,0 +1,31 @@
+0000 {2}/{1}!|{2}/Que bom... Você está bem.
+0042 1>Sim, estou ótimo.|Então, vamos!
+007a 3>Ai, por um momento achei que tudo estava perdido!
+00b2 5>{1}, você está inteiro!
+00d0 {4}/{1}, parece que só se passa por aquele círculo mágico com um item especial.
+011c 6>Você está bem?
+0138 Vigia>A equipe de pesquisa me avisou.|Podem passar.
+0180 1>É um livro de magia!
+01a0 {3} aprendeu <9:cd>.
+01c2 1>Mas comigo não adianta nada. Vou pôr de volta.
+0202 Você forçou a porta com <12:510a>{c000}.
+0228 1>Com as mãos vazias não dá...
+0248 Há uma alavanca.|Quer puxar?
+0272 1>Está muito bem fechada.
+0290 1>Certo, vamos em frente!
+02ae 1>Falta gente do grupo!|Preciso ajudar.
+02e0 Há uma alavanca.|Quer puxar?
+030a "Há uma passagem secreta neste andar."
+0324 1>Parece que é aqui.|Mas não há castelo nenhum...|4>É...|Mas, pelo que Lundgrom contou...|...acho que ele escondeu mesmo o castelo em uma fenda do tempo, para que não o vejam deste mundo.|E o castelo só aparece quando os monstros dele entram ou saem...|2>Então, com a Espada do Tempo...?|4>Isso!|Ela controla o tempo, então pode tornar visível o castelo de Dhaos.|1>Certo, vamos tentar!
+0502 1>Espada do Tempo!|Arranque o castelo de Dhaos da fenda do tempo!!
+0554 4>Isso, bem como imaginei!|Não achei que daria tão certo.|1>Aliás, como vamos chegar até lá?|4>Ah...
+05fa 4>O vento é forte demais, não dá para ir de Rheabird...|1>Ué?!|A Espada do Tempo está brilhando, toda branca...
+066e Ninja>Hahahaha!|Se não derrotarem a gente, não passam daqui!!
+06be Ninja>Huhuhuhu!|Enquanto não nos derrotarem, não passarão daqui!!
+070e Ninja>Hohohoho!|Se não nos derrotarem, queridos, daqui não passam!!
+0764 Ninja>Hihihihi!|Se num derrotá nóis, daqui cês num passa!!
+07b6 DARKEYE?>Gihihihihi...|Vou fazer lavagem cerebral em vocês também!|E então vão servir àquele senhor... ao senhor Dhaos!!|E, acima de tudo, o mérito vai ser meu! Gihihihihi...
+08a4 SEALEYE?>Vocês vieram, seres inferiores... riores... riores...
+08e4 SEALEYE?>Eu lhes darei... darei... darei...|...a cena mais linda deste mundo... mundo...|Uma morte coberta de sangue... sangue...
+0986 1>Que bom, você está bem!
+09a8 Vigia>Sinto muito, mas daqui para a frente ainda estamos pesquisando.|Queiram se retirar.

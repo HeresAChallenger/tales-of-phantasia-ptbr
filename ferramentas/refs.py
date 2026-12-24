@@ -1,4 +1,11 @@
 from arq import *;import struct,collections
+def tam(x,b):
+    "tamanho, em bytes, do código de controle em b (13 e 14 podem levar uma conta de tamanho ímpar)"
+    c=x[b]
+    if c==13:return 7 if x[b+2]==0x80 and x[b+8]==0xc0 else 13
+    if c==14 and x[b+4]==0x10 and x[b+5]!=0xc0 and x[b+8]==0xc0:return 7
+    if c==14 and x[b+6]==0xc0 and x[b+7]==0x10 and x[b+10]==0xc0:return 9
+    return 6 if c==10 else 4
 def msgs(x,o):
     "limites das mensagens; algumas começam em endereço ímpar"
     a=o;L=[]
@@ -11,7 +18,7 @@ def msgs(x,o):
         if not ok(a) and not ok(a+2) and (ok(a+1) or ok(a+3)):a+=1
         b=a
         while b<len(x)-1 and x[b:b+2]!=b'\0\0':
-            b+=(6 if x[b]==10 else 4) if x[b+1]==0 and 5<=x[b]<=14 else 2
+            b+=tam(x,b) if x[b+1]==0 and 5<=x[b]<=14 else 2
         L.append((a-o,b+2-o));a=b+2
     return L
 if __name__=='__main__':

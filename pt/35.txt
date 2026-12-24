@@ -1,0 +1,111 @@
+0000 1>Parece que não dá para ir além daqui...
+0038 1>Sem uma <8:9b>, não dá para descer...
+006e 1>Não há ninguém...|Aonde será que ele foi?
+00a8 1>Com as mãos vazias não dá para derrubar esta parede...
+00de 1>Quantos livros de adivinhação...|Também há livros sobre espíritos.
+0124 <9:cf>/Que d-dor...
+0140 <9:cf>/Que d-dor...|<9:cf>/Socorro...
+0174 4>Isto parece o mundo demoníaco de que tanto falam!|Está cheio de miasma, e há demônios de lá aqui dentro!|Se virmos algum, vamos fugir!|Não temos chance nenhuma!!
+022a 2>O q-que vamos fazer?!
+024e 4>A causa de tudo é o miasma.|Sem ele, esses demônios não conseguem viver!
+02a0 4>Aquilo é um vento cortante!
+02c0 1>Vento cortante?|4>Quem encosta nele fica em tiras!|2>Mas por que há uma coisa dessas aqui?|4>Com certeza o espírito do vento enlouqueceu e o criou.
+0368 <9:cf>/Então vocês...|<9:cf>/...acabaram com o miasma...|4>Pela ordem do antigo anel, quero fazer um pacto com você, que rege o vento.|><9:cf>/Ora!|<9:cf>/...Esses desenhos, o som gostoso dessas aldravas e a energia que sinto no anel...|<9:cf>/Um humano concluiu a arte da invocação. Que feito!|4>Então...!|><9:cf>/Serei a sua força.|<9:cf>/Mas, antes, tenho um pedido.|4>Um espírito, pedindo algo a um humano?|><9:cf>/Sim. É que...|<9:cf>/Do jeito que está, em breve qualquer pacto conosco vai ser totalmente inútil.|4>Não entendi.|O que quer dizer?|><9:cf>/O mana, a fonte da nossa força, está sumindo do mundo.|<9:cf>/Com isso, os espíritos e a magia vão desaparecer.|4>O quê?!|Mas por quê?!|><9:cf>/Visitem Yggdrasil, a árvore do mundo que cresce na Floresta dos Espíritos.|<9:cf>/Se levarem isto, poderão encontrar o espírito da árvore.|<9:cf>/Se o ouvirem, talvez ainda dê para evitar tudo isso.|4>...|Está bem, vamos até lá.|Antes, quero perguntar uma coisa.|Uma garota não se perdeu sozinha neste vale?|Diga-me, por favor.|><9:cf>/Nestes últimos meses, só vocês vieram ao vale.|<9:cf>/Não vi nenhum outro ser humano...|4>É mesmo...?|><9:cf>/Então, vamos ao pacto.|<9:cf>/O anel de opala...
+08fe 4>Agora rogo ao espírito do vento:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+097e {4} já pode invocar <9:cf>.|Você obteve <8:36>.
+09ca {4} recebeu o título "<9:1b2>".
+09f4 1><9:cf> não está aqui...|Será mesmo por causa do miasma...?
+0a3a Bart>Vocês conseguiram?!|O vento voltou a ser como antes!|4>Sim...|Bart>E então?|4>Não há sinal de que a sua filha tenha entrado no vale.|Perguntei também ao espírito, que voltou ao normal...|Bart>É mesmo...?|Aonde será que ela foi...?|Onde está {3}?|2>Não desanime, por favor.|Vamos perguntar por ela na próxima cidade também.|Bart>...|Obrigado.
+0c2e 4>Certo, então vamos à tal Floresta dos Espíritos de que <9:cf> falou.|2>Se não me engano, fica ao sul da vila de Belladam.|4>Isso mesmo.
+0cc8 1>Ah, parece que dá para mover aquela pedra.|Se eu tapar o buraco com ela...
+0d12 Quer descansar?
+0d28 3>Pai, Yggdrasil reviveu!|Bart>Yggdrasil?|3>É a árvore sagrada da Floresta dos Espíritos.|Bart>Vocês reviveram a árvore sagrada?!|Que coisa incrível!|Então a viagem acabou?|3>Ainda nã-não♥|Falta a gente fazer umas coisinhas.|Não se preocupe, eu volto, com certeza!
+0e86 Bart>Conheço uma lenda de Midgards...|...sobre um espírito que rege a energia da vida, a origem da vida das pessoas...
+0f1a Bart/Talvez isso tenha a ver com a força da sua arte sagrada, {2}.
+0f64 Bart>Ele tem o poder de salvar vidas, não é?|Dizem que tem a forma de um cavalo.
+0fc4 Bart/Então, cuidem bem de {3}.
+0ff4 Bart>Os filhos crescem sem a gente perceber...|Parece que ainda ontem ela era uma criança...
+1088 Bart>Levem isto.|Será que ajuda vocês?
+10d0 Você obteve <8:16a>.|<6:0>{3}/Obrigada, pai!
+1112 Bart/Cuidem bem de {3}.
+113a Bart>Ah, sim, é melhor levarem <6:2><8:96><6:0> e <6:2><8:9b><6:0>.|O vale tem muitos lugares perigosos.|Acho que vendem em Hamel...
+11fe Homem>Quem são vocês?|Isto não é lugar para vocês.|Vão logo embora.
+126c Velhinho>Quem são vocês?|Não vão entrando assim na casa dos outros!
+12ce Velhinho>Esta casa estava vazia, então fiquei com ela.
+1310 Velhinho>Hum?|Você é elfa?|3>Ah, não, eu sou meio-elfa...|Velhinho>Para mim, tanto faz.|Tenho uns livros de magia. Quer comprar um?|<6:2><5:0>1. <9:c2>/2. <9:bf>
+140a Velhinho>São 250 galds. Está bem?
+1436 {3} aprendeu <9:c2>.
+145a Velhinho>São 800 galds. Está bem?
+1486 {3} aprendeu <9:bf>.
+14aa Velhinho>Se não quer nada, vá logo embora!
+14e2 Velhinho>Se já terminou, vá logo embora!
+151a Velhinho>O dinheiro não dá!
+1538 Velhinho>Essa magia você já sabe!
+156e Velhinho>Cadê a garota da magia?
+1598 Cozinheiro>Tem feito gratinado... sô?
+15d0 Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor", sô!|Quero levar este sabor a mais gente, sô!|Não quer conhecer o meu mundo também... sô?
+167e Cozinheiro>Vou lhe ensinar este prato, sô!
+16a8 Você aprendeu a cozinhar Gratinado.
+16da Cozinheiro>Oh, que lástima, sô!
+1702 4>Emprestar o próprio corpo à alma de uma amiga, que vagava sem conseguir se vingar...|2>Será que {7} foi para o céu?|1>Foi, sim. Com certeza.
+17b4 {4}/Isso só foi possível porque {3} tem talento para a magia...
+1800 4>Que coisa espantosa!
+1820 2>{7}!|Ah... Desculpe... Você é {3}, não é?
+1870 3>Tudo bem, não liga!|Você é {2}, né?|A culpa é minha, que continuo com esta cara.
+18f4 3>E assim?|2>Ah...|Sim, fica muito bem em você.
+1940 3>E a roupa também... Prontinho!
+1962 3>Obrigada por ajudar {7}, tá?|Agora sou eu que vou ajudar vocês♥|4>É o mesmo rosto, mas o jeito de falar mudou tanto que chega a ser estranho...|3>Ah, este é o meu jeito mesmo, me perdoa!|Ah, é!|Isto é do meu pai, para agradecer.
+1ac8 Você obteve os Anéis do Pacto <8:156> e <8:161>.<6:0>|3>Vai, vamos!|1>Certo, rumo a Alvanista!!
+1b4a 1>Então aqui é...|4>...o Vale Solitário, onde mora o espírito do vento.|Dizem que tudo neste mundo tem um espírito.|A maioria ainda não foi confirmada, mas já se sabe que os quatro grandes espíritos existem.|1>Quatro grandes espíritos?|4>Sim, os da terra, da água, do fogo e do vento.|O do vento, <9:cf>, é um deles.|2>Então agora vamos pedir a ajuda de <9:cf>?|4>Bem, não vai ser tão fácil, mas pode-se dizer que sim.|Na verdade, o pacto com um espírito exige um anel rúnico.|Eu o chamo de "Anel do Pacto".|Primeiro, vamos conseguir um.
+1dde {1}/Exige...? {4}, não foi você que criou a arte da invocação?|{4}/Na verdade, havia documentos antigos.|{4}/Eu os estudei e completei a arte.|{1}/Sem ajuda de ninguém? Que incrível, {4}!|{4}/Os cabeças-duras da academia diziam que era impossível.|{4}/Bem, vamos entrar naquela casa.|{4}/Quero falar com um homem.
+1f3c Bart>{3}!|3>Desculpa... É que...|Bart>Tudo bem, o que importa é que você voltou...|3>Pai, me desculpa...
+1fd4 4>Com licença, o senhor é Bart?
+200c Bart>Ora!|Vocês são os do outro dia...
+2044 4>Vocês já conheciam Bart?|1>Não, não é bem isso...
+20b4 Bart>E você é...?
+20ce {4}/Eu sou {4}. Quero tentar um pacto com o espírito do vento.
+2106 Bart>É melhor esperar um pouco.|Lembra do terremoto de outro dia?|Desde então, os espíritos andam agitados.|Sozinho não dá para chegar perto, e a causa ainda é um mistério.|4>Entendo, mas tenho pressa.|Também quero que me venda o anel rúnico que está com o senhor.|É claro que pago o que ele vale.|Bart>...|Não sei como você soube do anel...|...mas, se atender a um pedido meu, eu o dou de graça.|4>Como assim?|Bart>É que a minha filha sumiu há alguns dias.|Talvez tenha ido ver os espíritos, preocupada com eles.|4>Uma garota, sozinha?|É perigoso demais!|Bart>Ela não pensa antes de agir... Eu já não sei o que fazer.|4>Certo, eu aceito.
+242e Bart/O nome dela é {3}. Usa rabo de cavalo.
+2466 Bart>Não sei a quem ela puxou, é uma moleca!|Enfim, chama muita atenção.|4>Está bem, vamos procurá-la.|Bart>O espírito do vento deve estar depois da ponte suspensa, no fundo do vale.|Cuidem da minha filha.
+252c Você obteve o Anel do Pacto <8:159>.
+2556 {1}/Ufa, enfim chegamos à casa de {3}.
+2582 1>{3}?
+2594 3>Pai, seu mentiroso!!|A mamãe não morreu coisa nenhuma!|Bart>O q-q-quê...?
+25f6 Bart>V-você a viu?
+2614 Bart>Entendo...|3>Por que a mamãe foi embora de casa?
+266a 3>Foi traição?
+267e Bart>Q-que é isso, de onde você tirou essa ideia?|4>Os elfos escolheram se unir como povo...|Se não me engano, foi isso, não foi?
+2710 Bart>Exatamente...|Até uns dez e poucos anos atrás, elfos e humanos viviam juntos.|Mas, um dia, de repente, eles passaram a detestar os humanos...|Não queriam que o sangue dos elfos se misturasse ao nosso e foram morar na Floresta de Ymir.
+2804 Bart>É claro que nem todos os elfos pensavam assim.|Muitos foram separados à força dos seus humanos.|Luce e eu fomos só mais um desses casos.
+28c2 Bart>Luce!!
+28dc Bart>Você vai mesmo embora?|Luce>Vou...|Bart>...|Por quê?|Por que não podemos mais viver juntos?
+297c Bart>Luce, pense melhor!|Luce>...|Bart...|Bart>Juntos... mais uma vez...|Luce>...
+2a20 Bart>Luce, por quê?!!
+2a46 Elfo>A distância entre os povos era maior do que se imaginava.|Pensem outra vez no que vocês, humanos, já fizeram e no que pretendem fazer...|...e em como isso é tolice.|Bart>O quê? O que isso quer dizer?|Elfo>Enquanto não fizerem isso, nunca mais apareceremos diante dos humanos.
+2ba2 Bart>O que será que isso quer dizer...?|Luce...
+2be4 1>A tolice que os humanos pretendem fazer?
+2c18 Bart>Até hoje eu não entendi nada.|Enfim, foi Luce quem me pediu tanto para dizer que ela tinha morrido.|3>Sabe, a mamãe...
+2cbe Bart>Hã?|3>A mamãe pediu desculpas, viu?|Pai, você guarda mágoa dela?|Bart>...|Nunca guardei mágoa da sua mãe, nem uma única vez.|3>...|Então até hoje você...|...ama a mamãe?|Bart>É claro que sim.|3>...
+2e36 3>Se é assim...
+2e52 {3}/...um dia tudo volta a ser como antes, com certeza!|{3}/Bom, chega dessa história!|Bart/Sim... Desculpe, {3}.
+2ed6 {4}/{3}... Podemos?|{3}/Ah, desculpa!|{3}/Ei, pai... É sobre os pais de {7}... Eles fizeram alguma coisa errada?|Bart/?
+2f72 Bart>Como assim?|4>Queríamos saber se o casal Scarlet tem algo em comum com Midgards.|
+2fe8 Bart>...Parece que antes eles moravam em Midgards.|Só sei que se mudaram de lá há alguns anos...|Dizem que pesquisavam uma força desconhecida no castelo.|O que há com eles?
+30d8 4>Força desconhecida?
+30f0 4>Isso não seria a magitecnologia...?|
+3126 3>Será que a magitecnologia tem a ver com Dhaos?|
+3160 1>Quem sabe...?|
+3178 2>Já está na hora de voltarmos a Midgards...|4>É verdade...|<6:2>O que vai fazer?/<5:0>1. Voltar de uma vez/2. Voltar a pé
+3208 4>Certo, agora o miasma não deve mais entrar no nosso mundo.|Vamos ver <9:cf>!|1>Bart disse que fica mais ao fundo, depois da ponte suspensa, não foi?|4>Isso mesmo.
+32da <9:cf>/Os meus companheiros respiraram o ar do mundo demoníaco e, um a um, perderam a razão...
+3318 2>O ar do mundo demoníaco?|4>Então foram atingidos pelo miasma!|1>Miasma?|E foi por isso que <9:cf> enlouqueceu?
+339a {2}/Miasma?|{2}/{4}, pode explicar melhor?|{4}/É o ar do mundo demoníaco.|{4}/Deve haver uma fenda entre o nosso mundo e o deles, e o ar está vazando para cá.|{4}/Os humanos até aguentam respirar um pouco, mas os espíritos, não.|{2}/Acabam ficando como aquele espírito, não é?
+34b6 1>Então é só tapar essa fenda, ou esse buraco, não é?
+34fa 1>Vamos procurar agora mesmo!|4>Está bem.
+3530 Ninja>Gostou?
+3556 Ninja>Sou uma ninja em treinamento.|Quer que eu lhe ensine a arte ninja que aprendi treinando aqui?
+35ca Ninja>Mas custa <10:35>000 galds!|<5:0><6:2>Quer pagar <10:cf08> galds?
+361a {6} aprendeu <9:b5>.|<6:0>Ninja/Obrigada!
+3652 Ninja>Acho que o seu dinheiro não dá.
+3674 Ninja>Compre, vai!
+3688 Ninja>Que pena que não pude ajudar...

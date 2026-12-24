@@ -1,0 +1,20 @@
+0000 Caverna do Gelo
+000a 1>Isto é...|É um livro de magia!
+003c {3} aprendeu <9:c1>.
+005e 1>Mas comigo não adianta nada...|Vou pôr de volta...
+00b4 1>Está congelado, não se mexe.
+00d4 Há uma alavanca./Quer mudar a posição?
+0102 1>Ai!!|Que quente!
+012a 1>Está preso no gelo, não se mexe.
+014e 1>Há um buraco aqui.|É estreito demais para entrar...|Parece que sai um vento lá de dentro...
+01c6 1>Ué?|A alavanca não se mexe...
+01fc 1>Ué?|A alavanca não se mexe...
+0232 ???>Meu nome é Fenbeast.
+0258 Fenbeast>A Caverna do Gelo é um santuário inviolável!
+0288 Fenbeast>Na minha espada sagrada está selada a alma do senhor Fenrir!
+02d8 Fenbeast>Não posso entregá-la!!
+0306 Fenbeast>Heh, confiar a minha vida a humanos como vocês...|Que seja...|Vamos, recebam...|...a espada de gelo!!
+03c8 Você obteve <8:bb>.<6:0>|1>O q-que é isto?|Uma voz, direto na minha cabeça...
+041e Fenbeast/Hehehe, você é bem forte...|Fenbeast/Deve ser capaz de dominar esta técnica...|Fenbeast/Vamos, receba!!
+04d2 1>A-alguma coisa está entrando na minha cabeça...
+050e {1} aprendeu <9:8b>.

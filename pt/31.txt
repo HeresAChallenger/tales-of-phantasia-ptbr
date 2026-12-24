@@ -1,0 +1,68 @@
+0000 Castelo de Midgards
+0010 1>Certo!!|Vamos invadir o castelo de Dhaos!!
+004a 1>Estão em uma reunião importante. É melhor não entrar.
+0086 {4}/Ei, {1}, é melhor não sair desta sala.
+00b8 Mago>Senhor Raizen, é verdade que Dhaos mandou um ultimato?|Se a pesquisa parar, o que será de nós...?|Raizen>Não se preocupe.|O nosso país jamais fará o que ele quer.|Basta que vocês se dediquem à pesquisa.
+01f4 Raizen>Ora, o que fazem aqui?|Vamos, venham para a sala de audiências.
+0240 2>{4}, e a reunião?|4>Acabou de terminar.|1>Como foi?|4>É uma missão perigosa, mas importante.|E a deram a gente de fora. Eles não gostaram muito.|3>Não liga para bobagem!|4>Bem, quando virem a nossa força, vão sossegar.
+0382 2>O clima está bem pesado, não é?
+03a6 3>Aaai, cansei de esperar...
+03dc 4>Até quando pretendem nos fazer esperar?
+0412 Vigia>Tudo em ordem!
+042a Raizen>Vocês vão virar lenda neste país.|Nós vamos acabar com os monstros que restaram.|E a paz enfim chegará a este mundo.
+04d6 Raizen>O nosso exército sofreu muitas baixas nesta batalha.|Agora só podemos contar com vocês.|Vamos ajudá-los em tudo o que pudermos.
+0580 Raizen>A guerra está próxima. Precisamos ficar alertas.
+05aa Guarda>Daqui para a frente, só a família real pode entrar.
+05dc Guarda>Vocês estão diante de Sua Majestade.|Tenham respeito.
+0616 Rei>Não sei nem como lhes agradecer.|Muito obrigado, de verdade.
+0658 Rei>Uma tropa aérea...|Dhaos sabe mesmo o que faz.|Mas não é hora de ficar admirando.|O que devemos fazer...?
+06fa Rei>Contamos com vocês.
+0718 Armeiro>Nós nos refugiamos no castelo para fugir da guerra.|Eu trouxe as mercadorias também. Vai comprar alguma coisa?
+079e Armeiro>É em uma situação destas que a gente mais precisa fazer negócio.|Muito obrigado!
+080a Farmacêutico>Eu trouxe muitos remédios.|Vai querer?
+0850 Farmacêutico>Muito obrigado!
+0872 Atendente>Ai, o que vai ser desta cidade?|Bem, eu trouxe as mercadorias. Quer comprar alguma coisa?
+08e8 Atendente>Obrigada!|Mas pode ser que tudo isso não sirva de nada...
+0946 Dona da mercearia>Não sei se adianta comprar comida aqui...|Vai levar alguma coisa?
+09b0 Dona da mercearia>Muito obrigada!
+09d8 4>Opa, chegaram.
+09ee ???>Desculpem a demora.|Eu sou Raizen, comandante dos cavaleiros deste país.|Raizen>O senhor Morrison me falou de vocês.|São tão jovens, mas ouvi dizer que cada um vale por mil soldados!
+0ad4 1>Que nada, ainda somos novatos. Mas seria uma honra lutar ao seu lado.
+0b1c Morrison>Obrigado! Eu sabia que vocês viriam.|1>Sim! Vamos juntos acabar com a ambição de Dhaos!
+0b94 3>Ambição?
+0ba8 3>Aliás, qual é a ambição de Dhaos?
+0bde Raizen>Mas que pergunta é essa?|Dhaos quer destruir este mundo!|3>Sério?
+0c5a {2}/{3}...?
+0c78 1>Alguma coisa preocupa você?
+0ca8 3>Para destruir o mundo?|Raizen>Exatamente!
+0ce6 3>...
+0d00 3>Ah, deixa para lá.
+0d18 4>Desculpe.|Acho que ela só estava pensando demais.|Morrison>B-bem, de todo modo, quero agradecer outra vez.|Ter vocês ao nosso lado na batalha que vem aí me dá mais confiança do que tudo.|4>E quando começa a guerra?|Raizen>Falaremos disso diante de Sua Majestade.|O rei já espera na sala de audiências.|Venham em seguida.
+0eaa Morrison>Também preciso contar a Sua Majestade algumas coisas que acabei de saber.|Até logo.
+0f26 4>Então, vamos à sala de audiências.
+0f58 1>Onde fica a sala de audiências?|4>Hã? B-bem, é...|Não sei.
+0fb6 3>Ah, é só ir andando que a gente acha!|1>É verdade.
+0ffc Rei de Midgards>São eles de quem me falaram?|Morrison>Sim.|Foram eles também que salvaram o príncipe de Alvanista.|São todos mestres da espada ou da magia.|Rei>Isso nos dá confiança.|Raizen>Sim, Majestade!
+10f2 Rei>O nosso reino tem pouco contato com os elfos e sabe muito pouco de magia.|Alvanista nos mandou uma tropa de magos, mas são poucos.|É uma bênção ter gente como vocês nas nossas fileiras.|Raizen>Soubemos também que os monstros reúnem um exército nas montanhas de Valhalla.|Rei>A guerra está próxima.|Raizen>Peço que fiquem na capital o máximo possível.|Rei>Ah, é verdade...|O nosso país pesquisa algo que será o nosso trunfo na guerra. Já ouviram falar?
+12f8 Raizen>Nesse caso, eu mesmo vou levá-los...|...ao laboratório de magitecnologia, o orgulho de Midgards!|4>Magitecnologia?
+137a Raizen>Primeiro, olhem este mapa do continente.
+13b2 Raizen>Por isso, vamos formar algumas tropas especiais, com pouca gente, para confundir o inimigo.
+141c Twosum>Quer dizer, atrasar o inimigo?|Raizen>Isso mesmo.|É muito perigoso, mas, se der certo, a vitória do nosso exército está garantida.|Quem eu chamar agora será capitão de uma tropa especial.
+151a Raizen>Capitão da primeira tropa especial: Ones! Da segunda: Twosum! Da terceira: Threeson!
+1580 Raizen>Capitão da quarta tropa especial: {4}!
+15a4 Threeson>Senhor Raizen!|Vai entregar uma missão tão importante a meros mercenários?
+1610 Raizen>Contenha-se!|Foi uma decisão minha, e eu respondo por ela.|Threeson>Sim, senhor...
+1678 Raizen>É só isso. Quem não foi chamado, retire-se.|Esta operação é secreta. A da tropa principal será explicada depois.
+170c 4>Vão até a cidade e preparem o equipamento.|Parece que isto aqui vai demorar.
+1764 Rei de Midgards>Em nome do deus da guerra, chamo agora os gloriosos heróis que cumpriram a sua grande missão!
+17c8 Rei/Capitão da quarta tropa especial, {4} F. Lester!|{4}/Sim!
+1806 Rei>Eu lhe darei uma recompensa à altura do seu feito.
+1848 Você obteve <14:6024>{c000} galds.<6:0>|4>Muito obrigado.
+188e Rei>Capitão da primeira tropa especial, Ones!|Ones>Sim!
+18c4 Rei>Eu lhe darei uma recompensa à altura do seu feito.
+1906 Ones>Aceito com gratidão.
+192e Raizen>Todos trabalharam muito bem!|A guerra está praticamente ganha!|Soldado>Majestaaade!!!
+199c Raizen>O que é isso, que barulheira!!|Soldado>É g-grave!!|O inimigo está vindo nos atacar!!|Raizen>O quê?!|Impossível!|A planície já é nossa...|Soldado>É que eles v-vêm pelo céu...|Raizen>Uma tropa aérea!!
+1aa6 Raizen>Ponham já em ação as catapultas e os canhões. Depressa!!|Soldado>Sim, senhor!
+1afa Raizen>Majestade, vá para um lugar seguro.|Rei>Não, eu também fico.|Como eu poderia fugir e abandonar o meu povo?|Raizen>...|Está bem.|É uma boa oportunidade.|Vamos mostrar a Dhaos a força da arma de magitecnologia!
+1c14 4>Isso é ruim...|Vamos ajudar também!!|1>Mas, se eles vêm pelo céu...|4>Não podemos ficar parados.

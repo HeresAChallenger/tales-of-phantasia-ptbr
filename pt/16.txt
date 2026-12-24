@@ -1,0 +1,41 @@
+0000 Vila de Euclid
+0010 Menino>Libélula, libélula!
+002e Menino>Que bom que a guerra acabou, né?
+0052 Menino>Moço, vai ter guerra mesmo?|1>Como assim, guerra?|Menino>É, a minha mãe disse que o rei de um país bem longe vai fazer uma guerra...
+00f6 Aldeão>Olha, daqui dá para ver até a vila de Belladam.|E mais além, a árvore sagrada.|Antigamente eu ia muito passear lá.
+018c Aldeão>Ora, como você achou este lugar?|O que acha?|Bela vista, não é?
+01ea 1>Com licença, o que você está fazendo aí?|Moça>...
+0238 1>Com licença...|Moça>Sim?|1>L-lindo dia, não é...?
+0290 2>{1}, não é hora de paquerar!
+02c4 2>Deixe que eu pergunto a ela.
+02ea 2>Com licença...|Se algo a preocupa, não quer nos contar?|Moça>Hã?
+0362 Moça>M-mas...|2>Não se acanhe, pode falar o que quiser.|Moça>É que...|Moça>Eu gosto de uma pessoa.
+03f6 2>Eu sabia...|E como é essa pessoa?|Moça>É o Elwin, que está agora na loja de armas.|2>Na loja de armas. Entendi.|Moça>...Elwin.
+04ce 1>Você pode nos dizer o seu nome?|Moça>Ah, desculpem.|Meu nome é Nancy. Sou filha dos donos da quitanda.
+054e Nancy>Não deu certo, não é?|No fundo, eu já sabia.|Ele é filho de um grande empresário, e eu, de quitandeiros...|Não temos nada a ver um com o outro.|1>Nancy...|Nancy>Obrigada, já chega.|Está tudo bem! Eu aguento...
+0668 Nancy>...
+0684 Moça>Elwin...
+06a2 Nancy>Elwin...
+06c2 Artista>Venham, venham! A contribuição é aqui!|<6:2>Quanto quer dar?|<5:0>1.       1 gald/2.      10 galds/3.     100 galds/4.   1.000 galds
+075e Artista>Ora, muito agradecido.
+077a Artista>Obrigado!|A nordeste daqui há um vale chamado Vale Solitário.|É um lugar meio suspeito...
+07fc Artista>Puxa, que mão aberta!|Talvez nasça neste continente um país chamado República de Euclid.|A tribo Deloino, do norte, a tribo Mailgan, do sul...|...e a tribo Euclid estão em plena negociação.
+08f4 Artista>Puxa, que mão aberta!|Dhaos está para entrar em guerra com Midgards.|No que será que isso vai dar?
+098c Artista>Muitíssimo obrigado!|O freguês é um deus!!|Em algum lugar deste mundo existe um cavalo branco.|É um bicho esquisito: só aparece para donzelas puras.
+0a4c Artista>Se é só para olhar, vá olhar em outro lugar.
+0a74 Artista>Você não tem dinheiro para isso!
+0a92 Artista>Eeeu sooou violiniiista, tralalááá!|Ele toca com toda a empolgação.
+0aee Artista>Eeeu sooou bateriiista! Tum, tum, tum, pocotó!|Ele toca com toda a empolgação.
+0b4e Menino>Tem tão pouca gente vendo que fiquei com pena de ir embora.
+0b86 1>Dá para ver alguma coisa?|Aldeão>Dá para ver umas montanhas lindas!
+0bcc 1>Ei! O que está fazendo aí?|Aldeão>Daqui dá para ver bem longe!|1>Como você subiu até aí?|Aldeão>É segredo!
+0c88 1>O que foi, {2}?
+0ca6 2>Aquela moça está doente.|1>O quê?
+0cde 1>Mas a cor dela parece boa...
+0d06 2>Não é isso.
+0d1e 2>{1}, você não percebe?
+0d46 2>O mal dela é paixão.
+0d70 1>Paixão?!
+0d8a 2>Aquele olhar vazio, aquela ponta de tristeza...|Será que não podemos fazer algo por ela?
+0df6 1>Acho que isso é se meter demais...
+0e1e 2>Disse alguma coisa, {1}?|1>Não, nada!

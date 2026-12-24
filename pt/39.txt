@@ -1,0 +1,117 @@
+0000 Sala do Computador Central
+001a Sala Comum
+0028 Máquina culinária>TEM FEITO PONCHE DE FRUTAS?
+0070 Máquina culinária>EU SOU UM HABITANTE DO "MARAVILHOSO MUNDO DO SABOR".|QUERO LEVAR ESTE SABOR A MAIS GENTE.|DESEJA A RECEITA QUE TENHO NA MEMÓRIA?
+012e Máquina culinária>TRANSFERINDO TODOS OS REGISTROS DESTE PRATO.
+0178 Você aprendeu a cozinhar Ponche de Frutas.
+01b0 Máquina culinária>OH, QUE LÁSTIMA.
+01de 1>É um livro de magia!
+0200 {3} aprendeu <9:c9>.
+0222 1>Mas comigo não adianta nada...|{1}/Vou pôr de volta...
+0274 1>Está enferrujada, não abre.
+0296 1>Parece que vai abrir...|Não, não abre.
+02d6 1>É só pôr <8:3d> que a porta abre!|Que coisa estranha...|3>Ah, tudo bem, né?
+0348 1>O que será isto?|Tem um monte de botões...|2>E também uma fenda comprida.
+03ba 1>O que é que a gente faz?|4>Espere um pouco...|Será que, pondo <8:3d> nessa fenda...
+043a "Cartão de identificação reconhecido."|"Sistema de segurança desativado."
+046c 1>E-ele falou!|2>Será que há alguém aqui?|3>Mas não dá para sentir ninguém!
+04ea 1>Vou usar <8:43>.
+0502 1>Não dá, a chave não serve.
+0522 1>Está trancada.
+053e 1>Abriu!
+0552 1>Hum, o que é isto?|2>Um cartão?|3>Que desenho esquisito...|Será que os antigos também brincavam com <8:3d>?|4>Acho que não precisamos disso.|<6:2>Quer levar <8:3d>?
+061c Você obteve <8:3d>.
+063c 1>O que é isto, afinal?|4>Parece um aparelho muito especial.
+067e 1>O q-que é isso?!
+0696 4>Isto é...!
+06ae Oz/"Sistema em modo de autogestão."
+06e2 Selecione um objeto/<5:0>1. Salto no tempo/2. Tratamento médico/3. Sobre o espírito <9:d6>
+0756 Selecione um objeto/<5:0>1. Salto no tempo/2. Tratamento médico
+07b0 Oz/"Funções da cidade desativadas."|Oz/"Programa de manutenção em execução em todos os dispositivos."|Oz/"Impossível iniciar o dispositivo de salto no tempo."
+0840 1>É para o dia 21 de maio, daqui a 102 anos, no fundo do mausoléu!
+0880 Oz/"Energia insuficiente..."|>Oz/"É preciso restaurar as funções da cidade."|>Oz/"Porém, a decisão cabe ao prefeito de Thor..."|>Oz/"...Morte do prefeito confirmada."|1>...|>Oz/"Em análise."|>Oz/"Aprovado."|>Oz/"Vocês estão reconhecidos como representantes do prefeito."|>Oz/"Portanto, cabe a vocês decidir sobre a restauração da cidade."|3>O que é que isso quer dizer?|4>Não sei bem, mas parece que, sem restaurar as tais funções, não dá para saltar no tempo.|<6:2>Quer restaurar as funções da cidade?
+0a78 Oz/"Voz confirmada."|Oz/"Iniciando a restauração das funções da cidade."
+0ac0 Oz/"Atenção, cidadãos de Thor. Atenção, cidadãos de Thor..."
+0afa 1>S-será que a gente não está fazendo uma besteira enorme?!
+0b38 Oz/"Voz confirmada."|Oz/"Emitindo raio de superaceleração do metabolismo."
+0b70 3>Hã? Hã?|1>A minha ferida sarou...|2>I-incrível...|4>Que ciência fantástica!!
+0be6 Oz/"Voz confirmada."|Oz/"Iniciando busca no banco de dados."|Oz/"..."|Oz/"Busca concluída."|Oz/"Sobre o espírito <9:d6>."|Oz/"Número de identificação: WOC16527."|Oz/"Forma de vida do mundo espiritual."|Oz/"Principal fonte de energia: raios ultravioleta da luz do sol."|Oz/"Fraqueza: certas ondas de rádio."|Oz/"Capturado no céu de Thor às 12h56 de 23 de agosto de 2543 do calendário solar."|Oz/"Submetido a exames detalhados por dois anos."|Oz/"Exames encerrados: a matéria do mundo espiritual difere da do mundo físico."|Oz/"Mantido desde então em uma câmara de altíssima pressão e baixíssima temperatura."
+0e14 4>Parece que <9:d6> está aqui.|Oz, poderia libertar o espírito <9:d6>?|>Oz/"Voz confirmada."|>Oz/"Isolando temporariamente o bloco 3 e abrindo a câmara 240317."
+0ee0 4>Você é o espírito <9:d6>?|><9:d6>/Foram vocês que me libertaram?|4>Sim. O mundo está em perigo.|Queria que nos emprestasse a sua força.|><9:d6>/Já sei mais ou menos o que se passa.|<9:d6>/Serei a sua força.|<9:d6>/Então, mostrem o anel de topázio.|<9:d6>/Vamos ao antigo pacto.
+1038 4>Agora rogo ao espírito da luz:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+10b8 {4} já pode invocar <9:d6>.
+10ea Oz/"Iniciando sistema principal. Verificando memória."
+1120 Aviso/"Iniciando sistema principal. Verificando memória."
+115c Oz/"Bem-vindos à Sala do Computador Central."|Oz/"Eu sou Oz, o sistema que controla todas as funções da cidade de Thor."|Oz/"Escolham a finalidade de uso."
+120e Aviso/"Bem-vindos à Sala do Computador Central."
+1248 Aviso/"Eu sou Oz, o sistema que controla todas as funções da cidade de Thor."
+12aa Oz/"Escolham a finalidade de uso."
+12d0 Oz/"Voz reconhecida."|Oz/"Iniciando dispositivo de salto no tempo."|Oz/"Verificando energia antigravitacional."|Oz/"..."
+1356 Oz/"Energia para o salto no tempo: confirmada..."|Oz/"Digam quantos anos desejam saltar."
+13b4 Oz/"Voz confirmada."|Oz/"Coordenadas de destino: seguras."|Oz/"Iniciando processo principal."|Oz/"Passageiros, dirijam-se aos seus lugares."
+1452 1>Vamos, pessoal!!
+1470 Oz/"Passageiros confirmados."
+1490 Oz/"Isolando o espaço do salto."
+14b2 Oz/"..."
+14cc Oz/"Isolamento do espaço concluído."
+14f2 Oz/"Separando a fronteira do tempo atual."
+1522 Oz/"Liberando energia de antimatéria..."
+154a Oz/"..."
+1564 Oz/"Buraco de minhoca gerado. Universo-bebê confirmado."
+159c Oz/"Sistema de salto no tempo: tudo pronto."
+15e0 Oz/"Iniciar salto no tempo."
+1604 Oz/"Fim do processo confirmado."
+162a "INVASORES DETECTADOS. SISTEMA DE DEFESA DA CIDADE ATIVADO."|"ELIMINAR OS INVASORES IMEDIATAMENTE."|"DISPOSITIVOS DE DEFESA: INICIAR ATAQUE."
+1690 1>Parece que o inimigo deixou cair alguma coisa...
+16c8 1>É um Anel do Pacto!
+16ea Você obteve o Anel do Pacto <8:15e>.
+1714 Voz/"Bem-vindos."
+1730 Voz/"Exibindo televisão holográfica."
+1754 1>O q-que é aquilo?|4>Uma ilusão?|...|Ah, então aquilo é um projetor eletrônico!!|3>Projetor ele o quê??|O que é isso, afinal?|4>Eu li em um documento da civilização antiga.|Dizem que os antigos usavam a eletricidade em tudo na vida.|E este projetor, eles chamavam de "televisão".
+18ee Voz/"Escolham um canal."|<5:0><6:2>1. Canal de jogos/2. Canal público/3. Canal de ciência/4. Canal de notícias
+1984 "Canal de Ciência"|Foi capturado há pouco <9:d6>, o espírito da luz.|O laboratório de ciências responsável pelos exames deve iniciar em breve uma análise detalhada de <9:d6>.
+1a14 "Canal Público"|Odin, em meio a duras batalhas, busca guerreiros corajosos para lutar no Ragnarok.|Quem vencer a provação de Odin, o deus supremo, receberá uma arma magnífica.
+1ae4 "Canal de Notícias"|O destaque de hoje é a política.|Por volta das 14 horas, houve combates violentos na fronteira militar entre o reino de Fenrir e a república de Odin.|Assim, durou só três dias a paz declarada entre o rei Ralph I, de Fenrir, e o presidente Genos, de Odin.|Diante disso, o presidente Galga, de Thor, declarou:|"Quero que esse conflito se resolva no diálogo, até o fim."|"Mas, em último caso, não descarto um bombardeio aéreo."|A fala do presidente Galga sobre intervir na guerra deve continuar dando o que falar.|Passemos à próxima notícia.|O laboratório nacional de ciências de Thor anunciou que o cometa Samiel vai só passar raspando pela Terra, sem risco de queda.|Vejamos um trecho da entrevista.|"Disseram que ele cairia na cidade de Thor, mas isso não passa de boato."|"Segundo os cálculos do supercomputador..."|"...só a cauda do cometa vai roçar a Terra, sem nenhum efeito."
+1e74 "Canal de Jogos"/<6:2>1. Começar o jogo/2. Como jogar
+1eb8 Você fez <14:6104>{c000} pontos.
+1ed8 "GROOVY {3}"|Este é um jogo de tiro com rolagem lateral. Use os botões de direção para mover {3}.|<9:201> atira para a frente, e <9:202>, para trás.|<9:201> e <9:202> juntos atiram para cima e para baixo.|Quando a barra no alto, à direita, fica verde, <9:203> solta um ataque especial que a deixa invencível por um tempo.|O botão START faz uma pausa.|Na pausa, <9:208> encerra o jogo.
+2076 3>Uaaau...|2>Será que aqui é mesmo o fundo do mar?|3>Ah, olha o mar lá em cima♥
+20e0 4>Ei, não vá para longe!
+2100 4>Não dá para ver a olho nu, mas há uma parede que aguenta a pressão da água.|1>Será que existe mesmo um aparelho de salto no tempo?|4>Bem, que Thor estava afundada era verdade.|Só nos resta acreditar no que o grande mago escreveu, não é?
+220e 1>P-parece que parou...|4>Mas que ciência fantástica!|Erguer um continente inteiro...
+229e 5>Então este é o aparelho de salto no tempo...
+22c6 Harrison>Oh, isto é...
+22e8 1>A finalidade é saltar no tempo!
+2308 Harrison>A época é exatamente daqui a 50 anos...|1>E o lugar é a vila de Toltus do futuro!
+2366 Oz/"Voz confirmada."|Oz/"Coordenadas de destino: seguras."|Oz/"Iniciando processo principal."|Oz/"Passageiros, dirijam-se aos seus lugares."
+2404 1>Vamos, pessoal!!
+2422 Oz/"Fim do processo confirmado."
+2448 1>Que lugar é este...?
+2460 1>O q-que é aquilo?!
+247e 1>O chão é transparente, dá para ver a cidade lá embaixo!|4>Não acredito, é incrível!|3>Eba, que altooo♥
+24e4 4>Isto é...|Não sabia que havia um prédio assim em Thor.|2>Ainda é meio-dia, mas lá fora é noite...|3>Vai ver isso também é a tal técnica de Thor!|4>Será que esta é a Thor de antigamente...?
+25be Os inimigos vêm do fundo da tela.|Atire de acordo com o lugar onde eles vão aparecer.|Só a vassoura pode ser atingida: mesmo girando, a cabeça de {3} não sofre dano.
+267a A taxa de pontos sobe com o tempo e aumenta o valor de cada inimigo derrotado.|Mas, se você sofrer dano, ela cai.
+26ec No nível máximo, o tiro para cima e para baixo vira a Onda de Faíscas.|As bolas pretas dela apagam os tiros comuns e também causam dano.|É ótima onde há obstáculos em cima e embaixo.
+27c0 O tiro especial só pode ser usado quando a barra no alto, à direita, está verde.|O número de usos é limitado: guarde-o para a hora certa.|Com a barra cheia por um tempo, ela fica vermelha e dá pontos extras.
+2882 São três armas, com três níveis cada.|Com mais de 100.000 pontos, quem sofre dano no nível máximo volta ao primeiro.
+2900 Quem não sofre nenhum dano ganha o Bônus Sem Erros.|Depois de um dano, ficar um bom tempo sem sofrer outro dá o Bônus Sem Dano.
+2998 Quando o chefe solta tiros demais, há um lugar seguro: fuja para lá.|Mude de posição conforme cada ataque.
+2a14 Os inimigos que chegam girando, por cima e por baixo, são invencíveis até parar.|Vá para o vão onde eles aparecem.
+2a78 Entre os itens, há um que aumenta a taxa de pontos.|Quanto mais à direita você o pegar, mais ela sobe. Pegue-o assim que aparecer!
+2b16 A cada múltiplo de 4 na taxa de pontos, você ganha um Bônus de Nível.|Mas cuidado: o número máximo de tiros comuns na tela também sobe.
+2ba6 A taxa sobe com o tempo, mas sobe ainda mais se você não atirar.|Esse é o segredo para fazer mais pontos.|Só tente isso depois de conseguir terminar sem erros.
+2c5e Derrotar inimigos rápido, um atrás do outro, pode dar o Bônus de Velocidade.|Com alguns inimigos, a sequência sempre se quebra. Descubra onde dá para ganhá-lo.
+2d06 Para fazer ainda mais pontos, aprenda como a taxa muda.|Onde não há Bônus de Velocidade, demore a derrotar os inimigos: a taxa sobe mais.|Isso só vale para quem já termina sem erros.
+2de6 Você é um macaco velho!
+2df8 {3} recebeu o título "<9:1ae>".
+2e26 Robô>EU SOU UM ROBÔ MUSICAL. GRAVO E REPRODUZO MÚSICA...|DESEJA VER O SHOW QUE GRAVEI?
+2eb2 Robô>ENTENDIDO...
+2ed0 Robô>ÀS ORDENS...
+2ef0 Tamura>Então, lá vai!
+2f0e Robô de suprimentos>DESEJA SUPRIMENTOS?|<6:2><5:0>1. <8:77>/2. <8:78>/3. <8:87>/4. <8:88>
+2f60 Você já está com o máximo de <8:77>.
+2f86 Você já está com o máximo de <8:78>.
+2fac Você já está com o máximo de <8:87>.
+2fd2 Você já está com o máximo de <8:88>.
+2ff8 Robô de suprimentos/ÀS ORDENS.

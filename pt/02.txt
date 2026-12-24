@@ -1,0 +1,87 @@
+0000 Cidade de Freezekeel
+0014 Supermercado "Freezer"
+002c Loja de Armas "Café Gelado"
+0046 Pousada "Neve e Saudade"
+0064 Igreja de Fenrir
+0074 Quer olhar o vitral?
+0098 1>Esta é a Igreja de Fenrir?|4>A porta está selada.|Como será que se abre?
+00fe "Ó vós que maculais o solo sagrado, se prezais a vida, ide embora!"
+014a "Mas, se quereis jogar a vida fora, entrai!!"
+0184 1>O q-que foi isso?|4>Parece que o selo se desfez...|Certo, vamos entrar.|3>Então, vou abrir!
+020e 3>Opa...
+0226 1>Você quebrou a porta...
+0246 3>Ah, tudo bem.
+025e 3>Deixa pra lá, deixa pra lá!|Vai, vamos!
+0298 1>Está muito bem fechada.
+02b6 1>Uau, que vitral incrível...
+02ee ???/"Hehehe, então viestes..."|???/"Ó vós que não temeis pela vida..."
+0336 1>Quem é você?!|>???/"Sou quem guarda a espada de gelo."|???/"Quem se aproxima da sagrada terra gelada encontra a morte..."|1>Temos algo a fazer!|Algo que vale arriscar a vida!|>???/"Ó tolos, que não temeis nem a morte!"|???/"Vinde ao pé do altar!"
+045e 4>Parece que a entrada é aqui.|1>Certo, vamos!
+049e Dono da pousada>Bem-vindo! Hoje está ainda mais frio, não é?|São <10:6e> galds por noite.|Vai passar a noite?
+0512 Dono da pousada>Freguês, acho que o seu dinheiro não dá.
+0546 Dono da pousada>Fique à vontade.
+055c Dono da pousada>Esperamos a sua volta!
+058c Vendedor>Bem-vindo! Que bom que veio!
+05ae Vendedor>Obrigado! Volte sempre!
+05d2 Vendedora>Bem-vindo! O que vai querer?
+0608 Vendedora>Muito obrigada!|Uma batatinha para acompanhar?
+064a Vendedor>Bem-vindo!
+0662 Vendedor>Valeeeu!
+067e Vendedor de remédios>Eu ando por aí vendendo remédios...|Precisa de alguma coisa?
+06da Vendedor de remédios>Valeu!
+06f0 Menino>Eba, neveee!
+070e Menina>Esta cidade se chama Freezekeel...|Mais da metade do ano, fica tudo branquinho de neve.
+0770 Menino>Vou fazer um boneco de neve bem grandão!
+07a8 Homem>Hã? Vocês abriram a porta da Igreja de Fenrir?!|Ah, não abriram, quebraram...|E tinha um vitral lindo lá dentro?|Será que eu entro também...?
+0878 Morador>Bem-vindos à Igreja de Fenrir!|É uma igreja sinistra, não é?|A porta tem um selo de gelo, e ninguém consegue entrar...
+090a Morador>Dizem que foi construída no tempo da civilização antiga.|Pelo nome, não há dúvida.|Afinal, uma das três grandes civilizações antigas se chamava Fenrir.
+09d2 Morador>Este continente é território neutro.|Não pertence a país nenhum.|Bem, com um clima duro destes, também não há país que queira esta terra.
+0a7a Espadachim>Um lugar duro como este é ideal para treinar...
+0abe Espadachim>Você usa espada?|Não quer comprar este livro de técnica secreta?|1>Hã? Técnica secreta?!|Espadachim>Eu li, mas não entendi nada.|Parece ser a técnica secreta de algum estilo...|Que tal? Faço por 33.000 galds.|<6:2>Quer comprar por 33.000 galds?
+0bce Espadachim>Entendo...
+0be6 Espadachim>O dinheiro não dá.
+0c00 {1} aprendeu <9:9a>.<6:0>|Espadachim>Obrigado!
+0c38 Homem>A força mágica do gelo só nasce em lugares frios.|A do fogo, do mesmo jeito, só nasce em lugares quentes.|Ou seja: se quer uma arma especial, aonde deve ir?|Já entendeu, não é?
+0d1c Homem>O gelo derrete com o calor, é claro.|Mas o coração dela, quem derrete sou eu!|Estou apaixonadinho!!
+0d9a Velhinho>As três grandes civilizações antigas: Fenrir, Thor e Odin.|Dizem que cada uma deu ao país o nome do deus que adorava.
+0e3e Menina>Dizem que Fenrir também era chamado de "Rei dos Lobos".|E que o fantasma dele ainda vaga por esta cidade!|Em noite de nevasca, sempre se ouve um uivo de lobo vindo da igreja...|Aaai, que medo!!
+0f30 Mulher>É verdade que existe um país onde é sempre verão?|Queria sair deste frio, me mudar para lá e me bronzear.
+0f98 Criança>Boneeeco, boneco de neveee...
+0fbe Mulher>Que frio hoje, não é?|1>Será que ela é descendente de Elwin e Nancy...?|Mulher>O que disse?|1>Não, nada...
+105c Steven>Hahaha, ficou ótimo!
+1088 1>Elwin?!|???>Hã?|Elwin...?|Eu me chamo Steven.|Steven>Espere aí...|Acho que o meu bisavô é que se chamava Elwin.|Dizem que ele fugiu com a minha bisavó para casar e veio morar aqui.|1>Ah, n-não é nada.
+11f0 ???>Olá, vocês são aventureiros?|Poderiam me fazer um favor?
+1252 ???>Entendo, que pena...|Não seria um mau negócio.
+1296 ???>Ah, vão me ajudar?|Eu me chamo Graham...|Graham>Graham Aifread.|Já devem ter ouvido falar de Aifread, não?|Eu sou o filho do pirata Aifread.|Mas a glória de antigamente já se foi.|Vendi o navio que meu pai deixou e vou vivendo como posso.|1>E o favor...|Seria procurar o tesouro do seu pai?|Graham>Exatamente...|Mas não me entendam mal.|Não é pelo dinheiro.|Vejam este documento antigo.|1>Documento antigo?|Graham>Meu pai o confiou a mim.|Ele diz onde ficam os esconderijos do pirata Aifread...|...e traz umas palavras misteriosas.|1>Palavras misteriosas... Vejamos...|"Onde se vê Odin de frente e Fenrir à esquerda, no centro do mundo está o meu verdadeiro tesouro."|Graham>Do tesouro escondido, o dinheiro e as joias são de vocês.|Em troca, tragam para mim o "verdadeiro tesouro" do documento.|1>Está bem, vamos procurar.
+16d8 Você obteve <8:41>.
+16f8 1>Graham, você reconhece este vestido?|Graham>Este é... o vestido da minha mãe...|1>Parece que este é o "verdadeiro tesouro".|Graham>Este é o verdadeiro tesouro do meu pai?|Uma coisa destas...|...vale mais do que montanhas de ouro...?|4>Acho que, para o seu pai...|...o pirata Aifread, a esposa era o "tesouro" mais precioso de todos.|Graham>Um tesouro que o dinheiro não compra...|Obrigado...|Muito obrigado, de verdade...|Aceitem isto, em agradecimento.
+1918 Você obteve <8:16c>.
+193a {4} recebeu o título "<9:1bb>".
+1964 "Onde se vê Odin de frente e Fenrir à esquerda, no centro do mundo está o meu verdadeiro tesouro."|Graham>São estas as palavras misteriosas do documento.|Quer ver também onde ficam os esconderijos?
+1a2a Graham>Por favor, encontrem o "verdadeiro tesouro".|Conto com vocês.
+1a74 Graham>Não sei se posso chamar aquilo de feitos do meu pai...|...mas, para mim, são um orgulho.|Quer saber onde ficam os esconderijos?
+1b0c Graham>Dois no norte de Euclid e um na ilha de Lone.|Quatro no sul de Euclid, sendo dois em ilhas.|Dois no continente de Arlee e um no de Fenrir.|Três na região de Ymir, no continente de Midgards.|Dois no nordeste de Alvanista, um no leste e outro no oeste de Freyland...|Um no extremo leste do continente de Midgards e quatro no norte dele...|Ao todo, são 22 lugares.
+1ce2 Espadachim>Pois é, em um fim de mundo destes não há arma à minha altura.|E eu ouvi dizer que a "espada de gelo" estava neste continente...
+1d6a Colecionador indigno>Hehehe... Ganhei uma bolada!
+1da4 Colecionador>Ei...|Tenho um bom negócio para você...|Não quer comprar este <8:185> por 50.000 galds?|<6:2>Quer comprar por 50.000 galds?
+1e44 Colecionador indigno>Tch, e eu que comprei tudo para revender...|Lá se foi o meu lucro...
+1ea4 Colecionador>O dinheiro não dá.
+1ec0 Você obteve <8:185>.<6:0>|Colecionador>Hehehe...
+1ef8 Menino/É {1}, o Gilgamesh!
+1f22 Menino>Conhece a lenda do herói Gilgamesh, que lutou contra o demônio Druaga?|Eu me interesso muito pela lenda de Ishtar!
+1fb2 Menino>Incrível! Você tem todos os itens da lenda de Ishtar!|É você quem merece o nome de Gilgamesh!
+203e {1} recebeu o título "<9:18f>".
+206a Menino>Vou lhe dar uma peça da minha coleção, que eu guardo com carinho.|É muito difícil de achar, viu?
+20e8 Você obteve <8:18a>.
+2108 Menino>Você acha que a lenda de Ishtar é verdade?
+213c Cozinheiro>No frio, nada como um ensopado de carne!
+2174 Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+220c Cozinheiro>Vou lhe ensinar este prato!
+2232 Você aprendeu a cozinhar Ensopado de Carne.
+226a Cozinheiro>Oh, que lástima!
+2290 Fantasma>Pela força mágica, o gelo vira fogo, e o fogo vira gelo...|Será a chave que protege a vida.
+22ee Fantasma>Tome cuidado...
+230c Fantasma>Bem que dizem: até no inferno o dinheiro resolve tudo.
+2346 Fantasma>Daqui para a frente é o caminho dos mortos...|Quer comprar a vida por 100.000 galds?
+2394 Você obteve <12:5106>{c000}.|<6:0>Fantasma/Daqui em diante, o caminho é duro para um ser humano.
+23e6 Fantasma>Não vai comprar? Que seja...|Siga em frente, confiando na sua própria força.

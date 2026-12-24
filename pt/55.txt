@@ -1,0 +1,39 @@
+0000 Templo dos Anões
+0010 Mina Moria, subsolo <14:40a0>{c000}
+002a 1>É um livro de magia!
+004a {3} aprendeu <9:ce>.
+006c 1>Mas comigo não adianta nada. Vou pôr de volta.
+00ac 1>É um livro de magia!
+00cc {3} aprendeu <9:cb>.
+00ee 1>Mas comigo não adianta nada. Vou pôr de volta.
+012e 1>É um livro de técnica secreta!
+014e {1} aprendeu <9:99>.
+0170 Aventureiro>Será que eu volto...?|Tenho a impressão de que nunca mais saio daqui...
+01ce Soldado>Está vendo as casas no alto daquele penhasco?|Dizem que era lá que os anões moravam.
+0234 "O caminho se abrirá a quem segurar todos os pontos-chave."
+0262 "Círculo mágico para saída de emergência"
+0278 ???/Ei, você!
+0292 ???>Atrás de você!
+02ac {1}/Q-quem é você?!|???/Eu me chamo <9:d9>.|<9:d9>/E vocês, quem são?|<9:d9>/Isto não é lugar para humanos!|{4}/O que é você, afinal?|<9:d9>/Sou do mundo demoníaco.|<9:d9>/Não está vendo o miasma que enche este lugar?|{1}/{4}, será que ele...|{4}/Com um pacto, talvez ele seja útil como criatura de invocação.
+0402 <9:d9>/O que vocês estão cochichando?|4>Não, não é nada.|Aliás, você não está com fome?|><9:d9>/Vão me dar alguma coisa gostosa?|4>Sim: "energia mágica", que para vocês é uma delícia sem igual.|Se nos emprestar a sua força, eu lhe dou quanto quiser.|><9:d9>/Oba, oba! Faço qualquer coisa!|<9:d9>/Me dê logo!|4>Calma.|Primeiro, vamos fazer um pacto.|Diga de qual anel você gosta.|><9:d9>/Pacto?|<9:d9>/Isso está meio suspeito...|<9:d9>/Bom, deixa para lá. Hum...|<9:d9>/Quero aquele azul!|4>A safira, então.
+066e 4>Agora rogo ao espírito do mundo demoníaco:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+06f0 {4} já pode invocar <9:d9>.
+0724 1>Deu certo, não é?|4>Eu não disse nenhuma mentira.
+0760 1>O F-Frasco Sagrado quebrou...|O que está acontecendo?
+07b6 ???>Meu nome é Wyvern, o guardião deste lugar.|Wyvern>Além daqui fica o santuário dos anões. Não deixarei ninguém passar!!
+084c Wyvern>M-malditos...|Ser derrotado por esses tolos humanos...
+08b0 1>Agora há pouco, uma voz estranha saiu deste buraco...
+08e8 {1}/O q-que é isto?!|{1}/Que aura gelada é essa?!|???/Este lugar leva ao mundo demoníaco. Não é lugar para humanos como vocês.|???/Vão embora já.|{4}/Este é...|{4}/Será que você é do mundo demoníaco?|???/Sim. Eu sou quem comanda aquele mundo: <9:da>...|{4}/O nosso mundo está sob a ameaça de alguém chamado Dhaos.|{4}/Poderia nos emprestar a sua força?|<9:da>/Quer que <9:da>, senhor do além, obedeça a ordens de meros humanos?|{4}/Só pedi que emprestasse a sua força.|<9:da>/É a mesma coisa!|<9:da>/Eu mesmo vou ver se vocês são dignos do meu poder!
+0b3c <9:da>/Não há como fugir...|<9:da>/Sigam o caminho do além...
+0b84 <9:da>/Muito bem. Obedecerei à sua ordem...|<9:da>/Mas o feitiço que nos invoca foi selado há muito, muito tempo...|<9:da>/Do jeito que está...|{4}/Eu tenho o Anel do Pacto.|{4}/Se fizermos um novo pacto com ele, o antigo selo deve se romper.|<9:da>/De acordo. Então, o anel de esmeralda...
+0cb2 4>Agora rogo ao espírito do mundo demoníaco:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+0d34 {4} já pode invocar <9:da>.
+0d66 Ninja>Gostou?
+0d8c Ninja>Sou uma ninja em treinamento.|Quer que eu lhe ensine a arte ninja que aprendi treinando aqui?
+0e00 Ninja>Mas custa <10:2f>0000 galds!|<5:0><6:2>Quer pagar <10:72bf0> galds?
+0e52 {6} aprendeu <9:af>.|<6:0>Ninja/Obrigada!
+0e8a Ninja>Acho que o seu dinheiro não dá.
+0eac Ninja>Compre, vai!
+0ec0 Ninja>Que pena que não pude ajudar...
+0ee4 Você obteve <8:91>.
+0f00 Você obteve <8:e>.

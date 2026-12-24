@@ -2,20 +2,20 @@ from refs import *
 from tab import T
 import re
 def leg(b):
-    r='';i=0;u=struct.unpack('<%dH'%(len(b)//2),b[:len(b)//2*2])
-    while i<len(u):
-        c=u[i]
+    "bytes originais -> texto legível; o código 13 (título de alguém) leva até 11 bytes de parâmetro; <99:hex> guarda tudo cru"
+    r='';i=0;n=len(b)//2*2 if len(b)<13 else len(b);u=lambda i:b[i]|b[i+1]<<8 if i+1<len(b) else 0
+    while i+1<n:
+        c=u(i);i+=2
         if c==0:break
         elif c==3:r+='/'
         elif c==4:r+='|'
         elif c==0xf:r+='~'
-        elif c==10 and i+2<len(u):
-            r+='<10:%x>'%(u[i+1]|u[i+2]<<16);i+=2
-        elif 5<=c<=14:
-            r+='<%d:%x>'%(c,u[i+1] if i+1<len(u) else 0);i+=1
+        elif c==10:r+='<10:%x>'%(u(i)|u(i+2)<<16);i+=4
+        elif c==13 or c==14 and tam(b+bytes(12),i-2) in(7,9):
+            t=tam(b+bytes(12),i-2)-2;r+='<99:%02x00%s>'%(c,b[i:i+t].hex());i+=t
+        elif 5<=c<=14:r+='<%d:%x>'%(c,u(i));i+=2
         elif 16<=c<16+len(T):r+=T[c-16]
         else:r+='{%x}'%c
-        i+=1
     return r
 def todos():
     U={}

@@ -23,7 +23,9 @@ Bloco compactado: cabeçalho de 9 bytes (tipo 0, 1 ou 3, tamanho compactado, tam
 ## Motor
 
 - A entrada 0 traz as letras. A entrada 2 é o motor, carregado em 0x8008e970.
-- As letras em português ocupam o lugar de kanji usados em falas ainda não traduzidas. Por isso o japonês depois do trecho traduzido aparece com algumas letras trocadas.
+- As letras em português ocupam o lugar de kanji das falas originais. Só o mapa de depuração, que o jogo não mostra, continua em japonês.
+- Nas falas de um byte por letra, os códigos 13 e 14 com conta embutida também ocupam um byte: o 00 que vem depois deles no original precisa sair, senão o jogo trava.
+- Os números dentro das falas usam os algarismos estreitos da fonte portuguesa.
 - As descrições dos menus usam bytes a partir de 0x80 para pares de letras.
 
 ## Combate

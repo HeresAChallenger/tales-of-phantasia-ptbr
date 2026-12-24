@@ -1,0 +1,45 @@
+0000 "Começa pelo fim."
+0018 1>Isto é...|É a planta deste andar!|Segundo este mapa...|...na sala da escada que desce parece haver uma passagem secreta!
+00c0 Há uma alavanca.|Quer mudar a posição?
+00ee 1>Dhaos!!|Desta vez, vamos acabar com tudo de verdade!!|Dhaos>Hehehe...|É admirável terem chegado até aqui.|Em respeito à sua ousadia, devo chamá-los de heróis lendários?|5>Não brinque com a gente!!|Você vai se arrepender de tudo o que fez!!|2>Esperem, por favor!
+024e 4>{2}, não se aproxime!!|Dhaos>O que foi?|A esta altura, vai implorar pela vida?|2>Tenho uma pergunta para você.|Antes, você disse que não tinha motivo para lutar contra nós...|Por quê?
+0338 Dhaos>Porque vocês não têm nada a ver com a magitecnologia.|2>E por que a magitecnologia é ruim?|Dhaos>Porque ela consome toda a força do mana, até a última gota!!|Preciso eliminar os humanos que a usam!|4>Por que condená-la a esse ponto?|É verdade que a força dela é terrível...|Mas os humanos não são tolos!|Nunca mais vamos deixar a árvore do mundo secar!|Dhaos>Acredita mesmo nisso?|Se eu não tivesse destruído Midgards, Yggdrasil não existiria mais!|1>Por que você protege tanto Yggdrasil?!|O que é que você quer?|Dhaos>Eu preciso do mana.|Mas, mesmo que eu dissesse por quê, vocês não entenderiam.|5>Nem quero entender!|Agora é tarde para desculpas!
+0682 Dhaos>Hahahahaha!|Por que eu teria que me justificar?|1>O quê?!!|Dhaos>Vocês é que devem se desculpar pela insolência!|5>Que descaramento...|1>Seja... qual for o motivo...|Você mata pessoas como se fossem insetos. Eu nunca vou perdoá-lo!!|Dhaos>Digam o que quiserem!!|Se vão ficar no meu caminho, serão destruídos!|1>Lá vamos nós!!
+082a 1>C-conseguimos?|4>Não, ainda não!
+0860 Dhaos>Hahahaha...
+0880 Dhaos>Não pensei que seres inferiores fossem capazes de tanto!
+08be Dhaos>Então, eu também vou lutar com todo o meu corpo e toda a minha alma!!
+08fc 1>E-ele não estava lutando a sério?!
+0930 Dhaos>Vou eliminar a barreira que bloqueia a minha força!
+0970 2>Aaah!|1>O c-chão?!
+099c Dhaos>Heh... Hahaha!
+09c0 Dhaos>N-não deixarei que me atrapalhem!!
+09e8 Dhaos>Pelo povo que espera por mim...
+0a20 Dhaos>...jamais deixarei!!
+0a4a Dhaos>Minha estrela, Derris Kharlan, minha terra mãe!
+0a84 Dhaos>Liberta a minha força!!
+0aac Quer mudar a formação?
+0aca 1>Q-que tal essa?!|Dhaos>Ugh... Uuugh...
+0b02 Dhaos>Não!|Não posso desistir! Não posso desistir!|Não até ter a Grande Semente!|Ó deus!|Ó deus, pai de Derris Kharlan!|Dá-me força!|Dá-me força!!!
+0c08 1>O q-que é isso...?|4>Cuidado!|Há algo estranho!
+0c5a 5>O que é essa coisa?!|3>Que magia i-imensa!|Dhaos>O meu desejo...|As preces do meu povo...|Eu...|Eu ainda posso lutar!
+0d10 Quer mudar a formação?
+0d2e 1>Agora conseguimos?
+0d54 1>E-ele ainda se levanta?!|4>Esperem, há algo estranho!
+0d9a 1>Não, {2}! Cuidado!|2>Não... Ele...|Ele já...
+0e0c Dhaos>Ugh... E-então, eu vou morrer...
+0e54 Dhaos>Com isto, acabou-se o futuro de um bilhão da minha gente...
+0e98 2>...Conte para nós, por favor.|Por que você lutava...?|Dhaos>Agora... já não faz sentido.|2>Mesmo assim...|Eu quero saber a verdade...|Dhaos>...|Está bem...|Eu vou contar...|...o que foi que eu busquei.
+0fec SEALEYE?>Vocês vieram, criaturas vis... vis... vis...
+1026 SEALEYE?>Eu lhes darei o destino mais esplêndido deste mundo... mundo...|Uma morte coberta de sangue... sangue!
+10a2 Quer voltar?
+10b8 1>Ué?|Está faltando gente...|Preciso ir ajudar.
+1106 1>O que está acontecendo?|4>Talvez a Espada do Tempo tenha reagido ao poder de Dhaos sobre o tempo e nos trazido...
+1186 Ceifador>Notaste a minha presença. Muito bem...|Queres comprar algo bom?
+11dc Ceifador>Quanto pagas?|<5:0>1. 765 galds/2. 7.650 galds/3. 76.500 galds/4. 765.000 galds
+1254 Ceifador>Desistes? Que seja...|Se mudares de ideia, volta.
+12a2 Ceifador>Quando quiseres comprar, vem.
+12c8 Ceifador>Dizem que neste mundo não há nada que o dinheiro não compre...|Ou seja, sem dinheiro não se compra nada.
+133c Todos ganharam <14:6104>{c000} de experiência.
+1362 <11:5108>{c000} subiu de nível.
+1388 <11:5108>{c000} subiu de nível.|<11:5108>{c000} aprendeu uma nova técnica.

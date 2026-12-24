@@ -1,0 +1,195 @@
+0000 Capital de Alvanista
+0014 Porto de Alvanista
+0026 Porto de Alvanista
+0038 "Não entre."|"Eu sou muito tímido."
+006c "Saímos."
+0078 1>Será que não há ninguém?
+0096 1>Parece que há um cachorro...
+00b8 1>Parece que há um gato...
+00da "Fechado no momento"
+00ee Apresentador>Vai desistir?
+010a Apresentador>É mesmo? Que pena! Tente de novo outro dia!!
+0140 Apresentador>Espere um pouco!
+0160 Apresentador>É a Grande Corrida de Alvanista, que já teve tantas edições que nem dá para contar!!|Vamos, participe você também e ganhe um prêmio maravilhoso!
+01f2 Apresentador>É a Grande Corrida de Alvanista, edição nº <14:508a>{c000}!!|Vamos, participe você também e ganhe um prêmio maravilhoso!
+0262 Apresentador>Não quer tentar também?|Quem vencer o menino mais rápido da cidade ganha um prêmio maravilhoso!
+02e4 Apresentador>Vai topar o desafio?
+02fe Menino Veloz>Não quero mais! Você é rápido demais!|Apresentador>Ouviu essa?|Está provado: você é o mais rápido da cidade!|Parabéns!!
+03ae Apresentador>Certo! Quer ouvir a explicação?
+03d4 Apresentador>Então, às suas marcas!
+03fc Apresentador>Que pena!
+0416 Apresentador>Queimou a largada! De novo!
+043c Menino Veloz>Já chega! Você é rápido demais...
+0476 Menino Veloz>E aí, vai uma corrida?
+049a Menino Veloz>Que raiva! Perdi!!
+04c2 Menino Veloz>Hehe, vai mais uma?
+04ec Menino Veloz>O que foi, vai desistir?
+0516 Moça>Não quer participar também?
+0540 Moça><14:5138>{c000}s<14:513a>{c000}<14:513c>{c000} é o recorde atual do percurso.
+0584 Moça>E a volta mais rápida é de <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}.
+05c8 Moça>Boa sorte!!
+05e6 Morador>Como você corre!
+0600 Morador>Aquele menino corre muito!|Será que alguém consegue vencer?
+0646 Morador>Como você corre!
+0660 Morador>Aquele menino corre muito!|Será que alguém consegue vencer?
+06a6 Morador>Aquele menino corre muito!|Será que alguém consegue vencer?
+06ec Menina>Estão fazendo uma corrida!|Dizem que quem ganha leva um item incrível...|...ou não, isso eu já não sei.
+077a Morador>Parece que o príncipe estava dominado por um capanga de Dhaos.|Mas ele foi salvo. Que bom!
+07ec Moradora>O príncipe Laird é o ídolo de todos!|Caráter, coragem, magia, beleza... Ele tem tudo!|Mas ultimamente ele não aparece, e eu fico meio triste...
+089a Criança>Vai, vaaai!!!
+08b8 Criança>Será que não tem nada divertido para fazer...?
+08f0 Morador>Na taverna sempre há aventureiros.|Eles querem explorar a mina Moria.
+095a Soldado>Bem-vindo a Alvanista!|Aqui muitos elfos ocupam cargos importantes.|Em outros países, eles mal conseguem emprego.|O rei quer trazer a magia o máximo possível para a cultura do país.
+0a52 1>O que você está fazendo?|Morador>Estou chamando o povo do céu.|1>Povo do céu?|Morador>É! Muito além daquele céu vive uma raça nobre, diferente de nós.|Seres comparáveis aos deuses!
+0b24 Morador>Venham, meus amigos!!
+0b42 Moradora>Só vim fazer companhia, mas... o que é que eu estou fazendo aqui?
+0b84 Soldado>O mago da corte se chama Lundgrom.|Mesmo sendo do palácio, ele conversa conosco com toda a simplicidade.
+0c12 Capitão>Não quero trabalhar!
+0c2e Capitão>Ah, são vocês!|Vão para Venezia?
+0c6e Capitão>A passagem, com comida e seguro, sai por <14:514e>{c000} galds cada. Para todos, <14:5150>{c000} galds.|Vamos?
+0ce4 Capitão>Sem dinheiro, não posso fazer nada.
+0d14 Capitão>Então, zarpar!
+0d2c Capitão>Até mais!
+0d40 Marinheiro>O exército de Dhaos atacava Midgards sem parar.|O que será que havia naquele país, afinal?
+0dc6 Marinheiro>Dizem que o exército de Dhaos ataca Midgards sem parar.|O que será que há naquele país, afinal?
+0e4a Marinheiro>A guerra entre Dhaos e Midgards finalmente acabou.|A paz é mesmo a melhor coisa!
+0eb2 Marinheiro>Ser uma potência militar também tem seus problemas.|Falo de Midgards.|Eles vivem em conflito com o exército de Dhaos, não é?|Alvanista é que é bom, sempre em paz...
+0f80 Homem>Mar, minha terra natal!!|Vasto e belo, verdadeira mãe da humanidade!!|Vamos cuidar bem do mar!!
+0ff8 Menina>Estou treinando para ser rainha!|Um dia ainda me caso com um príncipe!!|Ah, onde está o meu príncipe?
+107e Homem>Verão quente, verão da juventude!!|O verão é bom demais!
+10ba Moça>Em um dia lindo como este, dá vontade de nadar no mar!
+10f8 Homem>Já ouviu falar da vila ninja?|Dizem que a entrada fica em algum lugar da Floresta de Treant.
+115c Homem>Já ouviu falar da vila ninja?|Dizem que a entrada fica em algum lugar da Floresta de Treant.
+11c0 Velhinha>Os espíritos não protegem só a região onde moram...|Dizem que guardam também os livros de magia.
+123e Morador>Dizem que o espírito <9:d6> foi capturado há muito tempo pelo povo de Thor, da civilização antiga.|Uma civilização capaz de prender até um espírito...
+12e2 Homem>Estou pedindo que me levem em uma volta ao mundo.
+1322 Homem>Por favor, me leve na viagem!
+1348 Marinheiro>Agora que Dhaos se foi, até que uma volta ao mundo cairia bem...
+1390 Marinheiro>Este aqui não faz a menor ideia de como anda o mundo!
+13da Marinheiro>Já disse que não dá!!
+13f6 Marinheiro>Este é um navio de carga.|Ele leva materiais de construção para a região de Belladam.
+1452 Capitão>Este é o navio de carga para Belladam.|Só levo na ida.|A passagem de ida, com comida e seguro, sai por <14:514e>{c000} galds cada.|Para todos, são <14:5150>{c000} galds. Está bem?
+1518 Capitão>Está bem.
+152a Capitão>Sem dinheiro não dá.
+154e Capitão>Então, zarpar!
+1568 Marinheiro>Parece que falta comida em Alvanista...|E nos mandaram importar arroz de Euclid...
+15f6 Marinheiro>Acho melhor adiar a importação de arroz...
+1638 Homem bem-vestido>Falta comida em Alvanista.|Por isso, estou negociando a importação de alimentos de Euclid.
+16ea Homem bem-vestido>Ora, você não quer me vender esse <8:73>?|Pago <14:5146>{0064}{c009}{c000} galds por ele.|<5:0><6:2>Quer vender <8:73>?
+1784 Homem bem-vestido>Obrigado!
+17a4 Homem bem-vestido>É mesmo? Que pena...
+17d4 Homem bem-vestido>São ordens de Sua Majestade...|Não pode dar um jeito?
+182e Marinheiro>Vou contar uma história interessante.|Já ouviu falar do pirata Aifread?|Depois da execução, o exército de Midgards invadiu o esconderijo dele...|...mas lá não havia nada do que ele tinha roubado.
+192c Marinheiro>Certo, vou contar uma história interessante.|É um boato sobre o pirata Aifread...|Dizem que ele escondeu o que roubou em ilhas desertas do mundo inteiro.
+19f8 Senhor>Ouvi um boato de que o filho do pirata Aifread está vivo.|Só não me pergunte onde ele está.
+1a8c Velhinho>O norte é uma direção de mau agouro, que lembra a morte.|É bom não esquecer!
+1af4 1>Muito obrigado por tudo!|4>Você nos ajudou muito, capitão.|Capitão>Que nada! Nestes tempos...|...as pessoas têm que se ajudar para viver.|4>Que bom que o senhor tem bom coração.|Capitão>Heh. Então, cuidem-se!|3>Valeu, capitão♥
+1c02 2>Muito obrigada!
+1c22 1>Bem, vamos logo ao Castelo de Alvanista.|Precisamos salvar o príncipe...|4>Calma.|Eu tenho uma ideia sobre isso.|Quando chegarmos à <6:2>pousada<6:0>, conversamos sobre o que fazer.
+1cfe    Na planície de Valhalla,/   a maior batalha do continente/   estava prestes a começar.
+1d5a 1>Está no caminho...
+1d76 1>Mas que caranguejo mais chato!
+1d9c 1>P-por que só este aqui...?
+1dc4 1>Ei, dá licença, por favor?
+1dec 1>Eu queria que você saísse daí...
+1e14 1>Poderia me fazer a gentileza de sair daí?
+1e3c 1>Não vai sair, não?
+1e5c 1>Será que só me resta esperar...?
+1e82 1>Eu não tenho tempo, sabe?
+1ea6 1>O que eu faço com você...?
+1ec8 1>O jeito é ir embora...
+1ee8 Apresentador>As regras da corrida são simples.|Quem dá três voltas na cidade mais rápido, você ou o Menino Veloz?|É só isso!|Se quiser parar no meio, fale comigo.|Sair da cidade ou entrar em uma casa também desclassifica!|Quer ouvir como é o percurso?
+2006 Apresentador>Então, vamos ao percurso.
+2026 Apresentador>Ela vai andar pelo percurso. Decore bem!|Moça>Vou explicar o percurso.|Primeiro, aqui, na praça leste, ficam a largada e a chegada.|É só tocar a linha de chegada da praça.
+20fe Moça>Depois da largada, siga para a rua principal da cidade.
+2140 Moça>Ao chegar à praça central, passe pelo lado norte dela.
+2196 Moça>Corra de novo pela rua principal e, no fim dela, vá para o norte.
+21e8 Moça>Depois saia na rua do sul e siga por ela.
+2226 Moça>No fim da rua, você volta à praça central.|Desta vez, passe pelo lado sul.
+2284 Moça>Siga pela rua principal, volte à praça leste e pronto: chegada!
+22ca Moça>Se sair do percurso, mesmo que só um pouquinho, você é desclassificado, mesmo que chegue.
+2316 Quer ouvir de novo a explicação?
+2336 VOLTA <14:5142>{c000}: sem tempo
+234e VOLTA <14:5142>{c000}: sem tempo
+2366 VOLTA <14:5142>{c000}: <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}
+238a VOLTA <14:5142>{c000}: sem tempo
+23a2 VOLTA <14:5142>{c000}: sem tempo
+23ba VOLTA <14:5142>{c000}: <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}
+23de CHEGADA! (VOLTA <14:5142>{c000}: sem tempo)
+2404 CHEGADA! (VOLTA <14:5142>{c000}: <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000})
+2436 Apresentador>Parabéns, você venceu!!
+245e Apresentador>O tempo foi de <14:5134>{c000}h <14:5136>{c000}min <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}!
+249c Apresentador>O tempo foi de <14:5136>{c000}min <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}!
+24d0 Apresentador>O tempo foi de <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}!
+24fc Apresentador>É o novo recorde do percurso!
+253a Apresentador>Esse tempo iguala o recorde do percurso!
+2580 Apresentador>E mais: os seus <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000} são a volta mais rápida até hoje!
+25f0 Apresentador>Vou lhe dar um prêmio.|O que vai querer?
+2624 1. <8:4b>/2. <8:17e>/3. <8:15>/4. <8:13>
+265c 1. <8:48>/2. <8:4d>/3. <8:1>/4. <8:2>
+2694 Apresentador>É mesmo? Que pessoa sem ambição!
+26b4 Você obteve <12:50fa>{c000}.
+26d6 Apresentador>Que pena, não foi desta vez!
+26f0 Apresentador>O tempo foi de <14:5134>{c000}h <14:5136>{c000}min <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}.
+272e Apresentador>O tempo foi de <14:5136>{c000}min <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}.
+2762 Apresentador>O tempo foi de <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000}.
+278e Apresentador>Mas os seus <14:5138>{c000}s<14:513a>{c000}<14:513c>{c000} são a volta mais rápida até hoje!
+27fc Apresentador>Tente de novo, hein?
+281c 4>Desta vez corro eu.|1>Tem certeza?|4>Sim, não se preocupe.|1>Então, é com você.
+2894 5>Eu corro!|1>Manda ver!
+28c2 2>Boa sorte, está bem?|1>Pode deixar!
+28fc 3>{1}, boa sorte♥|1>Pode deixar comigo!
+2936 4>Que chato...|1>...
+2968 Erro
+2972 Apresentador>E este é o prêmio extra!|<6:2>Você obteve <8:18f>.
+29a8 Apresentador>Por vencer o Menino Veloz, eu lhe concedo o título de Jovem Veloz!|1>Consegui!
+2a18 {1} recebeu o título "<9:190>".
+2a42 Apresentador>Por vencer o Menino Veloz, eu lhe concedo o título de Jovem Vel...|5>...Ei, dá um nome mais legal!|Apresentador>Hã? Ah, é?|5>Quero um nome da hora, que combine comigo!|Apresentador>Bem...|5>Depois do show que eu dei na pista, deve ter algum, vai!|Apresentador>Deixe-me ver...|Por vencer o Menino Veloz, eu lhe concedo o título de Ultraveloz!|5>...|Que brega...
+2c44 {5} recebeu o título "<9:1cd>".
+2c6e Apresentador>Por vencer o Menino Veloz, eu lhe concedo o título de Coroa Velo...
+2cc8 4>Não quero!
+2cde Apresentador>Hã? Mas, mas...|4>De jeito nenhum!
+2d20 Apresentador>E-está bem...
+2d44 {4} recusou o título "Coroa Veloz".
+2d7e Morador>Eu me interesso pelo recorde do percurso.
+2db0 Morador>Você fez em menos de 39s00! Tome isto.|<6:2>Você obteve <8:164>.
+2e14 Morador>Você fez em menos de 39s25! Tome isto.
+2e58 Você obteve <8:167>.
+2e7a Morador>Você fez em menos de 39s50! Tome isto.
+2ebe Você obteve <8:174>.
+2ee0 Morador>Você fez em menos de 39s75! Tome isto.
+2f24 Você obteve <8:171>.
+2f46 Morador>Você fez em menos de 40s00! Tome isto.
+2f8a Você obteve <8:93>.
+2fac Você obteve <8:a0>.
+2fce Morador>Você fez em menos de 40s50! Tome isto.
+3012 Você obteve <8:178>.
+3034 Morador>Você fez em menos de 41s00! Tome isto.
+3078 Você obteve <8:48> e <8:4d>.
+30a0 Morador>Você fez em menos de 41s50! Tome isto.
+30e4 Você obteve <8:2>.
+3106 Morador>Você fez em menos de 42s00! Tome isto.
+314a Você obteve <8:a4>.
+316c Morador>Mas parece que você já chegou ao limite da velocidade!
+31ac Morador>Força, tente bater o recorde!
+31d4 Morador>Eu me interesso pela volta mais rápida.
+31fe Morador>Você fez em menos de 12s90! Tome isto.|<6:2>Você obteve muitas unidades de <8:7d>.
+326a Morador>Você fez em menos de 13s00! Tome isto.
+32ae Você obteve o pacote de ingredientes.
+32da Morador>Você fez em menos de 13s10! Tome isto.
+331e Você obteve muitas unidades de <8:7c>.
+3348 Morador>Você fez em menos de 13s20! Tome isto.
+338c Você obteve muitas unidades de <8:7b>.
+33b6 Morador>Você fez em menos de 13s30! Tome isto.
+33fa Você obteve muitas unidades de <8:7a>.
+3424 Morador>Você fez em menos de 13s40! Tome isto.
+3468 Você obteve o kit de ervas vermelhas.
+3494 Morador>Você fez em menos de 13s50! Tome isto.
+34d8 Você obteve o kit de ervas.
+3500 Morador>Você fez em menos de 13s75! Tome isto.
+3544 Você obteve o kit de ingredientes.
+356c Morador>Você fez em menos de 14s00! Tome isto.
+35b0 Você obteve muitas gomas.
+35da Morador>Mas parece que você já chegou ao limite da velocidade!
+361a Morador>Força, tente bater o recorde!
+3642 Marinheiro>É melhor não mexer com caranguejo encrenqueiro.|Bom, o jeito é esperar.

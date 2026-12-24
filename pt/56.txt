@@ -1,0 +1,66 @@
+0000 3>{1}, lá vou eu♥
+001c 3>Conseguimos!|Deu certo na tentativa nº <14:512a>{c000}♥
+005a Falha na tentativa nº <14:512a>{c000}.|3>Não deu, né?
+0086 3>Quer tentar de novo?
+00a0 4>Se alguém ficar em cima deste interruptor, a porta abre, não é?|Que tal eu ficar aqui enquanto vocês vão na frente?
+0124 Quem vai ficar em cima dele?/<5:0>1. {4}/2. {2}/3. {3}
+0170 1>Ah!
+0184 Castelo de Dhaos
+0190 "Contrário"
+0198 "Cima, baixo, direita, esquerda, baixo, cima"
+01aa 1>O espelho de mão e o da parede refletem um ao outro...
+01ea 1>O espelho de mão e o da parede refletem um ao outro...
+022a 1>O espelho de mão e o da parede refletem um ao outro...
+026a 1>O espelho de mão está brilhando...|Um inimigo saiu do espelho!!
+02a8 1>Vamos tentar de novo.
+02c8 1>Estas letras são iguais às da lápide da mina Moria?|{3}, consegue ler?
+0318 3>Diz para apertar ao mesmo tempo os interruptores dos dois lados, de baixo para cima.|1>Hã?
+0370 {3}/{1}, faz isso comigo♥
+0396 1>Vou usar a Chave Dourada.
+03b2 1>Está trancada...
+03d2 2>Isto é...|É o brasão do Selo das Oito Portas.|1>O quê?|2>É um selo que só se abre quando quatro pessoas se concentram, cada uma virada para um dos quatro lados.
+0484 4>É o brasão do Selo das Oito Portas?!|1>...O que é isso?|4>É um selo que só se abre quando quatro pessoas se concentram, cada uma virada para um dos quatro lados.
+051e "Com um espelho diante do outro, o caminho se abre."
+053a Você obteve <8:177>.
+055a Você obteve <8:cb>.
+057a Você obteve <8:cd>.
+059a Você obteve <8:3>.
+05ba 1>As flores deste vaso são ervas medicinais!|<6:2>Você obteve <8:80> e <8:7f>.
+0600 Você obteve <8:cd>.
+0620 Você obteve <8:cb>.
+0640 1>Um interruptor escondido aqui!|<6:2>Quer apertar?
+067c 1>Um interruptor escondido aqui!|<6:2>Quer apertar?
+06b6 1>Ué?|Parece que está faltando alguém...
+06ec 1>Que espelho é este?
+070a 1>Aqui embaixo, se não me engano...|2>É isso!|{3} consegue!|1>Eeei, {3}!|Está me ouvindooo?|3>Quem está me chamando aí de cimaaa?|1>Suba aqui de vassoura!!
+07d4 1>Que buraco enorme!|Parece que vai direto até o andar de baixo.
+0828 Guardião do Tesouro>Não posso dar este tesouro de graça!|Troco pela sua alma!!
+089e 1>Dhaos, enfim o achei!|Prepare-se!!|Vou acabar com tudo aqui mesmo!!|Dhaos>...|1>O que foi, está com medo?!|Dhaos>Por que aponta essa espada para mim?|Não tenho motivo para lutar contra vocês.|1>Você pode não ter, mas nós temos!!
+09d6 Dhaos>Ridículo!|Então vocês também não passam de capangas de Midgards.|Se as fagulhas caem sobre mim, tenho que afastá-las!|1>Dhaos, prepare-se!!
+0a7e 1>Ele fugiu...|Droga!!|2>{1}...|O que vamos fazer?
+0aec 4>...|Não adianta ficar aqui para sempre. Vamos voltar, por enquanto.
+0b44 Guarda de Dhaos>Ninguém encosta um dedo no senhor Dhaos!!!
+0b86 3>Aaah, o que você está fazendo?|Tem que apertar os botões ao mesmo tempo!
+0bd8 3>Quer trocar de lugar com alguém?
+0bf6 2>Vai trocar de lugar com alguém?
+0c18 4>Vai trocar de lugar com alguém?
+0c38 1. {4}/2. {2}/3. {3}/4. Não deixar ninguém
+0c7a 1>É um livro de magia!
+0c9a {3} aprendeu <9:b9>.
+0cbc 1>Mas comigo não adianta nada. Vou pôr de volta.
+0cfc 1>É um livro de magia!
+0d1c {3} aprendeu <9:c4>.
+0d3e 1>Mas comigo não adianta nada. Vou pôr de volta.
+0d7e A grande guerra que marcou a história:/  a Batalha de Valhalla.
+0dba /E o homem que nela deveria ter tido um papel importante:/  Edward D. Morrison.
+0dfa 4>Esta porta tem gravado o brasão do Selo das Oito Portas.|É um selo que só se abre quando quatro pessoas se concentram, cada uma virada para um dos quatro lados.
+0e88 4>Vamos nos concentrar, os quatro, e abrir a porta!
+0eae 4>Abriu!
+0ec4 Se vocês pisam juntos, {1} comemora. Se aparecer um rabisco, falhou.
+0f10 No 1º interruptor, {3} anda normalmente. Espere a hora certa e pise.
+0f70 No 2º, é só andar para cima logo depois de pisar no 1º.
+0fc0 No 3º e no 4º, cuidado com os dribles de {3}.
+1006 Observe bem como {3} se mexe e decore.
+1032 O melhor é {1} pisar logo depois de ver {3} pisar.
+1084 4>Aaah, não aguento mais ver isso!|Chega! Deixem conosco!|Vamos, {2}!|2>Sim!
+10f2 4>Pronto, vamos!|1>...|3>A gente é um desastre mesmo...|>{1}/({3}...)

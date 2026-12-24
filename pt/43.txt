@@ -1,0 +1,21 @@
+0000 Caverna das Trevas
+000a 1>Isto é...|...um espírito?
+003c ???>Eu, nome, <9:d5>.|><9:d5>/Trevas, espírito, vocês, mundo, ameaça, Dhaos, eu, trevas, habitantes, lavagem cerebral, inimigos...|1>Ele fala aos pedaços.|4>Dá para entender mais ou menos.|Os habitantes das trevas, companheiros de <9:d5>, sofreram lavagem cerebral de Dhaos e viraram inimigos.|É isso que quer dizer?|E então vai ser nosso companheiro...|><9:d5>/Vocês, eu, companheiros, não.|<9:d5>/Eu, trevas, habitantes, salvar.|4>Entendi.|Cumprido o objetivo, desfazemos o pacto.|><9:d5>/Antigo, pacto, anel, ametista.|4>Certo, vamos ao pacto!
+024a 4>Agora rogo ao espírito das trevas:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+02ca {4} já pode invocar <9:d5>.
+02fc "Luz vermelha que ilumina as trevas."
+0312 "Luz roxa que ilumina as trevas."
+0328 "E a luz branca que ilumina as trevas."
+0346 "Ateie fogo às 4 horas e 48 minutos."
+0360 "Luzes me cegam. Embaixo, um riso. À direita, a língua. E eu olho. Em cima, a maçã. À esquerda, vermelho."
+03a0 "Acesas as feridas. Suba a mão. No meio da dor. Círculo que surge."
+03dc "Espere a tragédia. Trinta vezes. Segundos do fim."
+03fe "Não leia as frases. Pense só com a cabeça delas."
+0426 "Quem não tem um objeto que emite luz não pode seguir adiante."|"Trevas e luz formam um par."
+0482 Ninja>Gostou?
+04a8 Ninja>Sou uma ninja em treinamento.|Quer que eu lhe ensine a arte ninja que aprendi treinando aqui?
+051c Ninja>Mas custa <10:36>000 galds!|<5:0><6:2>Quer pagar <10:d2f0> galds?
+056c {6} aprendeu <9:b6>.|<6:0>Ninja/Obrigada!
+05a4 Ninja>Acho que o seu dinheiro não dá.
+05c6 Ninja>Compre, vai!
+05da Ninja>Que pena que não pude ajudar...

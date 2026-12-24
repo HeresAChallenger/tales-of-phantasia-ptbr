@@ -1,0 +1,119 @@
+0000 Locutor/"Temos um desafiante!!"
+0024 Locutor/"O nome do desafiante é {1}!"
+0044 Locutor/"Um jovem herói, que viaja para derrotar Dhaos!"|Locutor/"Na última vez, deu um verdadeiro espetáculo!"|Locutor/"Que luta será que vamos ver hoje?!"
+010a Locutor/"Ele vem de... hum, Toltus?"|Locutor/"Que nome antigo... Ah, quer dizer, da cidade de Miguel!"|Locutor/"O seu estilo é o Albane!"|Locutor/"É o herói que viaja para derrotar aquele Dhaos!!"
+01e4 3>{1}, força♥|5>Não vai perder, hein!
+0224 Locutor/"Então, que comece a luta!"|Locutor/"Aí vem o primeiro monstro!!"
+0264 Locutor/"Aaah!"|
+027c Locutor/"E aqui se acabam as forças de {1}!!"
+02a8 1>Certo, o próximo!!
+02c4 1>É isso aí!!
+02e0 1>OK!
+02f2 1>Isto é só o começo!
+0312 1>Não posso me descuidar!
+0330 1>Esse foi difícil!
+0350 1>Falta só mais um pouco!
+0370 1>Perfeito!!
+0388 Locutor/"Conseguiu!"|Locutor/"São oito vitórias seguidas!!"|Locutor/"Parabéns, {1}!"|Locutor/"São oito vitórias, mas ainda resta um último monstro, dos fortes!"
+0432 Locutor/"Vai aceitar o desafio?!"
+044c Locutor/"Vai mesmo desistir?!"|Locutor/"Ainda dá tempo de mudar de ideia!"|Locutor/"Vai aceitar o desafio?!"
+04ac Locutor/"Tem certeza?!"|Locutor/"Ainda dá tempo de voltar atrás!"|Locutor/"Vai aceitar o desafio?!"
+050a Locutor/"Entendo. A vida é mesmo preciosa."
+0544 Locutor/"Senhoras e senhores, uma grande salva de palmas para {1}!!"
+0574 Locutor/"Vamos lá! Aí vem o segundo monstro!!"
+05a4 Locutor/"Vamos lá, tudo pronto? Aí vem o terceiro!!"
+05e2 Locutor/"Com este, chegamos à metade! Aí vem o quarto!!"
+061e Locutor/"Yes, yes, yeees! Isso é demaaais! No embalo, aí vem o quinto!"
+067c Locutor/"Great, {1}! Este aqui é de outro nível! Que ANIMAU!"
+06b6 1>Não seria "animal"...?
+06dc Locutor/"Não ligue para os detalhes! Enquanto isso, olha o sexto aí!"
+073a Locutor/"Que surpresa! Já chegou até aqui! Aí vem o sétimo!!"
+078c Locutor/"E este é o último! Todos esperam a vitória! Aí vem o oitavo, para fechar!"
+07e6 Locutor/"Muito bem, gostei!!"|Locutor/"Em homenagem a essa coragem, vamos recuperar as suas forças!!"
+0842 Criada>Aqui estão o Elixir e a Panaceia.
+0876 {1} se recuperou por completo!<6:0>|Locutor/"Então, vamos lá!!"|Locutor/"Come on, music!!"
+08d4 Locutor/"Conseguiu!"|Locutor/"Ele enfim conseguiu!!"|Locutor/"O nome de mais um herói entra para a história deste país!!"
+0960 1>Que exagero...
+0980 ???/"Eu estava à sua espera, {1}!!"|1>Q-quem está aí?!
+09ce ???/Por ordem do nosso mestre...|???/...viemos tirar a sua vida!|{1}/O quê?!|{1}/Ah, os ninjas que aparecem em Euclid...|{1}/Não me digam que são os pais de {6}!|Okiyo, mãe de {6}/Está preparado?!|{1}/E-esperem!|{1}/Vocês estão sendo controlados!!
+0aee ???>É v-verdade...|Detenha-nos... Não, mate-nos!
+0b46 {1}/(O q-que foi isso?!)|Douzou, pai de {6}>Chega de conversa!!
+0b88 2>{1}!!|3>Aguenta aí, a gente já vai!|5>{1}, aguenta firme!|4>{1}!!
+0bf8 Douzou>Hehehe, é o fim...|...Pereça nas trevas!!
+0c38 Okiyo>Quem é você?!|6>Pai, mãe, por favor, parem de matar gente!|Douzou>"Pai, mãe"?|Não sei quem você é.|Se veio nos atrapalhar...|...eu a corto em dois!!|6>...
+0d2e Douzou/"{6}..."|Douzou/"Corte-nos com a sua espada..."|Okiyo/"Mesmo controlados, matamos muita gente..."|Douzou/"O crime do clã deve ser punido pelo próprio clã!"
+0de2 {6}/"Mas... Pai... Mãe..."
+0e06 Douzou/"Ataque! Um ninja não pode ter sentimentos!"|Okiyo/"Vamos, {6}, depressa!"
+0e60 Douzou>Lá vou eu, menina!|6>Pai... Mãe...|...|Pai! Mãe! Preparem-se!
+0ee8 6>Arte ninja Igaguri! Técnica da multiplicação!!
+0f0c Douzou>Nada mau... Mas...|...você está aí!!
+0f46 Douzou>O quê?!
+0f58 Douzou>{6}...
+0f6e 6>Pai, mãe!!
+0f88 6>Pai, mãe...|Eu mal encontrei vocês...|Me perdoem... Me perdoem...|Douzou>Está tudo bem, {6}.|Muito bem...|Você cumpriu até o fim a lei do clã...|A-agora... ugh...|6>Pai, aguente firme...|Douzou>Agora posso ir em paz para o inferno...|N-não é, Okiyo...?|Okiyo>Sim... {6}...
+1124 Okiyo/Peça perdão também a {1}, por nós...
+115c 6>Pai, mãe...
+1178 {6}/{1}, você está bem?
+119e 1>Sim...|E-estou bem...|...|{6}, me desculpe...|Se eu fosse mais forte...|6>Essa também é a lei dos ninjas...|Uma ninja não pode ter sentimentos...|1>{6}...|6>...A minha missão está cumprida.|Preciso voltar à vila.|Se quiserem, venham outra vez à vila ninja.
+1336 {6}/Vocês me ajudaram muito, {1}.
+136c 6>Quero agradecer por isso.|Então, com licença.
+13ae 1>C-consegui...?
+13ce 1>O quê?!|Douzou>Que ingenuidade!!
+13f6 Okiyo>Somos mestres ninjas, invencíveis!|Douzou>Não caímos para alguém como você!!|1>Ugh... Não acredito!|???>Esperem, por favor!
+1494 1>{6}!
+14ac Okiyo/"{6}..."
+14c4 6>Pai, mãe, por favor, parem de matar gente!!
+1502 Douzou/"{6}..."|Douzou/"C-corte-nos com a sua espada!!"
+153a ???/"C-calem-se!!"|???/"Então a lavagem cerebral não foi completa?!"
+157c 6>Pai... Eu... não consigo...
+15ca Okiyo>Ugh...|Douzou>Uoooooooh!!!
+1606 ???/"O q-quê? O corpo não me obedece..."|???/"G-Gihihihiii!!"
+1662 6>Pai, mãe!!|1>N-não pode ser...|>???/"C-como pode...?"
+16bc 6>Pai! Mãe!!|Não...|Não pode ser...|Douzou>E-está tudo bem...|N-nós mesmos temos que pagar pelos nossos crimes...
+1772 Douzou/Você não precisa... sujar as mãos, {6}...|Okiyo/Nunca fizemos nada por você como pais...|Okiyo/Me perdoe...|Okiyo/Mas... ver as suas lágrimas, no fim...|Okiyo/...me deixou em paz...|Douzou/Agora também podemos...|Douzou/...ir sem mágoas...|Douzou/...para o inferno...
+18a0 {6}/(Pai, mãe...)|{6}/(Eu não vou mais chorar.)|{6}/(Estas são as minhas últimas lágrimas...)|{6}/(Vou ser uma ninja de verdade.)
+1920 {1}/{6}, não sei o que dizer...|{1}/Eu fiz algo que não tem volta...|{6}/{1}, você não precisa pedir perdão.
+19b4 6>Você salvou o coração dos meus pais. Eu lhe devo isso.|1>Mas não consegui salvar a vida deles...
+1a32 6>Essa também é a lei dos ninjas.|Uma ninja...|Uma ninja... não pode ter sentimentos.|...A minha missão está cumprida.|Preciso voltar à vila...|Se quiserem, venham outra vez à vila ninja.
+1b1e {6}/Vocês me ajudaram muito, {1}.
+1b54 6>Quero agradecer por isso.|Então, com licença.
+1b96 Locutor/"T... Tivemos um imprevisto!"|Locutor/"A organização do torneio decidiu anular este desafio!"|Locutor/"P-pedimos a compreensão de todos!"
+1c32 {4}/Que coisa terrível...|{5}/Não tinha jeito.|{5}/{1} fez tudo o que podia.|{1}/É...|{1}/Mas, por minha culpa, os pais de {6}...|{2}/{1}, não se culpe tanto...
+1d26 3>Então, vamos de novo à vila ninja!|Pedir desculpas a {6}.
+1d76 {1} recebeu o título "<9:18b>".
+1da0 Espectador>Eu adoro assistir!
+1dba Espectadora>Ai, isso deve doer muito...
+1ddc Espectador>Que fome...
+1dfa Espectador>Será que vou embora...?
+1e18 Espectador>E se eu tomasse um chá?
+1e32 Espectadora>Neste torneio, entra quem aparece. Nunca se sabe quando a luta vai começar.
+1e8e Espectadora>Homem musculoso...|...é tão LIN-DO♥
+1ece Espectador>Quase ninguém consegue oito vitórias seguidas.|É difícil demais!
+1f20 Espectadora>Entre os desafiantes também há monstros.|Pelo jeito, nem todos são controlados por Dhaos.
+1f90 Espectadora>O jornal de ontem trouxe uma notícia interessante.|Parece que na mina Moria acharam uma caverna que leva ao mundo demoníaco.
+200c Espectadora>O jornal de ontem trouxe uma notícia interessante.|Parece que na mina Moria acharam uma caverna que leva ao mundo demoníaco.|1>É mesmo?|Espectadora>É!|4>Uma caverna que leva ao mundo demoníaco...
+20d6 1>Talvez valha a pena ir até lá.|4>Sim, é verdade.
+2122 Espectadora>O jornal de ontem trouxe uma notícia interessante.|Segundo um documento muito, muito antigo...|...além dos túneis já conhecidos, a mina Moria teria ruínas das casas dos anões.
+21e4 Espectador>Por que você não entra no torneio também?
+2208 Espectador>Um suco, por favor!|Ué, você não é vendedor?
+2248 Espectador>Saia da frente!|Não estou vendo nada!
+227a Espectador>É uma luta contra monstros, mas parece que ninguém vai até a morte.|Afinal, ainda não morreu ninguém.
+22f4 Espectador>Droga! Se eu estivesse bem de saúde, eu mesmo entrava!
+2336 1>Você de novo...?|Lilith>Vou desafiá-lo quantas vezes for preciso, até conhecer a sua verdadeira força!|1>Verdadeira força?|Lilith>Lá vou eu!!
+23c2 Menina>Eu sou a Lilith. Muito prazer♥|>Locutor/"Opa! Alguém invadiu a luta principal!"|>Locutor/"E é uma garotinha!"|>Locutor/"Ela derrubou aquele Galf Beast em três segundos!"|1>É perigoso vir a um lugar destes!|Lilith>Você fala igualzinho ao meu irmão.|Não se preocupe. Perto de mim, ele é bem fraquinho.
+253c {1}/Fraquinho...?|Lilith/{1}, vi nas suas lutas como você é forte...
+25a2 1>Hã...|Lilith>Você é o mais forte desta arena. Eu quero desafiá-lo!|1>O quêêê?!
+2610 3>Pera aí, pera aííí!
+2634 3>Nessa hora, não costuma aparecer outra pessoa?!
+2688 Lilith>É que eu tenho os meus motivos!|3>Mas por que essa tampinha?!|Lilith>Tampinha é você!!
+270e Lilith>Enfim!!|Você vai aceitar o meu desafio!
+2754 1>M-mas eu não estou preparado...|>Locutor/"Acabo de receber a notícia: a organização do torneio autoriza a participação dela!"|Lilith>Então, lá vou eu!
+2818 Cress>Uaaah!
+282e Locutor/"É isso aí! Vitória de {1} Albane!!"
+2864 Lilith/Eu perdi...|Lilith/{1}, você é mesmo como eu pensava.|{1}/...
+28d2 Lilith>Por favor, aceite isto.|Tenho certeza de que você vai saber usá-la.|1>...|O que é isto?|Lilith>É uma espada muito importante para o meu irmão.|Mas, se ela puder ajudar, é sua.
+29ca 1>Tem certeza?|É uma coisa tão importante...|Lilith>Sim, o meu irmão vai ficar feliz.|1>Está bem, vou cuidar dela com carinho.|Obrigado...
+2a72 Locutor/"Mais uma bela vitória de {1} Albane!!"|Locutor/"Uma grande salva de palmas para o jovem campeão e para a sua adorável desafiante!!"
+2b06 Lilith>Então, adeus!
+2b26 Lilith/Eu venci!|Lilith/Então você só vai até aí, {1}...|Lilith/Que decepção...|{1}/Q-que maldade...
+2bae Locutor/"Aaah! {1} Albane sofre uma amarga derrota!!"

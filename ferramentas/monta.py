@@ -453,6 +453,9 @@ def motor(m):
     # lista de itens em duas colunas: nome mais largo, segunda coluna 12 pontos à esquerda
     imm(0x800a59c0,0x40,0x58);imm(0x800a56d8,0xca,0xbe);d=0x800caffc-A;assert m[d]==0x28 and m[d+4]==0x94;m[d+4]=0x88
     imm(0x800a3ecc,0x74,0x9c)  # lista de itens: quantidade mais à direita
+    # números dentro das falas: algarismos estreitos, da fonte portuguesa
+    d=0x8008ea54-A;assert m[d:d+4]==bytes(4);m[d:d+4]=b'\1%d\0';imm(0x8009bae4,0xea50,0xea54)
+    por(0x8009baf4,'addiu $s1,$s1,1','lui $v0,0x800b');por(0x8009baf8,'addiu $v1,$zero,0x15','addiu $v1,$v0,0x785c');por(0x8009bb08,'nop','lbu $v0,0($v0)')
     # menu principal: as dez opções viram texto (no japonês, parte era imagem)
     op='Técnicas,Equipar,Itens,Estratégia,Formação,Títulos,Cozinhar,Estado,Ajustes,Salvar'.split(',')
     tb=b'';tx=b''
@@ -473,10 +476,10 @@ def nomeref(m):
     elif i>=0x200:return 'MM'  # ícone de botão
     elif i<0x180:l=_L('tecnicas');j=i-129
     else:l=_L('titulos');j=i-384
-    return l[j] if 0<=j<len(l) and l[j].strip() else 'M'*10
+    return re.sub('[©×]','M',l[j]) if 0<=j<len(l) and l[j].strip() else 'M'*10
 def px(s):
     # nome editável conta como o maior nome padrão
-    s=re.sub(r'<12:\w+>\{\w{4}\}','M'*10,s);s=re.sub(r'<14:\w+>\{\w{4}\}','00',s);s=re.sub(r'\{\d\}','Chester',re.sub(r'<[^>]*>','',re.sub(r'<([89]):(\w+)>',nomeref,s)));return sum(LG[c] for c in s),len(s)
+    s=re.sub(r'<99:0d0001\w+>(\{\w{4}\})+','M',s);s=re.sub(r'<99:\w+>|<11:\w+>\{\w{4}\}','M'*10,s);s=re.sub(r'<12:\w+>\{\w{4}\}','M'*10,s);s=re.sub(r'<14:\w+>(\{\w{4}\})+','00',s);s=re.sub(r'\{\w{4}\}','',s);s=re.sub(r'\{\d\}','Chester',re.sub(r'<[^>]*>','',re.sub(r'<([89]):(\w+)>',nomeref,s)));return sum(LG[c] for c in s),len(s)
 def quebra(s):
     L=[]
     for par in s.split('/'):
@@ -492,14 +495,14 @@ def cod(s):
     r=b''
     for c in re.findall(r'<\w+:\w+>|\{\w+\}|.',s,re.S):
         if c[0]=='<':
-            a,b=c[1:-1].split(':');a=int(a);r+=bytes([a])+int(b,16).to_bytes(4 if a==10 else 2,'little')
+            a,b=c[1:-1].split(':');a=int(a);r+=bytes.fromhex(b[:2]+b[4:] if b[:4] in('0d00','0e00') else b) if a==99 else bytes([a])+int(b,16).to_bytes(4 if a==10 else 2,'little')
         elif c[0]=='{':
             r+=bytes([7,int(c[1:-1],16),0]) if len(c)==3 else int(c[1:-1],16).to_bytes(2,'little')
         else:r+=bytes([{'|':4,'\n':3,'^':15}[c]]) if c in'|\n^' else bytes([0x10+PT.index(c)])
     return r
 def fala(pt,jp):
     "texto traduzido (formato de pt/*.txt) + original legível -> bytes"
-    m=re.match(r'(?:\{(\w{4})\})?((?:<[56]:\w+>)*)',jp);auto=m[1] in('4e01','1a01','4f01')
+    m=re.match(r'(?:\{(\w{4})\})?((?:<[56]:\w+>)*)',jp);auto=m[1] in('4e01','1a01','4f01','1501')
     ini,fim=m[2],''
     e=re.search(r'((?:~|<[56]:\w+>)*)\|?$',jp)
     if e:fim=''.join(re.findall(r'~|<6:0>|<5:ffff>',e[1])).replace('~','^')
@@ -508,6 +511,7 @@ def fala(pt,jp):
         k=re.match(r'([^>/|<]*)>',pg)
         if k:quem=k[1];pg=pg[k.end():]
         nome='{%s}'%quem if quem in list('123456') else quem
+        if not k and re.match('<5:0>|<6:2>',pg) and '<6:0>' not in pg:nome=''  # perguntas do sistema não têm dono
         L=quebra(pg);cap=3 if nome else 4
         for i in range(0,len(L),cap):P.append('\n'.join(([nome] if nome else [])+L[i:i+cap]))
     lim=[p for p in P if sum(px(l)[1] for l in p.split('\n'))>124]

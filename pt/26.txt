@@ -1,0 +1,102 @@
+0000 Pousada "Alvanista Inn"
+001e Supermercado "Comilança"
+0034 Guilda dos Aventureiros "Pânico"
+004e 3>Volte logo, hein♥
+006c Merceeiro>Bem-vindo!
+0086 Merceeiro>Muito obrigado!
+00aa Dono da pousada>Bem-vindo! São <10:3c> galds por noite.|Vai passar a noite?
+0104 Dono da pousada>Freguês, o seu dinheiro não dá.
+0130 Dono da pousada>Fique à vontade.
+0158 Dono da pousada>Volte sempre!
+0178 Morador>Há uma teoria de que o mana, a fonte da magia, nasce da fotossíntese mágica.|Mas o que é fotossíntese mágica?
+0206 Cozinheiro>Tem feito espaguete napolitano?
+022c Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+02c4 Cozinheiro>Vou lhe ensinar este prato!
+02ea Você aprendeu a cozinhar Espaguete Napolitano.
+031e Cozinheiro>Oh, que lástima!
+0344 Cozinheiro>Tem feito cozido de peixe?
+036a Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+0402 Cozinheiro>Vou lhe ensinar este prato!
+0428 Você aprendeu a cozinhar Cozido de Peixe.
+045c Cozinheiro>Oh, que lástima!
+0482 Morador>Dizem que, na árvore genealógica da família real de Alvanista, há elfos no meio.
+04de Morador>Os elfos são lindos!|Os elfos são maravilhosos!|Aaai, que inveja!!|Mas eu também não sou de se jogar fora, não é?|Hehehe... É que eu só como coisas naturais, todos os dias.
+05b4 Dono do bar>Ah, isso toca a alma...
+05dc Dono do bar>Aventureiro de primeira não vive só de luta.|Que tal ouvir um piano para acalmar o coração?
+0664 Dono do bar>Temos aqui um pianista incrível, chamado Sakuraba V.
+06aa Dono do bar>Temos aqui um pianista incrível, chamado Sakuraba.
+06ec Dono do bar>Você não vai se arrepender!|<6:2>Quer ouvir o piano?
+072e Dono do bar>Bom, não vou insistir.
+0756 Dono do bar>Ei, Sakuraba, toque uma aí!
+0780 Sakuraba V>Tenho uma música nova. Não quer ouvir?
+07ba Sakuraba V>Então, a de sempre.
+07e4 Sakuraba V>Então, a música nova.
+080c Dono do bar>Será que essa arte foi demais para vocês?
+084c Dono do bar>E aí, não é incrível?|Como direi... É uma música que entra na alma.
+08ac 1>A autorização para entrar na mina Moria deve ter chegado aqui...|Dono do bar>Sim, chegou.
+090e Dono do bar>É você que se chama {1}?
+0940 Dono do bar>Então assine aqui, por favor.
+0982 Você obteve a autorização para entrar na mina Moria.
+09ba 1>Obrigado!
+09d0 Dono do bar>Mas não adianta ir agora.|Parece que o caminho está bloqueado na metade.|1>Bloqueado?|4>Só indo até lá para saber como está...|2>Que tal explorarmos outro lugar antes da mina?|4>Pode ser...|{1}, deixo essa decisão com você.
+0af8 Dono do bar>Isto não é lugar para crianças como vocês.|Vão logo para casa...
+0b62 Moça>Ei, bonitão...|Não quer se divertir comigo?
+0ba2 Rapaz>Ei, gata...|Não quer ir comigo a um lugar legal?
+0be0 1>(Parece que é uma paquera...)
+0c06 Rapaz>N-não, muito obrigado...
+0c2c Moça>Odeio homem insistente!|Volte outro dia!
+0c72 Morador>Dizem que a mina Moria ainda esconde grandes mistérios.
+0cc2 Morador>Uma mina dos anões, que hoje ninguém mais vê...|Essa é a antiga mina Moria.
+0d1e Soldado>Os anões tinham mãos habilidosas e faziam uns itens bem esquisitos.
+0d78 Soldado>Dizem que há um tesouro e tanto na mina Moria!
+0dc0 Sakuraba V>Minha família deu ótimos pianistas, geração após geração.|Eu também toco, mas ainda não chego aos pés deles.
+0e4e Sakuraba>Eu toco melhor quando bebo...
+0e88 Sakuraba>Com a palavra secreta, a porta se abre.
+0eac Sakuraba>A propósito, não quer comprar uma palavra secreta?|Faço por 1.000 galds.|<6:2>Quer comprar a palavra secreta?
+0f2c Sakuraba>Ah, tá.
+0f44 Sakuraba>O dinheiro não dá.
+0f62 Sakuraba>É "YO-CHI-I-DA".|Ouvi de um explorador...|Dizem que é a palavra mágica que abre a entrada de uma certa caverna.
+1016 Morador>Dizem que há invocações que usam a força de seres do mundo demoníaco.|Onde será que se consegue isso?
+1084 Aventureiro>Só entra na mina Moria quem tem a autorização do reino.|O pedido é feito pela guilda...|...mas a análise é tão rigorosa que quase ninguém consegue.|Eu também estou esperando.
+116e Aventureiro>Dizem que há uma torre muito antiga na região de lava de Freyland.
+11c0 Aventureira>A autorização da mina Moria parece ser caríssima.|A não ser que você tenha contatos, claro.
+1232 Soldado>Ugh...|Estou passando mal...|Bebi demais...
+1288 Soldado>T-técnica secreta...|B-blaaargh...
+12c6 Soldado>V-você usa espada?|Este...|...livro de técnica secreta, quer comprar?|1>Hã? Técnica secreta?!|Soldado>Ugh...|Faço por 6.000 galds.|<6:2>Quer comprar?
+1388 Soldado>Ugh...
+139e Soldado>O dinheiro...|...não dá...
+13d8 {1} aprendeu <9:95>.<6:0>|Soldado>O-obrigado...|1>(Como ele consegue vender alguma coisa assim?)
+1434 Dona de casa>Os preços subiram demais. Que problema!
+145a Morador>Omelete japonês tem que ser feito com caldo misturado aos ovos!|Os ovos?|São um produto típico da vila de Olive.|A gema é bem firme e muito saborosa!
+1522 Morador>Se não fosse por Dhaos...
+1548 Criança>Quero comer doce!
+1566 Aventureiro>Viajo em busca das três armas sagradas.|Dizem que são três: uma é um anel, e as outras são espadas.|Ouvi que uma das espadas estaria no continente de Freezekeel...|...mas não achei nada parecido.
+169c Soldado>A mina Moria?|A entrada fica a sudeste daqui.|Bem ao norte do cais dos navios para Freyland.
+1728 4>Estive pensando...|Se a influência de Dhaos chegou à família real...|...agir sem cuidado é cair na armadilha dele.|Além de não descobrirmos nada sobre magia, podemos perder a vida.|2>Então, o que devemos fazer?|4>Libertar o príncipe, que está sendo controlado por alguém de Dhaos.|1>Hã? Quer dizer, invadir o castelo?|4>Isso mesmo.|O problema é como entrar...
+18f2 3>O q-que foi?|Por que está todo mundo me olhando com essa cara séria...?|N-não me digam...|...que é com a minha vassoura?
+197c 3>P-pera aí, é sério?!|4>Por favor. O capanga de Dhaos com certeza está perto do príncipe.|3>...Está bem.|Certo! Então, que tal invadir hoje à noite mesmo?|Quanto antes, melhor, né?|2>Acho perigoso invadir assim, de repente.|É melhor nos prepararmos...
+1ab2 Quer invadir o castelo?
+1ad0 Tem certeza?
+1af0 1>Certo, vamos!!
+1b0c 1>Melhor deixar para amanhã.
+1b28 Yoomi>Eu sou a Yoomi. Ouçam "O sonho não acaba".
+1b62 Yoomi>Obrigada, pessoal!
+1b82 Bilheteiro>Já vai embora?
+1ba2 Bilheteiro>Então, devolvo o seu ingresso.|Esperamos a sua volta!
+1c10 Bilheteiro>Hoje temos o show da cantora Yoomi!|Quer entrar?
+1c78 Bilheteiro>O ingresso, por favor!
+1ca6 Bilheteiro>Tudo certo. Pode passar.
+1cce 1>Hã? É que...|Bilheteiro>...Sinto muito, mas quem não tem ingresso não pode entrar.|Queira se retirar, por favor.
+1d7a Bilheteiro>Então, fica para a próxima.
+1d9e Bilheteiro>Siga até o fundo. Já vai começar!
+1dd6 Bilheteiro>Queira se retirar, por favor.
+1df8 Bilheteiro>Muito obrigado pela sua presença!
+1e42 Fã-clube>Yoomiiii!
+1e60 Dono do bar>Aquela moça se chama Yoomi. Canta bem, não canta?
+1eaa      Fã-clube:  "Yoomiiii!"
+1ed8     Fã-clube:  "Beijo! Beijo! Beijo!"
+1f06       Fã-clube:   "Perceba!"
+1f32       Fã-clube:   "Luz do sooool!"
+1f5e       Fã-clube:   "Memóóória!"
+1f8a     Fã-clube:  "L-O-V-E!"
+1fb8   Fã-clube: "WE LOVE Yoomi!"

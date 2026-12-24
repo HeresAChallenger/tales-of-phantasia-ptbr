@@ -1,0 +1,148 @@
+0000 Loja de Variedades "Filé-Mignon"
+0018 Loja de Armas "Alho"
+002e Mercearia "Contrafilé"
+0044 Pousada "Espaguete"
+005a Pousada "Hambúrguer"
+006e Vila Olive
+0082 Morador>Já ouviu falar do basilisco?|É um monstro do deserto. Dizem que quem é atacado por ele vira pedra.
+0102 Cozinheiro>Tem feito carne poêlé?
+0124 Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+01bc Cozinheiro>Vou lhe ensinar este prato!
+01e2 Você aprendeu a cozinhar Carne Poêlé.
+0212 Cozinheiro>Oh, que lástima!
+0238 Cozinheiro>Tem feito... suco de frutas...?
+0272 Cozinheiro>Eu sou um habitante do... "Maravilhoso Mundo do Sabor"...|Quero levar este sabor a mais gente... mas que calor...|Não quer conhecer o meu mundo também...?
+032a Cozinheiro>Vou lhe ensinar este prato...
+0354 Você aprendeu a cozinhar Suco de Frutas.
+0390 Cozinheiro>Ah... Que vontade de tomar um suco de frutas...
+03d0 Cozinheiro>Ah... Que calor...
+03f2 Morador>Hã? A história do espírito?|Ah, aquela é bem interessante.|Há muito, muito tempo, quando...|1>O começo eu já conheço.|Quero saber a continuação.|De quando o rei do país que surgiu depois da ruína do mundo prendeu o espírito da lua...|Morador>Ah, deixe-me ver...|O soldado que achou o espírito da lua pensou muito e resolveu salvá-lo.|Trair o reino era punido com a morte, mas o que ele sentia pelo espírito falou mais alto.|Com a ajuda de gente que odiava o reino, ele conseguiu libertar o espírito.|Mas o rei perseguia o soldado sem descanso.|Dentro da barreira, não havia lugar seguro.|Então ele fez uma aposta: decidiu sair da barreira.|Com a sua força, o espírito poderia viver lá fora, mesmo no meio do veneno.|O soldado quis salvar o espírito, arriscando a própria vida.|Eu só sei até aqui.|Desculpe.
+07e0 Morador>Isto é uma mercearia, mas também dá para pedir uma refeição.
+081a Morador>Se virar pedra, dá para se curar com o <6:2>Frasco Panaceia<6:0>.|Mas o melhor é tomar o <6:2>Frasco de Licor<6:0> antes.
+08c6 Morador>Dizem que uma caravana inteira caiu, por causa de pedra e paralisia.|É bom vocês também tomarem cuidado.
+0934 Morador>Parece que no deserto há muitos monstros que resistem ao fogo.
+0976 Morador>O que você faria se encontrasse um basilisco no deserto?|Eu sairia correndo sem olhar para trás.|Se desse para correr, é claro...
+0a00 Morador>Nesta vila não há ninguém que tenha lutado contra um basilisco.|Quem lutou está no deserto.|Virou pedra...
+0a90 Freguês>Por que será que esta loja tem tanta gente?
+0ac6 Dono da pousada>Ora, vocês têm escamas de basilisco!
+0b10 Dono da pousada>Mas são poucas...|Com cinco ou seis, daria para fazer um bom remédio.|E então...
+0b8e Dono da pousada>Passem uma noite aqui.|Não precisa pagar nada.|Amanhã o senhor Edward deve chegar.|<6:2>Vai passar a noite?
+0c3c Dono da pousada>Vou já avisar a vila inteira!
+0c66 Dono da pousada>Entendo...
+0c84 Dono da pousada>E então...
+0ca6 Dono da pousada>Bem-vindo! Vai passar a noite?|São <10:54> galds por noite.
+0d00 Dono da pousada>Freguês, o seu dinheiro não dá.
+0d2a Dono da pousada>Fique à vontade.
+0d46 Dono da pousada>Volte sempre!
+0d66 Merceeira>Bem-vindo! O que vai querer?
+0d98 Merceeira>Muito obrigada!
+0dba Lojista>Bem-vindo!
+0dd2 Lojista>Obrigado!
+0de6 Farmacêutica>Bem-vindo!
+0dfe Farmacêutica>Encontrou o remédio que queria?
+0e34 Farmacêutica>Que bom que conseguiu entrar!|Vou lhe contar uma coisa.|Dizem que há coisas boas nos baús.|Mas só dá para pegar o que há neles uma única vez...
+0f02 Armeiro>Bem-vindo! São importados de Alvanista!
+0f40 Armeiro>Bem-vindo!|Aqui é meio caminho entre Midgards e Alvanista, então só temos coisa boa!
+0fbe Armeiro>Obrigadooo!
+0fd4 Atendente>Bem-vindo!|Não, eu não sou marinheiro.|Este é o meu estilo próprio!
+1040 Morador>Dizem que na caverna a leste daqui mora um espírito.|Mas lá dentro é um inferno de lava.|Parece que faz um calor danado!
+10d0 Morador>Ufa, que calooor!
+10ee Morador>O tal de Edward? Ele disse que ia para o oásis a sudeste daqui.
+114e Viajante>Edward?|Ah, ele foi para o oásis ao norte daqui.
+119a Viajante>Aaah, que descanso bom...
+11b8 1>Com licença, um homem chamado Edward não passou por aqui?|Velhinho>Hã?|O quê?|1>Perguntei se um homem chamado Edward não passou por aqui!|Velhinho>O quê? O que é que tem o caracol?|1>Hã? Que caracol?|Velhinho>Ora, você não acabou de dizer "escargot"?|1>Eu disse Edward!|Só a primeira letra é igual!!|Velhinho>É brincadeira.|O Edward foi para o oásis mais ao norte.
+13ba Velhinho>E aí, achou o Eduardo?|1>É Edward!
+140e Morador>Que calooor...
+1428 Jovem>Edward?|Ele disse que ia voltar para a vila Olive.|3>Parece que a gente se desencontrou.|1>Certo, vamos voltar depressa!
+14ce 1>Há muitos bushbabies morando neste oásis, não é?|Jovem>Sim, são todos meus amigos!
+1550 Morador>Contra quem pega fogo, nada como jogar água!
+158a Morador>Já ouviu falar de Gies, o grande ferreiro?|Ele forjava o aço com os punhos e era chamado de "Gies, o Punho de Ferro".|Mas foi embora, não se sabe para onde.
+1634 Morador>Que calooor...|Dizem que há uma cidade em um continente coberto de gelo.|Queria sair deste forno e me mudar para lá.
+16ba Morador>Na Floresta de Treant, além da aldeia dos elfos, fica Heimdall, a terra sagrada, e lá há um espírito.|Os textos da era antiga falam dele como lenda, mas ele existe mesmo.|É verdade!
+178a Morador>Dizem que Gies se mudou para uma ilhota, longe dos olhos das pessoas.
+17e0 Morador>Será que não há um jeito de transformar o deserto em uma terra verde...?
+182a Boticária>Os remédios daqui são TO-DOS feitos à mão por mim!|Não é incrível?
+1886 Vendedor de ovos>Olha o ovooo!|Ovo fresquinhooo!|São 20 galds cada uuum!|<6:2>Quer comprar um ovo?
+18fe Vendedor de ovos>Fica para a próóóxima!
+1920 Vendedor de ovos>O dinheiro não dááá!
+193e Vendedor de ovos>Você não consegue levar mais!
+1962 Vendedor de ovos>Valeeeu!
+1982 Espadachim>Com a mente em paz, até o fogo é fresco.
+19a8 Espadachim>Você usa espada?|Não quer comprar este livro de técnica secreta?|1>Hã? Técnica secreta?!|Espadachim>Eu comprei, mas acho que não consigo dominá-lo.|Que tal? Faço por 40.000 galds.|<6:2>Quer comprar?
+1a80 Espadachim>Hum, entendo...
+1a9e Espadachim>O dinheiro não dá!
+1ab8 {1} aprendeu <9:a0>.<6:0>|Espadachim>Fico lhe devendo essa!
+1af0 Velhinha>Nas terras de lava a leste daqui há uma torre.|Dizem que lá dentro é um inferno de fogo e que ninguém voltou vivo.|Mas isso também quer dizer que deve haver um tesouro à altura...|Hehehe...
+1c08 Morador>Dizem que o monstro da Caverna das Areias Quentes tem um arco de fogo.
+1c48 Morador>Dizem que este continente foi governado por Odin, a grande potência da era antiga.|Mas a guerra da época o transformou em deserto.|Quem me contou foi um arqueólogo.
+1d16 Colecionadora>Ei, você...|Não tem <8:188>?
+1d56 Colecionadora>Ah, você tem!|Troque pela minha <8:187>, vai!
+1daa Colecionadora>Agora a minha coleção fica ainda mais completa!
+1dea Você obteve <8:187>.
+1e0a Colecionadora>Você também já tem bastante <8:187>.
+1e46 Colecionadora>Se mudar de ideia, fale comigo.
+1e70 Colecionadora>Estou procurando <8:188>...
+1e9c Morador>Para lutar contra o basilisco, é bom levar o <6:2>Frasco de Licor<6:0>.
+1ef4 "Aqui jaz o herói que enfrentou o basilisco."
+1f1e Este é o lado de trás. Não dá para saber de quem é o túmulo.
+1f4c Edward>O meu sobrenome é Morrison, mas...|...por que esse susto todo?|{1} e {2}>É, é, é... É que...|4>O que deu em vocês dois?
+1ff0 4>Senhor Edward, antes de falar das escamas, leia esta carta.|Edward>Uma apresentação de Grom?|Para virem tão longe, deve ser sério.|4>Sim. Vamos conversar no quarto...
+20aa Edward>Ora!|Então foram vocês que salvaram o príncipe Laird?|4>Sim. Se bem que, depois disso, fomos presos.|Edward>Hahaha! A história tem até um final engraçado!|Bem, já entendi mais ou menos tudo.|4>E então, há algum bom jeito?|Edward>Há um jeito mais rápido do que procurar outros anéis.|Pelo que vejo, estes anéis quebrados servem para o pacto com espíritos muito fortes.|Mas iguais a estes não há mais.|Foram feitos pelos elfos junto com os anões, que já se extinguiram.|4>Ou seja...?|Edward>Procurem os elfos, na Floresta de Ymir.|Eles devem saber como consertar os anéis.|4>Os elfos?!|Mas não vão nos deixar entrar!|Edward>Peçam a Lundgrom.|Com uma apresentação de Alvanista, não haverá problema.|4>Hum...|Edward>Então, aceito com gratidão as escamas de basilisco.|Até a guerra começar, vou reunir companheiros e seguir para Midgards.|Se possível...|4>Hã?|Edward>Se possível, queria a ajuda de gente de confiança como vocês...|...mas não posso obrigar ninguém.|Se houver oportunidade, nos vemos por aí.
+25b8 1>Morrison!
+25d4 Morrison>O que foi?|1>Veja isto.|Com certeza vai ser útil.
+262c Morrison>Que livro mais velho...|...|Hum, o que é isto?|É a minha letra?|Hã? A minha assinatura?|1>Trinicus D. Morrison.|É o nome de quem me confiou este livro.|Morrison>Você disse Morrison?|1>É o seu descendente.|Eu vim do futuro, fui mandado para esta época.|Morrison>Um salto no tempo?|Hehe, hahahaha!|Está brincando comigo? Até eu ainda estou pesquisando isso!|1>Então, com certeza, essa pesquisa deu certo, e o Morrison do futuro...|Morrison>Mesmo que seja verdade, eu não quero ler este livro.|1>Hã?
+28bc {2}/{3}, ainda não contamos para você...|{2}/{1} e eu saltamos no tempo e viemos de 100 anos no futuro.|{2}/Você acredita em nós?
+296a 3>Hein?|Entããão...|Quer dizer...
+29b4 3>...que eu vou ser uma velhinha de mais de 100 anos?!
+29f2 2>Foi pela força de um descendente do senhor Edward...
+2a2c Morrison>Você sabe como a guerra termina, não é?|O que vai acontecer, e o que vai ser de mim...|Mas eu não quero saber de tudo e desistir...|Você também luta para salvar o seu amigo e o meu tal descendente, não é?|Para mudar a história...|Eu sinto a mesma coisa.|Seja qual for o resultado.
+2bd8 1>Eu não disse tanto...|Morrison>Não, você deve sentir o mesmo que eu.|A prova é que está tentando derrotar Dhaos.|1>...
+2c94 1>Morrison!|Espere por nós em Midgards.|Nós vamos até lá, com certeza!|Vamos ajudar você!
+2d20 Morrison>E vocês...|Têm como voltar para o futuro, para a sua época?|1>Isso também é algo que precisamos resolver...|Morrison>Certo, até nos vermos de novo, eu dou um jeito nisso.|Se o meu descendente conseguiu, não há por que eu não conseguir.|Hehe, a verdade é que eu estava quase desistindo da pesquisa do salto.|1>Boa sorte!|Morrison>Obrigado. Para vocês também.
+2eb2 4>Bom, vamos voltar logo para Alvanista?|1>E pedir a Lundgrom que nos ajude a entrar na aldeia dos elfos.
+2f4c 1>Que lugar quente!|4>Quem viaja por este deserto sempre passa por esta vila.|2>Vamos perguntar àquela pessoa.
+2fce 1>Com licença!
+2fe6 Morador>O que foi?|1>Um homem chamado Edward não veio a esta vila?|Morador>Edward?|Ah, havia um viajante assim, até outro dia.|1>E onde ele está agora?|Morador>Saiu, disse que tinha um assunto urgente...|A esta hora deve estar a caminho do oásis a sudeste da vila.|1>Obrigado!|4>Se formos agora, talvez o alcancemos. Vamos!
+3192 Vila Olive
+31a6 1>Edward deve ter voltado para cá...|2>Vamos perguntar de novo àquela pessoa?
+3216 1>Com licença!
+322e Morador>O que foi?|1>Você não viu aquele Edward de quem falei outro dia?|Morador>Ah, vi, sim. Ele entrou na pousada agora há pouco.|1>Obrigado!
+32e4 Vila Olive
+32f8 1>Aaah, dormi bem!
+3318 1>Bom dia, {2}.|Hoje você acordou cedo.
+334e 1>{2}?
+3360 4>Olá, bom dia...
+3380 4>Hum, o que foi?
+339e 2>Pessoal, me ouçam, por favor.|1>O que foi?|2>Eu estava pensando em um jeito de reviver Yggdrasil.|Será que a minha arte sagrada não poderia ajudar...?|Mas, com a força que tenho agora, não consigo.|4>E então?|2>Quero pedir a ajuda de um unicórnio.|1>Unicórnio?|2>O unicórnio é o símbolo dos clérigos.|Deve existir um em algum lugar deste mundo.|4>Mas...|Mesmo que o encontremos, será que ele vai nos ajudar assim tão fácil?
+35a4 2>Isso... eu não sei.|Não sei, mas...|1>Mas agora é a nossa única esperança, não é?|{2}, vamos!|Vamos procurar o unicórnio. Com certeza vamos achá-lo!
+366a 2>Obrigada, {1}.|4>Se está decidido, mãos à obra!
+36ae 4>{3}, acorde!|Já é de manhã!
+36e2 3>Ah♥, só mais um pouquinho...|4>Acorde logo!!
+3722 3>Como vocês acordam cedo!|O que foi?
+3758 1>Com licença, um homem chamado Edward não passou por aqui?|Dono da pousada>O senhor Edward?|Ah, esteve aqui, sim.|Ele quer escamas de basilisco e anda perguntando por toda parte.|4>Ah, as que servem para o remédio de feridas?|Dono da pousada>Isso mesmo! Você entende do assunto.|É muito difícil juntar uma boa quantidade.|2>Basilisco?|O que é isso?|4>Um monstro terrível, que vive no deserto.|Dono da pousada>O senhor Edward deixou um recado.|Se aparecer alguém com escamas de basilisco, é para avisar.|Ele disse que vem voando.|4>Se derrotarmos um basilisco, teremos as escamas, mas...
+3a24 Dono da pousada/{1}! O senhor Edward chegou!
+3a5a Edward>São vocês...|...que vão me ceder as preciosas escamas?|4>Senhor Edward, não é?|Na verdade, isto aqui...
+3aee {1} e {2}>Morrison?!!
+3b12 1>Uma porta aqui?|"Entrada só para funcionários."
+3b48 Mulher>Aqui é o depósito. Por favor, não entre.
+3b86 Mulher>Estou conferindo o estoque.
+3ba6 Mulher/São <14:6104>{c000} galds por <12:5118>{c000}.
+3bd4 Mulher/Ora, você jogou fora <12:5118>{c000}?
+3c08 Mulher/O seu dinheiro não dá, então devolva <12:5118>{c000}.
+3c42 Quer pagar <14:6104>{c000} galds?
+3c64 Mulher>Muito obrigada!
+3c86 Mulher/Ora, você jogou fora <12:5118>{c000}?
+3cba Mulher/Então, devolva <12:5118>{c000}.
+3ce2 <11:510c>{c000} teve que tirar <12:5118>{c000}.
+3d10 Mulher>Aqui não pode entrar.
+3d36 Homem>Eu sou um cozinheiro errante.|Cozinheiro errante>Depois de dez anos de treino, enfim dominei a cozinha das especiarias!|Vocês já provaram o prato chamado "cari", o legítimo?|1>É claro que sim.|Curry não tem nada de raro.|Cozinheiro errante>Nã-nã-não! Eu disse cari, o legítimo!|As especiarias do cari legítimo não têm nem comparação com as desses curries por aí!!|Não quer provar?
+3f30 Cozinheiro errante>É especial, cheio de especiarias!
+3f62 6>Para mim já chega.|Cozinheiro errante>Que pena...
+3faa 1>Uaaah! Que ardido!
+3fca Você aprendeu a cozinhar Arroz com Curry.
+4002 Cozinheiro errante>Que pena...
+4028 {6}/{1}, que comida é esta?
+405e 1>Ah, isto é...
+4080 Cozinheiro errante>Quer provar, mocinha?|É uma delícia!|6>É mesmo...?
+40f4 {1}/{6}, você está bem?|{6}/...|{6}/...Sim.|{6}/Estou bem... acho...|{6}/Eu...|{6}/...prefiro coisas doces.
+41a6 {6} recebeu o título "<9:1db>".

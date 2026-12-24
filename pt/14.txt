@@ -6,7 +6,7 @@
 0082 Sophia, esposa de Lenios>Fiquem à vontade.
 00b6 Sophia, esposa de Lenios>Vocês não estão com fome?
 00fa Sophia>Comam bastante!
-0118 Você aprendeu a cozinhar Cheeseburger.
+0118 Você aprendeu a cozinhar X-Burger.
 0150 Sophia>Voltem quando quiserem.
 016e Lenios>Derrotaram Dhaos e ainda fizeram Yggdrasil reviver?|Então não precisam mais ficar nesta época...|Adeus, meus jovens. Foi muito bom ter conhecido vocês.
 0238 Lenios>Um jeito de salvar Yggdrasil?|Hum... não sei...|Para começar, a arte sagrada nem existe nesta época...
@@ -67,7 +67,7 @@
 254c 2>{1}...
 2566 2>{1}, bom dia!
 2590 2>O ancião me deu isto.
-25c2 Você obteve <8:90>.|FIM DO TRECHO TRADUZIDO/A história em português da beta termina aqui.|A partir da próxima vila, as falas continuam em japonês, com algumas letras trocadas.|Obrigado por jogar! Conte o que achou.
+25c2 Você obteve <8:90>.
 25e2 1>Um baú de ferro!|Mas não é certo sair abrindo...
 2630 1>Um baú de ferro!
 2650 Filho do armeiro>Não mexa nisso sem pedir!

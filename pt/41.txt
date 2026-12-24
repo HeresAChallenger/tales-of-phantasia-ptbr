@@ -1,0 +1,30 @@
+0000 É madrugada. Quer descansar?
+0020 Dia <99:0e0001005c60c01003>{c00a}{c00c}{c000}
+0035 Dia 1
+003d Planície de Valhalla
+004d 1>Agora estamos em missão.|É melhor não sair da planície de Valhalla.
+0099 Raizen>Resta-nos pouco tempo.|Cumpram a missão depressa!
+00eb Soldado>Aqui dá para descansar, mas vocês perdem oito horas.|<6:2>Quer descansar?
+0149 Soldado>Eu sou da tropa de suprimentos.|Tropa de suprimentos>Que item vocês querem repor?|<6:2><5:0>1. <8:77>/2. <8:78>/3. <8:87>/4. <8:88>
+01cf Você já está com o máximo de <8:77>.
+01f5 Você já está com o máximo de <8:78>.
+021b Você já está com o máximo de <8:87>.
+0243 Você já está com o máximo de <8:88>.
+0269 Tropa de suprimentos/Podem vir a qualquer hora.
+0295 Espadachim>Com a mente em paz, até o frio se esquece.
+02bb Espadachim>Você usa espada?|Não quer comprar este livro de técnica secreta?|1>Hã? Técnica secreta?!|Espadachim>Eu o ganhei, mas técnica de estilo alheio...|Eu só sigo o meu próprio caminho!!|Que tal? Faço por 50.000 galds.|<6:2>Quer comprar?
+03b5 Espadachim>O caminho da espada é duro.|O do comércio também é...
+03f5 Espadachim>O dinheiro não dá!
+040f {1} aprendeu <9:9e>.<6:0>|Espadachim>Fico lhe devendo essa!
+0447 Raizen>Antes da operação, vou ler as palavras de Sua Majestade para todos.|"Vocês são os heróis que abrem a batalha contra Dhaos e que decidem o rumo desta grande guerra."|"Que cada um dê tudo de si para cumprir a missão e levar Midgards à vitória."|"Quem mais se destacar receberá uma grande recompensa."|
+058f Capitão Threeson>Recompensa?|
+05af Capitão Ones>O prêmio depende de como a gente lutar, então.|
+05ef Raizen>O destino do reino está nesta batalha. Boa sorte a todos!|Que comece a operação!
+0657 A sua missão é explorar a planície de Valhalla e acabar com as tropas inimigas.|Aqui, a luta só começa quando você encosta em um inimigo.|O objetivo final é derrotar o chefe das tropas inimigas.|Cumpra a missão depressa!
+0725 ???>Hahahaha!|Que bom que conseguiram chegar até aqui.|Merecem um elogio!|Eu sou Ishrant, comandante das tropas de terra de Dhaos!|Ishrant>Mas, infelizmente, o avanço de vocês acaba aqui!|Este lugar vai ser o seu túmulo!!
+083b 1>Certo, isso deve atrasar bastante o inimigo.|4>Vamos voltar e avisar.
+0887 4>Vocês estão bem?!|Capitão Ones>O inimigo é forte, cuidado!|???>Hahahahaha! Só me aparecem fracotes!|Eu sou Ishrant, comandante das tropas de terra de Dhaos!|Ishrant>Vou acabar com vocês todos de uma vez!!
+0971 1>Vocês estão bem?|Capitão Ones>Estamos.|Bom trabalho! Eu agradeço.|1>Isso deve atrapalhar os planos do inimigo.|4>Precisamos voltar a Midgards e avisar o rei.
+0a5b Capitão Ones>Vocês demoraram! Já derrotamos o chefe inimigo!|É uma pena, mas não precisamos mais de vocês.|4>Hum, parece que chegamos tarde...
+0af3 Soldado vigia>Ei, ei! Daqui para a frente é um lugar perigoso, dominado por Dhaos.|Não deixo entrar!
+0b5f Soldado/{1}, desculpe, mas volte a Midgards, por favor.|Soldado/Sua Majestade deve estar à sua espera.

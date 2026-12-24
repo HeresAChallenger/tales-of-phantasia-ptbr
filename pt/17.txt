@@ -1,0 +1,71 @@
+0000 Academia Real de Ciências de Euclid
+0020 Casa do tio Olson
+0032 Casa do tio Olson
+0044 1>Vou dar uma olhada dentro do forno.
+006a 1>Ai, está quente!
+0080 Harrison>Parece que já consegue invocar <9:d7>.|4>Sim, vou tentar agora mesmo.
+00f2 4><9:d7>, empreste-me a sua força!|Quero que derrame o seu poder nas máquinas voadoras aqui em volta.|><9:d7>/Bzz... Bzzz-bzz... Bzzzt!
+0188 1>{4}, será que não tem perigo?|4>A-acho que não...|{3}, vamos fazer a vassoura também.|3>Tá!
+0208 Stanley>Agora está pronto.
+022a Stanley>Só falta usar isto.|4>O que é isso?|Stanley>Espere e verá.
+028a 5>A cápsula engoliu o Rheabird?!|2>O que é essa cápsula?|Stanley>Esta ferramenta se chama Pacote Alado.|Com ela, dá para guardar o Rheabird e levá-lo por aí.|Podem ficar com ela.
+0388 Você obteve <8:40>.<6:0>|1>Muito obrigado!|Harrison>Vou na frente para Alvanista, com o Rheabird.|Quero falar de vocês a Sua Majestade o quanto antes.
+0452 Stanley>Leve um <8:40> você também.|Harrison>Obrigado.
+04a2 Harrison>Então, até logo. Venham o mais rápido possível!
+04de Stanley>Vou explicar o Rheabird.|É uma pequena máquina voadora, com os mais novos sistemas de equilíbrio e controle.|É só apertar o botão indicado, e ela obedece.|Agora, os controles. São simples, você logo decora.
+05f2 Stanley>Primeiro, <9:201> decola.|É perigoso decolar na cidade. Saia dela antes.|No ar, <9:201> acelera e <9:202> pousa.|Também dá para pousar direto dentro de uma cidade.|É claro que não dá para descer no mar nem sobre obstáculos.|Ah, e use a sombra para ver onde vai pousar.|Durante o voo, esquerda e direita fazem curva, e cima e baixo fazem subir e descer.|Segurando <9:203>, as setas também permitem movimentos mais finos.|Quer que eu explique de novo?
+0886 2>Muito obrigada mesmo!|Stanley>Se quebrar, venham quando quiserem.|Se bem que nada que eu projetei quebra.|1>Certo! Então, vamos para <6:2>Alvanista<6:0>!!
+0972 Olson>{1}, você não está cansado?
+09a2 Olson>Que tal descansar?|<6:2>Quer descansar?
+09dc Olson>Não faça cerimônia, descanse aqui.|<6:2>Quer descansar?
+0a2a Olson>Está bem. Não se esforce demais, viu?
+0a60 Joanne>Força, {1}.
+0a82 Guarda>Este é o instituto nacional de pesquisa.|Não conte a ninguém de fora o que vir ou ouvir aqui.
+0ae8 Guarda>Já me avisaram.|Podem entrar.
+0b20 Guarda>Daqui em diante, só pessoal autorizado.
+0b54 Guarda>Eu também queria voar...
+0b78 Guarda>Podem entrar.|Já me avisaram.
+0bb4 Guarda>Daqui em diante, só entra pessoal autorizado.
+0be8 Moça>Aceita um café?
+0c10 Pesquisador>Nós somos os pesquisadores deste instituto.|Será que somos funcionários públicos?|Afinal, é do governo.
+0c86 Pesquisador>Eu pesquiso a menor unidade da matéria.|Dividindo e dividindo as coisas, até onde será que se chega?
+0d00 Pesquisador>Dizem que os aparelhos da caverna de <9:d7> foram feitos pelos antigos.|Será que ela também é ruína de uma civilização antiga, como Thor?|Hã?|Ah, falo da caverna onde dizem que mora o espírito <9:d7>.|Fica a sudoeste da cidade de Miguel.
+0e1e Pesquisador>Uma vez na vida, eu queria estudar a civilização de Thor.
+0e60 Pesquisador>Nós continuamos a pesquisa de magitecnologia de Midgards.|Você não sabia?|O reino de Midgards foi destruído por Dhaos.|Hoje só restam ruínas.
+0f30 Pesquisador>Eu pesquiso a luz.|O que será que a luz é?|E qual será a velocidade dela?
+0fb2 Pesquisador>O magnetismo foi descoberto por acaso, em uma pesquisa sobre eletricidade.|O Rheabird voa porque ele repele o magnetismo da terra.|Descobrimos há pouco que as vassouras dos magos voam pelo mesmo princípio.
+109c Pesquisador>Antes também pesquisávamos aqui um motor a óleo...|Mas, como é um subsolo, era fumaça demais...|No fim, desistimos.|Não se deve sujar o ar, não é?
+1174 Pesquisador>Pesquiso um jeito de guardar sons com magnetismo.
+11b2 Stanley>Agora pretendo criar um Rheabird que leve muito mais gente.|A meta é um navio voador para mil pessoas!|Aguarde só!
+1266 Stanley>Já acharam <9:d7>, o espírito do trovão?
+129c Harrison>Dizem que <9:d7>, o espírito do trovão, está na <6:2>caverna a sudoeste da cidade de Miguel<6:0>.|Por favor, vão o mais rápido possível.|Já não temos muito tempo.
+134c Moça>Aqui é o dormitório.|Neste trabalho, muita gente vira a noite...
+13a6 1>Com licença!|Tio! Está em casa?
+13e8 Olson, tio de {1}>{1}!
+140a 1>Tio, tia, há quanto tempo!
+143e Olson>Que bom que você está bem, {1}!
+146a Olson>Escute, ouvi um boato ruim. É verdade que a vila de Toltus foi atacada?
+14ce 1>É verdade.|Meu pai e minha mãe também...|Olson>Entendo... Então o boato era verdadeiro...|1>Sim...
+155c Joanne, esposa de Olson>{1}, não fique tão abatido...
+159e Joanne>Fique um tempo aqui em casa.|1>Desculpem o incômodo.|Olson>Não é incômodo nenhum!|1>Muito obrigado.
+163a       Naquela noite...
+1656 1>Tio, o que é isto?!|Olson>...|Me perdoe...|Se eu não fizesse isto, não só nós...|...mas toda a cidade de Euclid teria o mesmo fim de Toltus.|Me perdoe...|???>Vamos, venha conosco sem resistir!
+178a 1>Droga...
+17a4 ???>Anda logo!!
+17c2 Olson>{1}, me perdoe...
+17e8 Harrison>Sou mensageiro do reino de Alvanista. Gostaria de falar com Stanley.|Guarda>Sinto muito, mas daqui em diante só entra pessoal autorizado.|Harrison>É um assunto importante. Não pode nos deixar passar?|Guarda>Diga o que disser, regra é regra. Não posso.|Harrison>E se depois fizermos o pedido oficial, em nome do reino de Alvanista...|...não poderia abrir uma exceção desta vez?|Guarda>Mas é que...|Harrison>Você sabe muito bem da ameaça de Dhaos.|Precisamos da ajuda de Stanley para salvar o mundo!
+1a50 Guarda>O q-que fazemos?|Parece que é bem sério...|E ele diz que depois faz o pedido oficial...
+1ae4 Guarda>Está bem.|Podem passar.|Harrison>Obrigado.
+1b34 4>E este é...?|Harrison>Este é Stanley, diretor da Academia de Ciências de Euclid.|Ele pesquisa máquinas voadoras.|1>Máquinas voadoras?|Stanley>Deixem que eu explico.|Olhem para trás.
+1c2c Stanley>Esta é uma máquina voadora tripulada, movida a energia mágica.|Eu a batizei de "Rheabird".
+1c9c Stanley>Ainda está em estudo, mas já funciona.|Se é para derrotar Dhaos, não há o que fazer: eu cedo de graça.|Mas, pelo que Harrison contou, vocês precisam voar até o reino de Alvanista.|O Rheabird não tem autonomia para uma distância dessas.
+1de2 Harrison>Você não é o maior pesquisador de máquinas voadoras do mundo?|Não há mesmo um jeito de aumentar a potência?|Stanley>Nada é impossível para mim. Mas há um probleminha...
+1ea2 4>Diga, seja o que for!|Stanley>O Rheabird transforma energia mágica em eletricidade, e é ela que o empurra.|Com a força de <9:d7>, o espírito do trovão, daria para aumentar a potência.|Pena que não há nenhum invocador por aqui...
+1fba 4>Eu sou um invocador.|Stanley>Ora...|3>Será que, com essa força, eu também consigo voar mais longe na vassoura?|Stanley>Quem sabe?|Mas, com a energia de <9:d7> na vassoura, ela deve voar melhor.|5>Não entendi foi nada...
+20e2 1>Então vamos logo!|Stanley>Calma. Para fazer um pacto com um espírito, não é preciso um anel?|Podem levar este.|4>Por que você tem um Anel do Pacto?|Stanley>A equipe da mina Moria, de Alvanista, o achou, e eu ganhei para pesquisar.|4>Podemos mesmo ficar com ele?|Stanley>Podem. Comigo não serve para nada. É um desperdício.
+2296 Você obteve <8:15b>.<6:0>|Stanley>É só um boato, mas <9:d7> estaria na <6:2>caverna a sudoeste da cidade de Miguel<6:0>.|Dizem que é resto da civilização antiga e que há aparelhos misteriosos por toda parte.|1>Certo, vamos até lá.
+2394 Olson>O que foi?|Ainda querem alguma coisa?
+23ce ???>...|Olson>...
+2404 Olson>N-não me diga que...|???>Não me leve a mal.
+2446 Olson>N-não! Pare, por favor!
+2470 1>Este sangue...|Tio...

@@ -1,9 +1,42 @@
 0000 A magitecnologia consumia tanta mana/que podia esgotá-la por completo.
 005a Se nada fosse feito,/a árvore do mundo, Yggdrasil,/acabaria secando.
 00b2 E assim começou a guerra/entre Dhaos e os humanos/que usavam a magitecnologia.
+0108 Sif, esposa de Edward>Meu marido está sempre ao nosso lado.
+014c Sif, esposa de Edward>Vocês não estão com fome?
+018e Sif>Este era o prato favorito do meu marido.|Fiquem à vontade.
+01c6 Você aprendeu a cozinhar Sashimi.
+01f8 Sif>Não façam cerimônia...
+0218 Freya, filha de Edward>O papai foi embora, mas eu não vou chorar.|Freya>O papai foi muito valente, não foi?
+028a Frey, filho de Edward>Eu é que vou proteger a mamãe e a Freya!!
+02d0 Pesquisador>Este é o Laboratório de Magia Morrison.|O antigo senhor Morrison deixou em testamento que a casa virasse um laboratório.
+0354 Mulher>Preciso preparar a comida dos alunos.|Aqui também é uma escola de magia, e todos moram nela.|A sala de aula fica no segundo andar.|É uma escola, mas ninguém ensina: cada um estuda magia por conta própria.
+0420 Criança>É o esforço de cada dia que dá resultado.|Ninguém ganha força e sabedoria de uma hora para a outra, né?
+0486 Menina>Eu também vim estudar magia.|Vou ser a maior maga do mundo, com ceeerteza!|Vou me esforçar!
+04fc Pesquisador>Pesquiso a arte proibida da invocação.|Parece que ela tem a ver, em geral, com o mundo demoníaco.|Usar a energia de outro mundo deve ser mesmo perigoso.
+05ba Pesquisador>Pesquiso as magias proibidas.|Parece que elas controlam o espaço.|Ainda não sei exatamente como.
+0662 Espadachim>Daqui para a frente, espadachim também tem que saber magia.|Mas eu não entendo nada...
+06bc Pesquisador>Pesquiso itens misteriosos.|Quero saber de onde vieram os itens com poder mágico.
+0730 Pesquisador>Pesquiso a arte sagrada.|O que será ela, afinal?|A força de dentro das pessoas, ou a força de Deus...?
+07cc Velhinho>O senhor Morrison era ótimo não só na pesquisa da magia, mas também na da ciência.|Parece que ele estudava a fundo a ciência da civilização antiga...
+0880 Cozinheiro/Eu avalio o talento escondido de vocês para a cozinha.|Cozinheiro/...Entre vocês, quem cozinha bem é {4} e {2}.
+08f6 A habilidade na cozinha sobe de um jeito diferente para cada personagem.|Em geral, ela sobe mais com {4} e {2}.|Já com {3}, que é quem sobe menos, é preciso cozinhar mais vezes do que com os outros para ganhar estrelas.|Mas {3} também tem o seu forte.|A habilidade sobe mais nos pratos que recuperam TP (os que têm "frutas" no nome).
+0a50 Cozinheiro>É, a pequena ninja deve ser boa em comida japonesa.
+0a90 Na verdade, a habilidade de {6} na cozinha sobe muito depressa.|Em alguns pratos, é quem sobe mais.|Com bolinho de arroz, sushi, sashimi e carne com batatas, as estrelas aumentam rapidinho.|Só com arroz com curry é que sobe pouco.|Quem viu um certo acontecimento deve saber o motivo.
+0bc6 Mascate>Uma viagem precisa de um bom preparo.|Que tal comprar alguma coisa?
+0c16 Mascate>Tomem cuidado!
 0c32 1>Está gasto demais, não dá para ler o que está escrito...
 0c76 "Estrada do norte: perigo!"
 0c8e 1>Com licença!
+0caa Mulher>Quem é?
+0ccc 4>Eu me chamo {4}.|Primeiro, esta carta...|Gostaria de falar com Edward. Ele está em casa?|Mulher>Ah, é uma apresentação do senhor Lundgrom!|Eu sou Sif, a esposa dele.|Sif, esposa de Edward>Sinto muito, mas o meu marido não está agora...|4>Hum, é que o assunto é urgente.|Sif>Se foi o senhor Lundgrom que os mandou, posso contar.|Ele soube que Alvanista não poderia lutar na guerra que se aproxima...|...e, há poucos dias, partiu em busca de quem possa derrotar Dhaos.|4>Sabe para onde ele foi?|Sif>Se não me engano, disse que iria primeiro a Freyland.
+0f50 1>Freyland?
+0f6c 4>É o continente a leste de Alvanista.
+0fa2 4>Muito obrigado, senhora Sif.|Sif>Por favor...|Já que vão até lá, deem um recado ao meu marido, se o encontrarem.|Digam que estamos todos bem...|4>Está bem. Se o encontrarmos, daremos o recado.
+1070 4>Se formos depressa, talvez o alcancemos.|Vamos a Freyland!
+10bc 1>Ah, bem, é que...|Mulher>Se não é nada, queira ir embora, por favor...
+1116 {2}/{1}, não acho certo bater à porta sem motivo...
+115e 1>É uma estátua de pedra?|Tinha uma estátua aqui antes?|Levantar não vai dar...|Mas acho que dá para empurrar e puxar.
+120c Algumas coisas, como as estátuas de pedra, podem ser empurradas ou puxadas.|Fique de frente para a estátua e ande segurando <9:201>.
 12a2 1>{5}!!
 12b6 1>...|Onde estou...?
 12ea 1>{2}, aguente firme!
@@ -30,5 +63,15 @@
 1c52 2>Isso é...<5:10> <5:ffff>|o arco de {5}...|1>{5}...
 1cac 2>{1}...|Vai ficar tudo bem, tenho certeza...
 1cee 1>Droga...
+1d0a Sif, esposa de Edward>Ah, senhor Lundgrom!|Lundgrom>Há quanto tempo.|Sinto muito pelo que houve com Edward...|Sif>Não se preocupe. Do jeito que ele era...|...tenho certeza de que não se arrependeu de nada.|Por isso, não fique triste...|E então, o que o traz aqui hoje?|Lundgrom>Na verdade, gostaria de entrar no escritório de Edward.|Sif>Claro, mas...|...está trancado, e não dá para entrar.|Lundgrom>Não seria esta a chave?|Sif>Nossa, como você a conseguiu?|Lundgrom>Edward a deixou comigo, tempos atrás.|Sif>Nesse caso, venham por aqui.
+1fba Sif>O escritório do meu marido fica atrás desta porta.
+1fee Lundgrom>Há muito tempo ele fazia, sem ninguém saber, uma certa pesquisa.|Era sobre o salto no tempo.|4>E este livro reúne tudo o que ele descobriu...
+209a 3>E aí?
+20b0 4>...Vou resumir.|Parece que um reino que floresceu na era antiga está no fundo do mar.|O nome dele é Thor, e lá se fazia o salto no tempo com uma técnica inacreditável.|2>Thor, a cidade da era antiga?|3>Mas, se afundou, não adianta nada!|4>Eu não disse que a técnica era inacreditável?|Pelo texto, parece que a cidade ainda não foi destruída.|Mas diz que não há meio de chegar ao fundo do mar.|Lundgrom>De fato, não existe técnica nem magia para isso.|4>Mas também diz que, com a força de <9:d0>, talvez não seja impossível.
+22fc 3>E onde é que fica essa Thor?|4>A nordeste de Venezia, a uns 100 quilômetros da costa.|Lundgrom>E o que pretendem fazer?|4>Vou pedir um navio em Venezia.|Lundgrom>Entendo. Eu também queria ir, mas não posso...|Então, boa sorte!
+2454 4>Bom, então vamos a Venezia.
+248a 2>Esperem, por favor.|Se formos a Thor, pode ser que não dê mais para voltar.|Então, primeiro temos que achar um jeito de salvar Yggdrasil...|Na nossa época, Yggdrasil está morta.|1>Quer dizer...|4>...que o mana se perdeu e não dá para usar magia.|Então...|3>...não dá para vencer Dhaos, que só se fere com magia...|É isso, né?|4>Isso mesmo.
+2660 1>Acho que me perdi...
+269a 4>Resumindo:|primeiro, achamos um jeito de Yggdrasil não secar, para que haja magia na época de vocês.|Depois, saímos de navio de Venezia e procuramos onde Thor afundou.|Entenderam?
 277e 5>Ei!!
 2794 1>O q-que foi, {5}?|5>O que a gente veio fazer num lugar destes?!|Não ouviu o sino da vila?|1>Tem razão, precisamos voltar!|5>Vamos logo!!

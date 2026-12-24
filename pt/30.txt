@@ -1,0 +1,88 @@
+0000 1>Esta é...|...a estátua de Odin de que a Valquíria falou?
+0052 ???>Vós que sois grandes e fortes, vinde ao meu santuário!
+008a ???>Vós que sois pequenos e fracos, não vos aproximeis!
+00c2          Você, espadachim!
+00de    Não carregue        o que está acima de você!
+0116 4>Ei, {1}!|Aonde você vai?!|1>Uma voz de mulher...|4>Hã?|Do que você está falando?
+019a 3>S-s-sumiu?!|2>{1}...|Não pode ser...
+01f0 {3}/Aaaah! {2}! Ei, {2}!!
+021a 3>Aguenta firme!!
+023a Soldado/{4}, o que está fazendo?|Soldado/Entre logo na luta!
+0284 4>M-mas os meus companheiros...|Soldado>A guerra ainda não acabou!|Não há tempo a perder!|4>Não, não é isso...
+032c 1>Quem é você?!|???>Sou alguém que jurou lealdade a Odin, que dorme um longo sono.|As pessoas me chamam de Valquíria.|1>Odin?|Valquíria?
+03fc 1>O que você quer comigo...?|Valquíria>Devolva o tesouro divino.
+0444 Valquíria>Falo da <8:bf>.|Ela pertence ao meu senhor, Odin.|Um ser inferior não tem o direito de carregá-la.
+04e4 1>I-inferior...?|Valquíria>Essa lança é um tesouro divino, roubado do meu senhor...|1>Tesouro divino...|Valquíria>Se a devolver por bem, será recompensado.|Mas, se não a devolver, conhecerá a ira dos deuses...
+05ea 1>Esse cavalo em que você monta voa?
+0620 Vigia>Tudo em ordem!
+0638 Raizen>Vocês vão virar lenda neste país.|Nós vamos acabar com os monstros que restaram.|E a paz enfim chegará a este mundo.
+06e4 Raizen>O nosso exército sofreu muitas baixas nesta batalha.|Agora só podemos contar com vocês.|Vamos ajudá-los em tudo o que pudermos.
+078e Raizen>A guerra está próxima. Precisamos ficar alertas.
+07b8 Pesquisador>A arma de magitecnologia quebrou.|Vou ter que começar tudo de novo.
+0806 Pesquisador>Se esta pesquisa der certo, teremos uma arma capaz de causar um dano decisivo a Dhaos.
+0862 Pesquisador>Só a magia fere Dhaos.|Mesmo assim, os elfos não quiseram lutar contra ele.|Aquela gente da floresta é toda covarde.
+0904 Pesquisador>Só a magia fere Dhaos.|Mesmo assim, os elfos não querem lutar contra ele.|Aquela gente da floresta é toda covarde.
+09a2 Pesquisador>Pesquiso as bruxas e as vassouras.
+09da Pesquisador Udou>Unir espíritos e magitecnologia também é um dos nossos temas de pesquisa.
+0a26 Pesquisador>É pesquisa o dia inteiro, todo dia.|Será que minha mulher vai me largar?
+0a74 Pesquisador>Trabalhamos duro para realizar o sonho da humanidade.
+0ab4 Pesquisador>Com a magia dos elfos, teríamos derrotado Dhaos bem antes...|Mas como será que Edward usava magia?|Então o boato era verdade, e Edward...
+0b88 Pesquisador>Com a magia dos elfos, Dhaos não seria nada...|Mas como será que Edward usa magia?|Então o boato é verdade, e Edward...
+0c4a Pesquisador>Pesquiso o mana, a fonte da magia.
+0c80 Pesquisador>Se a nossa pesquisa for útil assim...|Aaah, que trabalho gratificante!
+0cf2 Vigia>Tudo em ordem!
+0d0a Vigia>Será que a troca de turno demora?
+0d2c Vigia>Daqui para a frente, só entra quem é da equipe.
+0d60 Vigia>Cá entre nós, dizem que aqui dentro estão criando uma arma incrível!
+0db6 Raizen>Este é o laboratório de magitecnologia.|Se a pesquisa der certo, até os humanos poderão usar magia.|Não é maravilhoso?
+0e50 4>O quê?|Até os humanos poderão usar magia?|É verdade?|Parece um sonho!|Raizen>Se vencermos a guerra, vocês, pelos seus méritos, serão os primeiros a aprender essa técnica.
+0f1e 4>S-sério?!
+0f3a 4>Agora é que eu vou me esforçar!
+0f62 Raizen>Os detalhes, ouçam do pessoal daqui.|Preciso voltar antes de vocês. Com licença.
+0fe4 3>Eu não estou convencida, não.
+1008 4>Hã?
+101a 3>É sobre o objetivo de Dhaos.
+103e 3>É verdade que Dhaos atacou cidades...|...que matou gente...|...e que controla os monstros.|Mas...
+10ac 4>Mas...?
+10c2 3>Mas ele já atacou Venezia ou Euclid?|Em Alvanista, só controlou o príncipe Laird para o país não se mexer, né?|Ele podia muito bem ter destruído tudo por dentro...|O próprio Dhaos só mexe diretamente com Midgards!|O que quer dizer isso?
+1208 4>Bem, mesmo que você diga isso...|1>O que deu em você?|Ele atacou Hamel, não foi?!
+1278 3>...|1>Era Dhaos que estava por trás das mortes de {7} e dos pais dela!|Você não sente nada?!
+130c {2}/{1}, assim já é demais!
+1330 3>É isso!
+1346 1>Hã?
+1358 3>Só isso é que é estranho.
+1378 3>Por que será que ele só atacou Hamel?
+13ae 4>Hum...|3>Será que estou pensando demais?|Não haverá alguma coisa em comum entre Midgards e Hamel, ou os pais de {7}?|É estranho, sim, as outras cidades estarem inteiras...
+1476 4>O objetivo de Dhaos... Agora que você falou, é mesmo um pouco estranho.|3>Vamos até a minha casa!|Se a gente perguntar ao meu pai, talvez descubra alguma coisa...|E eu também quero reclamar umas coisinhas com ele!|4>A-agora, até a sua casa?!|Não é meio longe demais?|3>Relaxa, relaxa!|É só ir num pulo e voltar num pulo, né?
+1602 3>Vai, vamos♥|<6:2>O que vai fazer?/<5:0>1. Ir de uma vez/2. Ir a pé
+1654 1>Morrison, o que houve?!|Morrison>...|???>Heh, enfim o elenco está completo.|Morrison>Jestona, o que você quer?|Jestona>Só avisar "vamos começar a guerra" e ir embora não faz o meu tipo.|Se eu aproveitar para acabar com vocês aqui, o senhor Dhaos vai ficar contente!|1>O quê?!
+17d2 Jestona>Parados!
+17f2 Jestona>Se alguém se mexer um pouco que seja, este pirralho morre...|1>Covarde!|Jestona>Matem-se!|O garoto, Morrison e esses três aí. Todos!
+18aa Morrison>Vocês todos, olhem bem...
+18d8 Jestona>Uoooh!!
+18f6 Jestona>M-malditooo!!
+191e 1>Morrison!!|Morrison>Não se aproxime!!|Se isto for ampliado, deve dar até para causar um salto no tempo...|Jestona>Hahaha, é o seu fim!!|Morrison>Ugh...|Só lamento... não ter concluído a pesquisa desta força...|Arf, arf... Não imitem isto, hein...|Jestona>O q-que é isso?!
+1aa6 2>Não... Não pode ser...|1>Morrison...
+1ae6 {1}/{3}, você ainda tem dúvidas sobre o objetivo de Dhaos?
+1b20 1>Você viu, não viu?!|Para nos matar, ele faz qualquer coisa!|3>Entendi...|Não falo mais disso...
+1bb6 2>{1}...|A história...|...ficou diferente do que estava escrito no livro...|1>Morrison...|...me salvou duas vezes.
+1c68 1>Já chega!|Somos nós que vamos derrotá-lo!!|E então...|E então vamos acabar com tudo isto!!
+1cee Operador>Alvo confirmado!|Densidade de energia mágica: 11-9...|Sistema de laser: tudo certo.|Pronto para disparar...|Raizen>Certo, varram todos eles!!
+1df6 Raizen>Fogo!!!
+1e10 Raizen>Como está o aparelho?|Técnico>Em boas condições.|Raizen>Ótimo. Com isto, Dhaos não é nada...|Hehehe...
+1ea8 Raizen>Hahaha!|Viram só o poder da arma de magitecnologia?!|Operador>Senhor Raizen, ainda restam inimigos!|Raizen>Certo, disparem mais uma vez!!
+1f52 Guarda>{4}!
+1f66 Guarda>Bom trabalho!|Os das outras tropas já estão reunidos.|Venham para a sala de audiências.
+1fd0 ???>Ó poderoso, sê bem-vindo.|Meu nome é Odin.|1>Você é Odin?
+2036 Odin>Ficaste um pouco mais forte?|Então, pergunto-te outra vez.
+2092 Odin>Tens a coragem de me mostrar a tua força?
+20c0 Odin>Dizes que tens a coragem de lutar contra mim, em combate solitário?
+2102 Odin>Então, mostra-me!|1>É o que eu quero!!
+213e Odin>Hmmm...|Muito bem. Eu te permito usar a lança divina...
+21a0 3>A gente perdeu! E agora?|2>{1}, você está bem?|4>Ele é forte demais...|Odin>És fraco demais, nem vale a conversa!!|Treina e volta outro dia.|1>Droga...
+2284 Odin>Então, não tens coragem.|De ti não preciso. Vai-te embora.
+22e4 Odin>Segue a tua consciência ao brandir essa lança.|Adeus. Não nos veremos mais, até o dia da tua morte...
+236e Raizen>Como todos sabem...|...o castelo de Dhaos fica em uma ilha a nordeste do nosso país.
+23d4 Raizen>O que liga a ilha ao continente é uma única ponte...|É claro que ela é o ponto estratégico mais importante.|Portanto, a primeira fase da batalha tem por objetivo tomar essa ponte.|O exército parte de Midgards, cruza a planície de Valhalla e avança até a ponte.
+250a Raizen>Mesmo pelo caminho mais curto, a tropa principal deve levar cinco dias.|Mas, em cinco dias, o inimigo já terá cruzado a ponte.
+25a8 Valquíria>Olá. Quanto tempo!|Vi muito bem como você luta.|Você deve ser capaz de dominar a lança divina, a <8:bf>.|Ela está no baú azul...|...mas pegue primeiro o que há no baú vermelho.|Com licença.

@@ -1,0 +1,50 @@
+0000 Armazém "Calendário"
+0016 Farmácia "Dokudami"
+0028 Armas e armaduras "Lime"
+003a Farmacêutico>Olá! O que vai querer?
+0060 Farmacêutico>Obrigado!|Ah, como agradecimento pela compra, leve este <8:a0>.|Quando houver show na Guilda dos Aventureiros, você entra com ele.
+0108 Farmacêutico>Obrigado!
+0120 Farmacêutico>Obrigado!
+0138 Morador>Já ouviu falar de mercadoria de comércio?|É aquela que muda de preço conforme a região.|O que não vale quase nada em uma cidade...|...pode ser vendido a preço de ouro em outra.
+021a Lojista>Olá!
+0234 Lojista>Valeu!
+024a Morador>Acho que o meu sonho vai enfim se realizar.|A guerra acabou e a paz finalmente chegou.
+02be Morador>Meu sonho é viver sempre feliz com a minha família, nós quatro.|Mas não se sabe quando a guerra vai chegar a esta cidade...
+033e Dona de casa>Hummm, que sabor...|É cozinhando que eu sou mais feliz♥
+0392 Menino>Iá! Eu sou o herói!
+03ba Menina>E eu sou a maga que ajuda o herói~|Ai, herói♥
+040a Senhor>Dhaos se foi. Agora sim estou tranquilo.
+0446 Senhor>Será que está chegando a hora de ir embora desta cidade...?
+0490 Morador>Estou preocupado com meu filho, que foi para Midgards...
+04ca Moradora>A guerra acabou, mas meu pai não volta de Midgards.|Estou preocupada...
+053a Moradora>Meu avô e minha avó estão aflitos.|Têm medo de que a guerra chegue até aqui.
+05b4 Armeiro>Bem-vindo!|Tenho boas armaduras.
+05f0 Armeiro>Muito obrigado!
+0610 Armeiro>Bem-vindo!|Tenho boas armas.
+064c Armeiro>Muito obrigado!
+066c 1>Ah, um bushbaby.
+068c Elwin>Se meu pai vier aqui, ainda vai dar confusão...|1>Que nada, ele vai entender!|Elwin>Tomara...
+073c Elwin>Não conte nada ao meu pai, por favor.
+0772 2>Força, Nancy!|Nancy>Obrigada, {2}!
+07ca 1>Com licença, vocês são Elwin e Nancy?
+0802 Elwin>Oi, {1}!|Nancy>Há quanto tempo!|1>Então vocês fugiram juntos mesmo!|Elwin>Fugimos...|Mas não me arrependo.|Com ela eu vou a qualquer lugar.|Nancy>Mas pretendemos ficar aqui por um tempo.|A situação em Midgards está instável.|Elwin>Não conte ao meu pai que estamos aqui, por favor.
+099e Elwin>Obrigado...|Muito obrigado mesmo.
+09e2 Nancy>Nem sei como agradecer.|Nunca vou esquecer o que fizeram por nós.
+0a32 Dono dos cães>Eu gosto de cachorro, mas acho que já tenho demais...
+0a7c Moça>Com tantos assim, até passear dá trabalho!
+0ab6 Morador>Oden tem que ser feito em uma panela de barro, daquelas que já pegaram o gosto!
+0b08 Morador>Minha avó me contou...|...que a noroeste de Midgards, na floresta a oeste da planície de Valhalla, há um cavalo branco com um chifre.|Dizem que ele só aparece para donzelas puras.
+0be4 Soldado>Trabalho no castelo.|Ultimamente não tiro da cabeça a Emily, que chegou lá pouco depois.|Desculpe, falei sozinho.
+0c74 1>Vou dar uma olhada dentro do forno.
+0c9a 1>Mas por que...?
+0cb0 Elwin>Nós decidimos que vamos nos casar!!|Vá embora!!|Doug, pai de Elwin>Pare de fazer birra!|Doug>Vamos voltar para Venezia!!|<6:2>Quer ajudar Elwin e Nancy?
+0d80 4>Acho que não deveríamos nos meter mais nisso.
+0db2 1>E-esperem, vocês dois, se acalmem...|Doug>Isto não é da conta de vocês!|Não se metam!|2>Por que o senhor detesta tanto a Nancy? Diga, por favor!
+0e72 Doug>...
+0e8c Doug>Eu não a detesto!|2>Então, por quê?|Doug>Porque não quero que Elwin tenha uma vida infeliz.|Vocês não sabem o que sofri até a empresa dar certo.|E além disso...|1>Além disso...?|Doug>Por causa disso, minha mulher morreu quando Elwin ainda era pequeno.|Ele com certeza me odeia...
+1010 Elwin>Pai...|Doug>Não quero que Elwin repita o mesmo erro...|Elwin>Pai, acho que a mamãe nunca odiou você.|Quando eu era pequeno, ela me dizia...|...que o meu pai era uma pessoa maravilhosa.
+111a Elwin>Pai!|Doug>Fiquei muito tempo longe da empresa, o trabalho deve estar acumulado.|Você vai me ajudar.|E a Nancy também...|Elwin>Pai?!|Nancy>Meu sogro...
+11fa 2>Que bom...|4>Viram? Foi como eu disse.|1>Homem e mulher são mesmo um mistério...|2>Aprendi muito...
+128e 1>Elwin, preciso falar com você sobre isso...|Elwin>Sobre o quê?|1>O seu pai está muito preocupado com você.|Elwin>...|1>Não seria bom voltar uma vez a Venezia?|Elwin>...|1>Não quer voltar?|Elwin>Nós não fizemos nada de errado. Se ele quer se desculpar, que venha até aqui.|1>Então você quer fazer as pazes com ele?|Elwin>Seria triste perder o meu pai por causa de uma única briga.|Se ele quiser conversar, não vou recusar.|1>Entendi. Posso dizer isso a ele?|Elwin>Pode. Tomara que ele nos perdoe.
+1566 1>Uma capa!|"Capa de Couro, a companheira de viagem!/<5:0>            <5:ff>100 galds"
+15c4 1>Uma capa!|"Capa de Ladrão, a companheira da noite!/<5:0>            <5:ff>2.000 galds"|Companheira... da noite?

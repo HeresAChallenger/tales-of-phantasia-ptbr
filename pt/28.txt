@@ -1,0 +1,108 @@
+0000 Castelo de Alvanista
+0012 1>Está muito bem fechada.
+0030 Sentinela>Quem são vocês?!|Isto não é lugar para gente como vocês!|Vão embora já!|4>Mas foi o senhor Harrison que nos chamou...|Sentinela>Silêncio!!|???>Esperem.
+0106 Sentinela>Senhor Harrison!|Harrison>São eles as pessoas de quem falei outro dia.|Tratem-nos com cortesia.
+0178 Sentinela>Estes aqui?!|M-mil perdões!
+01ba Harrison>Perdoem a grosseria dos meus homens.|Venham, é por aqui.
+0204 Sentinela>Dizem que são eles que podem derrotar Dhaos.|Mas são só umas crianças!|Será que dá certo?
+0272 Laird>Ainda tenho muito a aprender.|Quero me tornar logo alguém tão digno quanto o meu pai e servir ao povo.
+02ee Carcereiro>Nestas celas estão os últimos piratas.|Podem falar com eles, mas não abro as grades.
+0370 Carcereiro>Ai, que tédio...
+0390 Carcereiro>Tudo em ordem...
+03b0 Pirata>Quem é você?|Nós somos os terríveis piratas... ou o que sobrou deles...
+040c Pirata>Não tenho nada para falar com vocês.|Isto não é lugar para pirralhos!
+0464 Pirata>O quê?|Foi o filho do chefe que pediu?|O "verdadeiro tesouro"...|Hum, não faço a menor ideia...
+04f0 Pirata>Que saudade dos velhos tempos, cruzando o oceano...
+0528 Pirata>Não tenho nada para falar com vocês.|Caiam fora!
+056a Pirata>O quê?|Foi o filho do chefe que pediu?|O "verdadeiro tesouro"...|Já ouvi falar...|Dizem que era uma lembrança da mulher do chefe.|Mas não sei como é.
+0644 Pirata>Não quer me soltar?
+0660 Mago>Deve haver alguma relação com o desenho desta figura...
+069e Mago>Preciso me concentrar mais...
+06c4 Mago>Que sono...|Passei a noite em claro...
+06fc Maga>Quer uma explicação sobre o Livro dos Monstros?
+0730 Maga>O que quer saber?|<6:2>1. Como registrar os monstros/2. Elementos de ataque/3. Elementos de defesa/4. Como registrar os itens
+07c0 Maga>Quando você encontra um monstro, os dados dele vão para o Livro dos Monstros.|Mas só isso não mostra os elementos nem os números exatos, não é?|Sabia que, para vê-los, é preciso usar a Lente Mágica durante a luta?|O que você descobre fica registrado no livro. Pode ficar tranquilo.
+093c Maga>O elemento de ataque, como diz o nome, é o do ataque do monstro.|Se o monstro tiver um elemento, procure um equipamento que defenda contra ele.|Com esse equipamento, a luta contra o monstro com certeza vai ficar mais fácil.
+0a48 Maga>Há 4 tipos de elemento de defesa: "fraco", "forte", "anula" e "recupera".|"Fraco" quer dizer que os ataques daquele elemento causam muito dano.|"Forte" é o contrário: os ataques daquele elemento causam pouco dano.|"Anula", como diz o nome, anula os ataques daquele elemento.|E "recupera" indica que o monstro ganha HP ao receber ataques daquele elemento.|Quanto mais azul-clara é a cor da palavra, menor é o efeito...|...e, quanto mais branca, maior é o efeito.
+0ca8 Maga>Os itens são registrados quando o monstro de fato os deixa cair.|Para completar os espaços vazios, é preciso lutar várias vezes com o mesmo monstro.
+0d64 Maga>Consegui ajudar?
+0d86 Maga>Então, até mais...
+0da4 Maga>Então, fica para a próxima...
+0dca Mago>Espíritos?|Bem, deixe-me ver...|<9:d0>, o espírito da água, que moraria na <6:2>Caverna da Erosão<6:0>, em uma ilha do mar do norte...|<9:d1>, o espírito da terra, que moraria na <6:2>Caverna dos Espíritos<6:0>, a leste de Belladam...|Ajudou?
+0ed2 Mago>Se a magitecnologia funcionar na prática, vai ser muito útil.|Mas acho meio suspeito.|O preço a pagar deve ser alto...
+0f64 Mago>Espíritos?|Dizem que <9:d2>, o espírito do fogo, está na <6:2>Caverna das Areias Quentes<6:0>, no deserto de Freyland.
+0fde Lundgrom>Yggdrasil?|O que é isso?|...|Ora, então existe uma floresta assim?
+1070 Lundgrom>E então?|Como vai a busca por feitiços?|Espíritos, é...?|Hum, isto não é muito confiável, mas...|...dizem que <9:d3> está na mina Moria.|4><9:d3>?!|Aquele que comanda os quatro grandes espíritos?|Lundgrom>Sim...|Mas não há nenhum documento antigo que comprove.|É só um boato.
+1238 Lundgrom>Já pegaram a autorização da mina Moria?|Ainda não?|A <6:2>Guilda dos Aventureiros<6:0> fica no oeste da cidade, embaixo da farmácia.
+12ec Lundgrom>Vocês voltaram bem!|Pela cara, parece que conseguiram alguma coisa.|1>Sim, fomos até o último nível da mina Moria.|Lundgrom>Ora, que incrível!|O último nível é um lugar terrível.|4>Lá achamos o anel para fazer o pacto com o espírito...|Lundgrom>Então agora podem fazer o pacto com <9:d4>.|4>...|Lundgrom>Parece desanimado. Algum problema?|4>Aqui não é lugar para falar disso. Vamos lá fora.
+1504 Lundgrom>Mandem lembranças minhas a Edward.
+1540 4>Senhor Lundgrom, tem um tempo?|Lundgrom>Sim, claro...|Já se encontraram com Edward?|4>É sobre isso que preciso falar.|Lundgrom>Entendo. Então vamos conversar lá fora.
+164c Lundgrom>Estou pedindo a Sua Majestade a autorização para a Floresta de Ymir.
+169a Lundgrom>Desculpem a demora.|Usem isto no peito.|E, já aviso: meio-elfos não podem entrar na Floresta de Ymir de forma alguma.
+174a Você obteve <8:39> de Alvanista.
+1780 Lundgrom>Para a Floresta de Ymir, <6:2>atravesse a ponte do leste e siga para o sudoeste<6:0>.
+17de Lundgrom>Enfim conseguiram o Anel do Pacto!|Agora falta procurar os feitiços...|Como disse Sua Majestade, quando a busca avançar, quero que nos ajudem na guerra.|A nossa tropa de magos também já segue para Midgards.
+18ee Lundgrom>Vocês podem estar aqui, em um momento destes?|A guerra ainda não acabou!
+1962 Maga>Opa, aquela garota é maga, não é?|Quer comprar um livro de magia?|<6:2><5:0>1. <9:cc>/2. <9:bc>/3. Espada do Trovão/4. Raio do Trovão
+1a0c Maga>São 4.000 galds, está bem?
+1a3e {3} aprendeu <9:cc>.
+1a60 Maga>São 12.000 galds, está bem?
+1a94 {3} aprendeu <9:bc>.
+1ab6 Maga>Ah, esse não tem mais!!|Já foi vendido.|Quem comprou foi uma garota de trança e avental.|Acho que o nome dela era Lili não sei o quê...
+1b8a Maga>Ah, esse não tem!!|Foi engano meu.|Disseram que era útil e que você devia comprar?|Quem disse?
+1c0a Maga>Ah, tá.
+1c20 Maga>O dinheiro não dá.
+1c3e Maga>Essa magia você já sabe!
+1c70 Maga>Será que ninguém compra os meus livros de magia...?
+1ca8 Sentinela>Tudo em ordem!
+1cbe Sentinela>Tudo em ordem.
+1cd2 Mago>As três armas sagradas?|Segundo os textos de Thor, são uma espada de fogo, uma de gelo e o Anel do Pacto.
+1d40 Mago>Dizem que Fenrir, potência da era antiga, ficava onde hoje é a <6:2>cidade de Freezekeel<6:0>.|Lá talvez se ouça falar das três armas sagradas.|A cidade fica no continente bem ao norte daqui de Alvanista...|...mas é preciso cruzar o mar.
+1e72 Mago>Dizem que Odin, potência da era antiga, ficava na <6:2>região vulcânica de Freyland<6:0>.|Segundo os textos, lá era uma terra verde e fértil naquela época.
+1f18 Maga>Parece que na <6:2>região vulcânica de Freyland<6:0> ainda se ergue uma construção da era antiga.
+1f80 Elfo>Eu queria um ambiente de desenvolvimento um pouco melhor...
+1fbc Mago>Andam aparecendo monstros ninjas.|Será que Dhaos os controla, ou será que os criou...?
+202e Elfo>Nos textos de Thor está escrito que <9:d8> serve para fundir as três armas sagradas.|Mas <9:d8> não é um espírito lendário?|Como será isso?|Se bem que uma das três armas parece ser o Diamante, o anel do pacto com um espírito...|Então deve mesmo haver alguma relação.
+2170 Princesa>Meu pai me contou sobre vocês.|Deve ser difícil, mas não desistam!
+21c8 Dama de companhia>A princesa está sempre tão linda!
+2206 1>Que lugar é este?|4>Está escuro, não dá para ver nada...|???>O que desejam?
+225a ???>É preciso muita audácia para invadir o quarto do príncipe deste país.|4>Você é o príncipe Laird?
+22d2 Laird>Invasores!!!
+22f0 4>Droga!|1>Vem vindo alguém!
+231c Laird>Hahaha!|Vejam só, os soldados estão chegando!|O que vão fazer?
+237e 3>E agora?!|Ferrou!|4>Quem o controla tem que estar por perto...
+23f4 4>Hum?!|O que é aquele periquito?
+2426 4>É ele!
+243c 3>Ecaaa!|Como o periquito virou uma coisa dessas?!|Nunca mais acredito em periquito fofinho!|Jamir>Meu nome é Jamir. É um prazer conhecê-los...|Se bem que vocês logo não estarão mais neste mundo.|Eu ia só assistir enquanto os prendiam...|...mas mudei de ideia.|Preparem-se!!
+25ce 1>Ufa...|Conseguimos?|2>E o príncipe?
+2610 Laird>O que foi que eu...
+2638 Laird>Q-quem são vocês?!|2>Nós somos...
+2676 Laird>Invasores!!!|2>O quê?
+26a6 Guarda>Alteza, o senhor está bem?!|Laird>Eu estou bem.|Prendam essa gente!!|Guarda>Sim, Alteza!!
+272e 4>Não há o que fazer.|Eles não vão nos ouvir. Por enquanto, vamos nos entregar sem resistir.
+27a2 3>Quê? Eu não quero!|Vou ter que comer aquela gororoba?|4>Quem sabe da situação deve ser só o rei e os ministros mais próximos.
+2830 2>Quando souberem que o príncipe voltou ao normal, vão nos soltar, não é?|4>Isso mesmo.
+2898 3>Buuuu...|Guarda>O que estão cochichando aí?!|Quietos!|3>Tá, tá...
+290a 3>Ei, o que vai ser da gente agora?|4>Não se preocupe.|Quando virem que o príncipe voltou ao normal, com certeza nos soltam.
+299a 3>Ai, que saco!!|Este lugar vai acabar com a minha pele...
+29ee ???>Leve essas pessoas à sala de audiências.|E as trate com cortesia.
+2a4c Guarda>Hã? À sala de audiências?|S-sim, senhor!
+2a86 ???>Eu me chamo Lundgrom e sou o mago da corte de Alvanista.|Lundgrom>Sua Majestade, o rei, deseja interrogá-los em pessoa sobre o que fizeram.|Eu os acompanho até a sala de audiências.
+2b68 3>Viram? Bem como a gente pensou!
+2b88 Lundgrom>Entendi quase tudo.|Vocês querem saber se dá para consertar esse anel quebrado...|2>Será que há algum jeito?
+2c2e Lundgrom>Edward, grande amigo meu e bom conselheiro do nosso reino, é um mago...|...que já pesquisou esses anéis.|4>Onde ele está agora?|Lundgrom>Ele mora em uma mansão: <6:2>atravessem a ponte a sudoeste de Alvanista e sigam para o oeste<6:0>.|Vou lhes escrever uma carta.|4>Muito obrigado!
+2dae Você obteve a carta de apresentação para Edward.<6:0>|Lundgrom>Bem, com licença.|Boa sorte!
+2e2a 4>Certo, vamos à casa desse tal de Edward.
+2e78 4>O que foi, {1}?|1>Nada...|É só um zumbido no ouvido...
+2ecc         Espadachim!
+2ee6    Não carregue        o que está acima de você!
+2f1e 2>{1}, você está bem?!
+2f46 1>...|Ah, s-sim, estou bem...|Acho que foi só impressão.
+2f9e Lundgrom>Ah, esse Edward...|Fez isso sem me dizer uma palavra...|4>Por isso, precisamos de uma apresentação para entrar na Floresta de Ymir.|Lundgrom>Hum, podem esperar um dia?|É preciso cuidar de algumas formalidades.
+30aa 3>Meio-elfo... sou eu, né?|4>Sinto muito.|3>Tudo bem! Eu espero na pousada.|1>Voltamos bem rápido. Espere por nós!|<6:2>{3} vai sair do grupo.|Quer mudar o equipamento?
+319e Lundgrom>Eu estava à espera de vocês.
+31c0 2>Sobre o senhor Edward...|Sinto muito.
+31fe Lundgrom>A culpa não é de vocês.|O verdadeiro inimigo é outro, não é?
+3264 Lundgrom>Antes de partir, Edward me deixou uma carta.
+32a4 1>Isto é...|Lundgrom>Dentro dela havia uma chave.|E um recado: que eu ajudasse vocês.
+3336 1>De onde é esta chave?|Lundgrom>Vamos à casa de Edward.|Lá conversamos.

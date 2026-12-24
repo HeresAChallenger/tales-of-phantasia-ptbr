@@ -1,0 +1,65 @@
+0000 Mina Moria, subsolo <14:40a0>{c000}
+001a Ruínas da mina Moria/Proibida a entrada de quem não tem a permissão do rei de Alvanista.
+0066 Há uma alavanca.|Quer mudar a posição?
+0094 "Na passagem da direita há uma escada para o terceiro subsolo."
+00c2 1>Ué?|Esta tocha parece uma alavanca...|<6:2>Quer mover a tocha?
+0126 1>Melhor não.
+013e 1>Por que só esta aqui está apagada?
+0176 "Cima, cima, baixo, baixo, esquerda, direita, esquerda, direita"
+018c 1>Então era isso: acendendo o fogo, aparece um círculo mágico!
+01c2 1>Só esta tocha está apagada...|Parece diferente da tocha do andar de cima, que era um interruptor...
+023c "Quem a deseja a afasta de si."
+0256 1>Com as mãos vazias não dá para derrubar esta parede...
+028a Há um interruptor.|Quer apertar?
+02b6 1>Até parece!!
+02de 4>Temos a permissão do rei de Alvanista.|Aqui está a autorização.|Vigia>Autorização?|Deixe-me ver.|Hum, é mesmo a autorização do reino de Alvanista...|Mas o modelo é bem velho...|Isto é uma antiguidade!|Bom, tudo bem. Podem passar.
+041e 4>Temos a permissão do rei de Alvanista.|Aqui está a autorização.|Vigia>Ah, me desculpem.|Podem entrar.|Aliás, dizem que neste subsolo há um altar dedicado aos quatro grandes espíritos.|Foi o que contou alguém da equipe de pesquisa.
+0524 Vigia>Volte para casa.
+053c Vigia>Ei, você! Não pode entrar sem permissão!
+0566 Vigia>Há alguns anos, acharam ruínas dos anões.|A entrada fica no nono subsolo.
+05ca Vigia>Parece que a maioria dos aventureiros empaca no quinto subsolo.
+0606 1>Não adianta, não se mexe nem um pouco!
+0628 Aventureiro>Droga! Deve haver uma passagem secreta, mas não acho!
+066a Aventureiro>Olha só... Então era assim que funcionava...
+06a2 Aventureiro>Hum, esta sala parece esconder alguma coisa...
+06e6 Aventureiro>Já acharam o botão na sala atrás da porta?|Se desse para apertar aquilo, acho que daria para descer...
+075c 1>Há um interruptor lá.|2>Mas não dá para alcançar!
+07a4 4>Não temos nenhuma ferramenta?
+07c6 1>Ferramenta? Bem...
+07e8 4>Alguma coisa deve ter!
+0804 1>Ei, não saia remexendo a mochila assim!
+0840 4>Uaaah!!
+0858 4>Que perigo!
+087a 3>É isso! Tem esse negócio aí!
+08a0 2>É mesmo, acho que com isso dá para resolver.|1>Boa!!|Vamos testar agora mesmo!
+090c 1>Acho que não tenho nada que sirva...|4>Então, não há o que fazer.|Vamos procurar algo que funcione de longe.
+099c 2>Viemos à mina Moria sem nenhuma pista...|Será que foi uma boa ideia?|3>Eu também acho.|Que tal parar por aqui com a mina e ir a outro lugar?
+0a78 1>Que lugar?
+0a92 3>Hum, deixa eu ver...|Não aguento mais este lugar úmido e escuro...|...
+0b08 3>Que tal tomar sol lá em Olive?
+0b3a 1>Olive?|Onde fica isso?|3>A vila de Olive, claro!|Tem um navio que sai do cais ao sul da mina.
+0bf4 4>Ei, nós não estamos aqui a passeio!|3>Mas também não adianta ficar empacado aqui.
+0c6e 4>Isso é verdade, mas...|2>Eu também acho melhor parar por aqui com a mina Moria.|4>Está bem.
+0cec {4}/{1}, é o que as duas dizem. O que você acha?
+0d20 4>Eu queria explorar mais um pouco...|...mas deixo a decisão com {1}.|1>Hum, o que eu faço...?
+0d9e {2}/{1}, o que foi?
+0dc4 1>Hã? Não, nada...|3>Sem algo para apertar aquele interruptor, não dá.
+0e20 4>É uma pena, mas é verdade.
+0e42 1>É, é mesmo...
+0e60 1>Só se desse para voar...
+0e88 1>Ué?|Voar?
+0eac 1>Voar...?
+0ec0 3>Iiih...
+0ed8 3>N-não me diga... Eu de novo?
+0f00 1>...|4>Entendi.
+0f2e 3>Tá, tá...|Já entendi.|É só eu ir lá e apertar, né?|1>Por favor, {3}.|3>Então, já volto♥
+0fcc 3>Clique!|...|Ué?|Parece que isto não é um botão comum...
+1048 3>Voltei♥|1>Desculpe pedir uma coisa dessas.
+1088 3>Fica me devendo uma!|1>Eu lhe pago um curry de tofu mabo.
+10ca 3>Aaah, eu odeio aquilo!
+10f2 3>Prefiro um sundae de mel...|4>Está bem, está bem. Eu pago um duplo.
+1156 3>Sério♥?|4>Sim, quando terminarmos a mina.
+11aa 3>Oba! Então vamos logo com isso!
+11e2 1>Mas temos que dar um jeito naquele interruptor.|4>É verdade...|3>Ah, vamos largar isto e ir para Olive♥|4>Fica sem sundae.|3>Buuuu...
+129e Vigia>Há alguns anos, acharam ruínas dos anões.|1>É mesmo?|Vigia>É. A entrada fica no nono subsolo.|4>Ruínas dos anões...
+134a 1>Vamos até lá!|4>Sim, vamos.

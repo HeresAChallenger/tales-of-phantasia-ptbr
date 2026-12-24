@@ -1,0 +1,25 @@
+0000 4>Ei, nós não temos tempo!|Nada de ficar vadiando por aqui. Vamos logo para a Floresta dos Espíritos!
+0072 Cidade de Hamel
+0080 4>A cidade...|2>Que horror...|4>Será que não há sobreviventes?|1>...
+00f6 1>Você está bem?!
+010e Garota>Ah, eu...|Estou bem.|4>O que aconteceu nesta cidade?!|Garota>Foi Demitel...|4>Hã?|Garota>O mago que atacou a cidade.|O meu...|O meu pai e a minha mãe morreram...
+021a 1>Se é vingança, eu ajudo!
+0240 Garota>Quê?
+0254 4>Ei, ei, nós não temos tempo!
+0288 2>M-mas não podemos fingir que não vimos!|4>Ei, até você, {2}?!|1>Eu sei que temos que nos apressar, mas eu...
+0320 4>O que deu em vocês dois?|Estão meio estranhos.
+0366 1>...
+037e 1>Não é nada.|Só não consigo deixar para lá.
+03c6 2>Eu sinto o mesmo que {1}.|Quero ajudá-la...
+0412 4>Hum...|Bom, se vocês dois fazem tanta questão, não vou me opor.
+046a 4>Então, conte mais sobre esse mago.|Se é um mago, talvez consigamos informações sobre magia.
+04fe Garota>Não sei ao certo onde Demitel está...|...mas eu o vi ir embora para o norte.|4>Entendo...|Então, procurando na direção de Venezia, há boas chances de encontrá-lo.|Garota>É que...|Nem sei como agradecer...|Muito obrigada mesmo!|Ainda não me apresentei. Eu me chamo Lia Scarlet.|2>Eu sou {2}.|Muito prazer, {7}!
+06c6 2>Este é {1}, e este é {4}.
+06f2 7>O prazer é meu.
+0728 Morador>Há pouca gente aqui porque foram todos à igreja rezar.
+0780 Menina>Deus é importante?|É que todo mundo vai rezar na igreja todo dia!
+07e2 Cozinheiro>Tem feito rabanada?
+0812 Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+08aa Cozinheiro>Vou lhe ensinar este prato!
+08d0 Você aprendeu a cozinhar Rabanada.
+090a Cozinheiro>Oh, que lástima!

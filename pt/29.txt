@@ -1,0 +1,129 @@
+0000 1>Hum?|Que agitação é essa na entrada do castelo?
+0034 Sul de Midgards
+0046 Norte de Midgards
+0058 Loja de Armas "Spirit"
+0070 Pousada "Saber"
+0082 Farmácia "Buster"
+009e Loja de Itens "Slayer IV"
+00b6 Mercearia "Ninja"
+00ca Casa do Prefeito
+00d4 Morador>Não tem ninguém!!
+00f2 1>Parece que não há ninguém...
+0116 2>Acho melhor não sairmos da cidade agora.
+014c Guarda>Alto lá!
+0166 Guarda>Quem são vocês?|Que gente suspeita!|Vão embora já!
+01b8 Guarda>Quem são vocês?|4>Somos conhecidos de Edward.|Gostaríamos de falar com ele.|Guarda>De Edward?|Têm algo que prove quem são?!|4>Bem, é que perdemos o <8:39> que o rei de Alvanista nos deu...|Guarda>Que gente suspeita!!|Vão embora já!
+030a Guarda>Hum, aventureiros?|Vocês têm algo que prove quem são?|4>Isto não serve?|É o <8:39> que o rei de Alvanista nos deu.
+03ba Guarda>Isto é mesmo...|4>Gostaríamos de falar com Edward D. Morrison.
+0418 Guarda>Por aqui.
+042c ???/Ei, vocês aí!
+044a 1>O q-que foi isso?|3>Eu também ouvi uma voz!|4>É...
+049a 1>O q-que é isto, um inseto?|???>Inseto nada!|4>Então, um monstro?!|???>Nã-não, também não!|Estou sem nada para fazer, então resolvi brincar com vocês.
+055a 3>A gente está em uma viagem com uma missão muito importante!|Não temos tempo para brincar com você, tá?!
+05d8 ???>Grrr!|Então, tomem isto!
+0614 {2}/{1}, tudo bem?!
+063c 3>Mas que coisinha!|Que bicho irritante!
+0678 1>Ah!!|4>O que foi, {1}?|1>O brasão do reino de Alvanista sumiu!
+06de 4>O quê?!
+06f4 ???/Se querem o <8:39> de volta, venham até a <6:2>Torre dos 12 Signos<6:0>!|???/Então, tchauzinho!
+0762 1>E a-agora?|4>Temos que recuperá-lo.|Precisamos do <8:39> para entrar no Castelo de Midgards.|A <6:2>Torre dos 12 Signos<6:0>...|Acho que é a torre de que falou o ancião dos elfos.|2>A torre onde moraria um espírito?|4>Sim. Deve ficar ao sul desta cidade.
+08a4 Guarda>Tudo em ordem!
+08ba Dono da pousada>Bem-vindos! O senhor Raizen me falou de vocês.|Vão passar a noite?
+092e Dono da pousada>Fiquem à vontade.
+0944 Dono da pousada>Esperamos a sua volta!
+0974 Dono da pousada>Sinto muito, mas, com a situação assim...
+09b2 Farmacêutico>Bem-vindo!
+09ca Farmacêutico>Obrigado!
+09dc Vendedor de armaduras>Bem-vindo!
+09f6 Vendedor de armaduras>Obrigado!
+0a0e Armeiro>Opa, bem-vindo!
+0a2e Armeiro>É em uma situação destas que a gente mais precisa fazer negócio.|Muito obrigado!
+0a8e Lojista>Bem-vindo!
+0aa8 Lojista>Muito obrigado!
+0ac6 Merceeira>Não tenho grande coisa. Tudo bem?
+0afa Merceeira>Muito obrigada!
+0b18 Soldado>Como será que ele conseguiu entrar?
+0b4e Soldado>O senhor Morrison tenta convencê-lo, mas aquilo é um monstro!|Não vai escutar nunca!
+0bb0 Soldado>O que é que a gente faz...?
+0bd4 Soldado>É g-grave!|Um monstro fez uma criança de refém!!
+0c12 Prefeito>Dizem que na floresta do norte vive um cavalo branco que os adultos não veem.|Será verdade?
+0c68 Prefeito>Quase todo o povo foi embora da cidade.|Até a guerra acabar, não tenho trabalho nenhum...
+0cd6 Soldado>Estou preocupado com meus pais, que ficaram em Alvanista.
+0d0e Morador>Será que aqui também vai ficar bom de se viver?
+0d44 Morador>Se eu não der no pé logo, a coisa vai ficar feia!|Isto aqui é um perigo só, uai!
+0db4 Morador>Uai, ocê é espadachim?|Num quer comprar este livro de técnica secreta?|Faço por 18.000 galds.|<6:2>Quer comprar?
+0e40 Morador>Tch!
+0e54 Morador>O dinheiro num dá, uai!
+0e70 {1} aprendeu <9:9b>.<6:0>|Morador>Brigado, viu?
+0eae Florista>Ei, moço, que tal por 80.000?|1>Que tal o quê?|Florista>Tch, não perco tempo com criança!
+0f1e Florista>Ei, moço, que tal por 80.000?|4>80.000 não é caro demais?|Florista>Não é da sua conta!
+0f96 Moça>Olá, que dia lindo!
+0fbe Moça>Minha avó contava que o cavalo branco só aparece para donzelas puras.|Deve ser gente de coração muito limpo...
+1052 Mulher>Estas crianças perderam os pais na guerra.|Por que uma coisa dessas...
+10b4 Menino>Eu me viro sozinho!
+10d6 Menino>Mamãe... Será que ela demora a voltar?
+110a Menina>Eu quero ir para casa...
+112e Menina>Na floresta do norte tem um cavalo bem branquinho!
+1160 Menina>...
+117a Menino>Me dá alguma coisa!
+1192 Menina>Moço, brinca comigo!
+11b4 Mulher>Dizem que só uma donzela pura de corpo e alma encontra o cavalo branco. Será verdade?
+1216 Morador>Enfim chegou a paz!
+123e Mulher>Os heróis que derrotaram Dhaos sumiram antes mesmo da homenagem do rei.|Eu queria tanto ter visto...|Hã? São vocês?!|Parem de mentir!
+1300 Morador>Ouvi dizer que a guerra acabou e voltei.
+1340 Morador>Dizem que a luta dos heróis foi mesmo de vida ou morte.|Que incrível!
+1394 Menino>Hunf!|Eu acabava com Dhaos em um instante!|Pena que ele já era.
+1402 Menina>Quem mente rouba, sabia?|Hããã? Foram vocês que derrotaram Dhaos?!|Então você também rouba, moço!
+1496 Velhinho>Enfim, enfim estamos livres de tantos anos de sofrimento...|Que alegria...
+1506 Morador>Já estou exausto...|Meu filho também não está mais neste mundo...
+155c Morador>Vim como voluntário.|Também quero trabalhar pelos órfãos.
+15c6 Homem>Vim entrar no exército de Midgards para derrotar Dhaos...|...mas parece que cheguei tarde.|Que alívio...
+165a Moradora>Agora que Dhaos se foi, será que abro um negócio nesta cidade?
+16ac Morador>Já basta daquela tensão do tempo da guerra.|Até grandes amigos acabavam brigando.
+1720 Morador>Para que Dhaos guerreou contra este país, afinal?|O objetivo dele não é nada claro.
+17ac Criança>Aonde será que o papai foi?|A mamãe disse que ele foi morar com Deus...
+181c Mulher>Enfim pude sair!|Passei a guerra toda dentro de casa. Que tédio!
+187a Velhinho>Um dia, este país vai comandar o mundo.|Mas de que jeito ele vai comandar, isso eu não sei.
+1908 Morador>Tomara que a arma de magitecnologia não vire uma ameaça ao mundo...
+1948 Aprendiz de vendedor>O pagamento é lá no fundo.
+196e Freguês>Vim fazer compras. A guerra acabou, mas a falta de comida continua quase igual.
+19ca Moradora>Quando há guerra, a terra fica arrasada e a colheita sofre.|Passei fome quando era pequena e não quero isso para os meus filhos.|A guerra é uma coisa horrível...
+1a98 Mago>Mesmo com o fim da guerra, a pesquisa da arma de magitecnologia continua.|Ela é necessária para o futuro da humanidade.
+1b18 Homem>Midgards quer ampliar a pesquisa das armas de magitecnologia, mas eu sou contra.|Um dia, aquilo vai ser uma ameaça ao mundo.
+1bb0 Soldado>Deixei o exército.|Onde será que vou arrumar emprego?
+1bf2 Velhinha>Até que enfim chegou a paz!|Agora, se vierem muitos turistas, não peço mais nada.
+1c5c Menina>Quero ouvir mais histórias!
+1c80 Menina>Mamãe, conta uma história?
+1caa Mãe>Estou contando uma história antiga para ela dormir.|Façam silêncio, está bem?
+1d14 Mãe>Então, vou continuar.|O soldado seguiu sem parar rumo ao lado de fora da barreira.|Mas o rei insistia em persegui-lo.|O soldado fugiu, fugiu...|...até que despistou o rei e conseguiu sair da barreira.|E o mundo lá fora não era o inferno que ele imaginava.|Diziam que era cheio de veneno e que nem a luz do sol chegava lá. Mas era tudo diferente.|As borboletas dançavam, os cervos descansavam à beira da água... O soldado achou que estava no céu.|Com o passar dos anos, fora da barreira, o mundo tinha voltado a ser lindo como antes.|O soldado libertou o espírito.|E ficou olhando para sempre o espírito voltar para o céu...|Fim.|Agora, boa noite.
+207c Mãe>Vamos, durma logo.
+20a2 4>I-incrível...|Com isso, nem Dhaos resiste!
+20fa Soldado>É g-grave!!|Parece que a arma de magitecnologia não funciona mais!!|4>O quê?!|Então era mesmo impossível dominar a magia com a ciência?
+21b4 3>Ai, isso não importa! O que a gente vai fazer?!|O inimigo está chegando!
+220a 4>Ah, droga!|Se {1} estivesse aqui...
+2242 4>{1}, você está bem?|2>{1}?|Que bom...
+2292 1>Desculpem a preocupação.|3>{1}, que cavalo é esse?|Que coisa mais linda!|1>Depois eu conto!|Vamos direto atacar o chefe inimigo!|Eles devem achar que nós não podemos voar!|3>Ah, espera, eu também vou!|1>Mas, com essa vassoura...|3>Acho que não voo por muito tempo, mas é melhor do que você ir sozinho, né?
+2408 Pégaso>Darei mais força à sua vassoura, por algum tempo.|Quanto mais aliados, melhor, não é?|1>Obrigado, Pégaso.|Pégaso>E use a <8:bf>.|Espadas e machados não servem para lutar a cavalo.
+2500 Agora vai começar a luta aérea./Quer salvar?
+2536 1>Certo, vamos!!
+2552 1>Obrigado, Pégaso.|Pégaso>Não há o que agradecer. Só cumpri a ordem do meu mestre.|Como prometido, levo de volta a <8:bf>.|Adeus.
+2600 Raizen/{1}, {3}, vocês estão bem?!|{1}/Sim, conseguimos derrotar o chefe.|{1}/Sem comando, a tropa aérea inimiga recuou.|Raizen/Peço perdão, de verdade.|Raizen/Se o nosso exército fosse mais forte, vocês não passariam por isso...|{1}/Raizen... Não desanime.|Raizen/Eu agradeço. Sua Majestade também deve estar feliz.|Raizen/Em breve vocês receberão medalhas.|{4}/Não, ainda é cedo para isso.|{1}/É melhor não descuidar até derrotarmos Dhaos.|Raizen/Sim, é verdade.|Raizen/Mas o inimigo não vai se mover por algum tempo.|Raizen/Hoje, descansem bem.|Raizen/Antes disso, tomem...
+286e 1>Isto é um livro de magia!|Raizen>Estava na mesa de Edward, no laboratório.|Junto com uma carta.|<6:2>{1} leu a carta de Morrison.
+2910 Se estão lendo esta carta, é porque caí antes de cumprir o meu ideal.|A Sua Majestade e ao senhor Raizen, peço perdão de coração.|Mas acredito que alguém dará continuidade a ele.|Dhaos disse uma vez...|"Se há mal neste mundo, não sou eu. Ele está dentro do coração de vocês, humanos."|Em certo sentido, ele deve ter razão.|Mas esse é só um dos lados.|Eu acredito nos humanos. Neles, que são metade do meu sangue.|Por isso, a quem seguir o meu ideal, confio todos os feitiços que conheço.|Dominem essa magia e usem-na para salvar o mundo.|/  Edward D. Morrison
+2b60 3>Morrison... Então era isso...
+2b98 {3} aprendeu <9:bd>.<6:0>|Raizen>Edward confiou a vocês a missão dele.|Lutem também por ele, que partiu primeiro.
+2c38     Com a morte dele,/    a história saiu dos eixos,/    e já não se sabia mais/    quem venceria a guerra.
+2ca8 1>Aaah, dormi bem!
+2cc8 1>Bom dia, {2}.|Hoje você acordou cedo.
+2cfe 1>{2}?
+2d10 4>Olá, bom dia...
+2d30 4>Hum, o que foi?
+2d4e 2>Eu estava pensando em um jeito de reviver Yggdrasil.|Será que a minha arte sagrada não poderia ajudar...?
+2dc0 2>Mas, com a força que tenho agora, não consigo.|4>E então?
+2e12 2>Quero pedir a ajuda de um unicórnio.|1>Unicórnio?|2>O unicórnio é o símbolo dos clérigos.|Deve existir um em algum lugar deste mundo.|4>Mas...|Mesmo que o encontremos, será que ele vai nos ajudar assim tão fácil?
+2f1e 2>Isso... eu não sei.|Não sei, mas...|1>Mas agora é a nossa única esperança, não é?|{2}, vamos!|Vamos procurar o unicórnio. Com certeza vamos achá-lo!
+2fe6 2>Obrigada, {1}.|4>Se está decidido, mãos à obra!
+3028 4>{3}, acorde!|Já é de manhã!
+305c 3>Ah♥, só mais um pouquinho...|4>Acorde logo!!
+309c 3>Como vocês acordam cedo!|O que foi que deu em vocês?
+30d8 1>Certo, vamos!!

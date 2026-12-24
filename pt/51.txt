@@ -1,3 +1,8 @@
+0000 Tristan>Os grandes talentos demoram a amadurecer.|A propósito, {1}, não há momentos em que você quer que alguém do grupo use uma técnica?
+0076 Tristan>Para essas horas, basta combinar antes qual técnica deve ser usada.
+00dc Os atalhos de técnica servem para pedir a mesma técnica várias vezes a alguém do grupo.|No menu Técnicas, durante a luta, aperte um botão de atalho (normalmente <9:207> ou <9:208>) para registrar a técnica.|Se ela precisar de alvo, escolha o alvo também.|Depois, na luta, aperte o botão de atalho e a técnica será usada assim que for possível.
+023e Tristan>Por mais forte que seja, um espadachim não vence sozinho.|Só juntando forças com os companheiros é que se luta de verdade.
+02d0 Tristan>Em tudo na vida, nada de arrogância.
 02fc 1>O que será isto?|2>Sinto um poder misterioso...|5>Vamos levar, por via das dúvidas.|1>É, pode ser útil para alguma coisa.|Vou guardar com cuidado.
 03ce Você obteve <8:33>.
 03ee 1>Parece que dá para mover esta estátua.|Ué?|Ela se mexeu agora mesmo...?
@@ -52,8 +57,20 @@
 19a0 ???>...termina a missão que a minha família herdou por gerações.
 19e0 Dhaos>Aquele brilho era a luz de um salto no tempo.|Responda...|Para onde os mandou?|Morrison>Acha que eu vou contar?!|Dhaos>Atrevido...|Não sei para que época os mandou...|Mas você ainda é fraco demais: nem consegue transportar a si mesmo.|Morrison>...|Droga!!|Dhaos>Hehehehe...|Apodreça neste lugar!!
 1b74 Dhaos>V-vocês?!|Morrison>Oh...|5>{1}...|1>Não vou deixar você fazer o que quiser com meus companheiros nem com o mundo!!|Dhaos>Hum, é o que eu quero.|Tenho uma missão que preciso cumprir!!|Não posso cair em um lugar como este!!
-0000 Tristan>Os grandes talentos demoram a amadurecer.|A propósito, {1}, não há momentos em que você quer que alguém do grupo use uma técnica?
-0076 Tristan>Para essas horas, basta combinar antes qual técnica deve ser usada.
-00dc Os atalhos de técnica servem para pedir a mesma técnica várias vezes a alguém do grupo.|No menu Técnicas, durante a luta, aperte um botão de atalho (normalmente <9:207> ou <9:208>) para registrar a técnica.|Se ela precisar de alvo, escolha o alvo também.|Depois, na luta, aperte o botão de atalho e a técnica será usada assim que for possível.
-023e Tristan>Por mais forte que seja, um espadachim não vence sozinho.|Só juntando forças com os companheiros é que se luta de verdade.
-02d0 Tristan>Em tudo na vida, nada de arrogância.
+1c8a 1>Conseguimos...?
+1ca8 Morrison>Cuidado, fujam!!
+1cd2 1>O q-que está acontecendo?!|Morrison>Acho que uma energia imensa foi liberada quando Dhaos reviveu!!|Não seria estranho a terra enlouquecer!!
+1da4 1>Rápido!!|O mausoléu vai desabar!!
+1dde Tristan/Oh, {1}, você está bem...|
+1e14 Tristan>Morrison, o que está acontecendo?!|1>Mestre Tristan, fuja logo!!
+1e84     Sem forças, Dhaos foi/    engolido pela lava/ e, com a queda do mausoléu,/      ele desapareceu.
+1edc {1}/Desculpe...|{1}/Ainda não consegui falar de você para {2}.|{1}/Veja esta árvore.|{1}/Foi {2} quem salvou esta árvore do mundo.|{1}/Depois de me despedir de {3} e {4}, eu volto aqui.|{1}/Até lá, espere por mim.|{1}/Então, até logo...
+1fec                E então...
+200a            O invocador {4}
+2024             A maga {3}
+203e      Chegou a hora do adeus/     aos dois companheiros/     de alegrias e tristezas...
+2080 Guardião do Tesouro>Carne fresca!!
+20ae Erro
+20b6 1>O q-que é isto?|Minhas feridas estão sarando!
+20ea HP e TP recuperados.
+2106 {1}/O que será este desenho?|{5}/Ei, {1}, tem uma coisa brilhando lá no fundo!

@@ -7,7 +7,7 @@
 54 Joia dos espíritos do vento. Permite falar com Yggdrasil
 55 Chave das portas da mansão de Demitel
 56 Permissão real de Alvanista para entrar nas ruínas da Mina Moria
-57 Emblema real de Alvanista. Permite entrar na aldeia dos elfos
+57 Brasão real de Alvanista. Permite entrar na aldeia dos elfos
 58 Carta de Lundgrom para Edward
 59 Anel de contrato quebrado, achado na Mina Moria
 60 Chave achada na caverna das areias quentes

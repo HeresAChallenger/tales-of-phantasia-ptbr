@@ -1,0 +1,121 @@
+0000 Aldeia dos Elfos
+000e Pousada "Elfo Inn"
+0024 Mercearia "A-B-C"
+003a Loja de Armas "Crepúsculo"
+0052 Loja de Variedades "Pôr do Sol"
+0068 Pousada sem nome
+0076 Mercearia sem nome
+0086 Loja de Armas sem nome
+0096 Loja de Itens e Farmácia sem nome
+00aa 1>Está trancada.|Parece ser um depósito.
+00e6 "As Propriedades das Ervas"|Existem muitíssimos tipos de ervas.|Entre eles, os mais populares são a segurelha, a sálvia, a lavanda e a verbena.|Dizem que, mergulhadas em um certo remédio, elas ficam vermelhas e se tornam ervas ainda mais fortes.
+01d2 "A Vida Longa dos Elfos e a Teoria da Evolução"|Os elfos vivem muito mais do que os humanos.|Acredita-se que isso se deva aos seus hábitos, sobretudo à alimentação.|A duração da vida, não só dos elfos, mas de todos os seres, tem muito a ver com a evolução.|Pais e filhos se parecem, mas há neles pequenas diferenças.|Elas são a ponta do processo que chamamos de evolução.|Essas pequenas diferenças, ao longo de dezenas de gerações, viram uma grande evolução.|Quando isso acontece, é sinal de que aquele ser ainda está em plena evolução.|Pensando assim, os elfos, que vivem mais, evoluem mais devagar.|Ou seja, são seres que quase não precisam evoluir e podem ser vistos como superiores.
+0446 Brambard>Já voltaram?|Bom trabalho.
+048e Elfo vigia>Ancião, prendemos uma invasora.|Brambard>Uma humana, entrando sem permissão?|Elfo vigia>Não. É que... ela é meio-elfa...
+052a Brambard>O quê?!!
+0548 ???>Ei, me larga!|Ora, ora, que moço bonito♥|Ah, não vá emboraaa!
+05cc 1>Essa voz é...
+05e8 4>{3}!|Eu não mandei esperar? Por que veio?!
+0640 3>Aaah, é que...|Anda, me desamarra logooo!|Eu não gosto dessas coisas esquisitas!|Brambard>Ela está com vocês?
+06e8 2>Soltem-na, por favor!
+071c Elfo vigia>Ancião, se abrirmos exceções, daremos mau exemplo!
+0768 Brambard>Meio-elfos que invadem a aldeia são condenados à morte, sem exceção.
+07aa ???>Espere, por favor!!
+07c8 ???>Por favor, perdoe-a, eu imploro!|Se vai matar essa menina, mate a mim no lugar dela!|Por isso...|Por favor!
+087e Brambard>...|Está bem.|Desamarrem-na.|Elfo vigia>Mas...
+0910 Brambard>É uma ordem.|Elfo vigia>...Entendido.
+095c ???>Me desculpe, {3}.|Me perdoe...|Me desculpe, de verdade...|Me desculpe...|3>Hã?|O que é isso, afinal?
+0a20 4>O que foi?
+0a36 Elfo vigia>O que é?|3>Por favor, me deixa ver aquela mulher de novo!|Elfo vigia>Não!|Agradeça por sair daqui com vida!
+0aee 3>Mamãe!!|Ei, está me ouvindo?!|Você é a minha mãe, não é?|Por favor, me deixa ver o seu rosto mais uma vez...|Por favor...
+0bbe 1>{3}...
+0bd8 Elfo vigia>Sinto muito, mas, com essa menina, vocês não podem entrar na aldeia.|Vão embora já.
+0c4e 1>Brambard, o que fazemos agora?|Brambard>Na floresta mais adiante fica Heimdall, a nossa terra sagrada.|Venham até a lápide negra que há lá.|1>E o que há nessa lápide?|Brambard>Explico tudo quando chegarem...|Os animais da floresta vão guiá-los.|Eu vou na frente e espero por vocês.
+0dd8 Elfo arqueiro>Pronto, o arco está terminado!
+0e08 Você obteve <8:d8>.<6:0>|Elfo arqueiro>Este é um arco sagrado, que os elfos fazem desde os tempos antigos.|Dizem que nunca erra o alvo, mas, no fim, tudo depende de quem atira.
+0ed0 Elfo arqueiro>Ainda não consertei o arco.|Espere com calma.
+0f24 Elfo arqueiro>Olá, são vocês!|Resolveram consertar aquele arco?
+0f88 Elfo arqueiro>Vocês são aventureiros?|É uma pena, mas não tenho armas para vender a vocês.|Aqui só há arcos de caça.
+103a {1}/Arcos?|{1}/Então, poderia consertar este?|{5}/Mas esse é...?!|{1}/Sim, {5}, é o seu arco.|{1}/Estava no lugar aonde {2} e eu chegamos quando fomos para o passado.|{1}/Achei que um dia seria útil.|{5}/{1}...|Elfo arqueiro/E então?|Elfo arqueiro/Vão querer o conserto?|Elfo armeiro/São 20.000 galds.
+11b2 Quer consertar o arco de {5}?
+11dc Elfo arqueiro>Se mudarem de ideia, voltem.
+120a Elfo arqueiro>O dinheiro não dá.|Quando juntarem o bastante, voltem.
+1260 Elfo arqueiro>Certo, então esperem um dia.|Hoje, passem a noite aqui na aldeia.
+12c8 Elfo lojista>Bem-vindo!
+12ea Elfo lojista>Muito obrigado!
+1314 Elfo farmacêutico>Bem-vindo! Temos bons remédios.
+134e Elfo farmacêutico>Obrigado!
+136c Elfa da pousada>Vocês são...|1>O que foi?|Elfa da pousada>Nada...|Vocês são os heróis de quem tanto falam?|1>Não, não somos heróis.|Somos só aventureiros.|Elfa da pousada>Tome...|Entregue à menina de cabelo cor-de-rosa, por favor.|Comigo isto não serve para nada...|1>Isto é uma vassoura?
+14fc Você obteve <8:f4>.
+151e Elfa da pousada>E também... isto...
+154c Você obteve <8:13c>.
+156e {1}/Então a senhora é mesmo a... de {3}...|Elfa da pousada/...|Elfa da pousada/Por favor, não me pergunte mais nada...|Elfa da pousada/Mudando de assunto...
+161c Elfa da pousada>Bem-vindo! Vai passar a noite?|São <10:48> galds por noite.
+1686 Elfa da pousada>Acho que o seu dinheiro não dá.
+16c0 Elfa da pousada>Fique à vontade.
+16e8 Elfa da pousada>Volte sempre!
+170c Elfa merceeira>Bem-vindo! Temos muitas comidas naturais da floresta.
+174c Elfa merceeira>Obrigada!
+176c Menino elfo>Estamos brincando de esconde-esconde!
+179c Menina elfa>Acheeei!|Menino elfo>Ai!|Ela me achou, viu só?!|Menina elfa>Então agora sou eu que me escondo!
+1842 Menino elfo>Droga, não atrapalhe!
+1872 Menino elfo>Estamos brincando de esconde-esconde!|Não atrapalhe!
+18c6 Menino elfo>Uuum, dois, trêêês...
+18f6 Menina elfa>Estamos brincando de esconde-esconde!|Vê se não atrapalha desta vez!
+1950 Menina elfa>Uuum, dois, trêêês...
+1980 Menina elfa>Estamos brincando de esconde-esconde!
+19ae Menino elfo>Acheeei!|Menina elfa>Aaah, que droga!|Ele me achooou!|Menino elfo>Então agora sou eu que me escondo!
+1a5a Menina elfa>Ai, não atrapalhe!
+1a86 Elfo>Será que meus filhos, que deixei em Venezia, estão bem...?|Não consigo parar de me preocupar.
+1af0 Elfa>Que tempo bom, não é?
+1b0c Elfo vigia>Podem passar!
+1b30 Elfo vigia>Há pouca gente, porque estão preparando a colheita do outono.|Mas as lojas estão todas abertas.
+1b96 Elfo vigia>Há pouca gente, porque todos saíram para caçar.|É uma caçada que dura bastante tempo.
+1c22 Elfo>Parece que a colheita deste ano vai ser difícil.|Dizem que nas florestas de Treant e de Ymir andam aparecendo monstros bem fortes.
+1cb4 Menina elfa>No fundo da Floresta de Treant existem uns troncos sagrados.|Servem para fazer arcos!|Sabia?
+1d4a Elfo>Brambard, o ancião desta aldeia, mudou muito.|Aproximar-se dos humanos? Tempos atrás, isso seria impensável...
+1df2 Homem>Trabalho no supermercado "Comilança", de Alvanista.|A aldeia dos elfos tem muita comida natural, e eu sempre venho fazer compras.|Mas é tão longe que só levo o que dura bastante, como conservas e remédios.
+1ee8 Criança elfa>Queria ir à capital, ao menos uma vez!
+1f22 Velhinha>Eu vim aqui para descansar.|É tão bom, há tanta natureza...
+1f9e Mulher>Vim pregar a nossa fé.|A deusa-mãe Martel ensina o amor à natureza, e isso é parecido com o que pensam os elfos.|Tenho certeza de que vão aceitá-la.
+2050 Elfo>Outro dia, fui como embaixador ao reino de Alvanista.|A princesa era lindíssima!
+20d2 Elfo>Mais gente e mais movimento podem ser bons para a aldeia crescer.|Mesmo assim, eu prefiro a aldeia tranquila.
+217a Elfo>Estamos discutindo o futuro dos elfos.|Se aceitamos os humanos, por que não aceitamos os meio-elfos?
+221a Elfo idoso>Estamos discutindo o futuro dos elfos.|Eu fui contra aceitar os humanos desde o começo!|Está aí: há cada vez menos animais nas florestas de Ymir e de Treant!|Aceitar os meio-elfos, então, de jeito nenhum!
+2322 Elfo jovem>Estamos discutindo o futuro dos elfos.|Para crescermos daqui em diante, acho que precisamos da força dos meio-elfos.|Eles passaram por muita coisa e têm um espírito forte.
+240e Brambard>A questão dos meio-elfos, quero discutir com calma quando o mundo estiver em paz.
+247a Brambard>São vocês!|Há quanto tempo! A última vez foi...|...há uns 150 anos, não foi?|1>A-acho que sim...|A noção de tempo dele é bem diferente...
+255e Brambard>Eu gostaria que vocês também me ouvissem...|Podem me dar um pouco do seu tempo?
+25ea Brambard>A aldeia mudou bastante, não acham?|Depois que vocês trouxeram a paz de volta, há 150 anos, eu passei a pensar diferente.|Vi que, entre os humanos, também há quem nos compreenda...|O rei de Alvanista era um deles.|Ele se interessou muito pela nossa cultura e ajudou a melhorar a posição dos elfos.|4>Entendo.|Mas parece que vocês ainda não aceitam os meio-elfos, não é?|Brambard>É que alguns temem repetir os erros do passado.|4>Erros do passado?|Brambard>A arma de magitecnologia.|Vocês sabiam que a maioria dos cientistas de Midgards era de meio-elfos?|4>Os cientistas de Midgards?!|Mas lá não havia quase nenhum contato com os elfos...|Brambard>Sim, isso mesmo.|Nós, elfos, não buscamos mais força do que o necessário.|Usar a magia para a guerra é, para nós, uma violência imperdoável.|Mas o modo de pensar dos meio-elfos é mais próximo do dos humanos.|A magia se torna uma arma poderosa.|E o que acontece quando os humanos têm essa arma...|...vocês viram com os próprios olhos.|A magitecnologia quase fez Yggdrasil secar.|E esse perigo ainda não acabou.|2>Mas...!|Não acho que todos os meio-elfos pensem assim.|{3}, por exemplo...|Brambard>...Pode ser.|Afinal, nem todos os meio-elfos do mundo ajudaram Midgards.|Como povo que também domina a magia, talvez devêssemos tê-los guiado.|Seja como for, vamos pensar outra vez nos meio-elfos.|2>E talvez a magitecnologia nem sempre gaste mana de forma antinatural.|Por exemplo, os Rheabirds, ou uma pequena lâmpada...|Será que não existem usos assim também?|Brambard>É verdade.|Obrigado. Acho que uma boa ideia está a caminho.
+2eac Elfo>É melhor mesmo sairmos daqui, pelo bem do nosso bebê.
+2ef6 Mulher>Como seria bom viver aqui com você...
+2f36 4>Que lápide mais estranha...
+2f5e Ninja>Quer que eu use a minha força para transportá-los até a vila ninja?
+2f98 Ninja>Então, vamos!
+2fb4 Ninja>Estarei sempre às ordens.
+2fe4 Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+307c Cozinheiro>Vou lhe ensinar este prato!
+30a2 Você aprendeu a cozinhar Taça de Frutas.
+30da Cozinheiro>Oh, que lástima!
+3100 Cozinheiro>...Na verdade, eu tenho dois "Maravilhosos Mundos do Sabor".|Não quer conhecer o meu "outro mundo"?
+3182 Cozinheiro>Vamos, eu lhe ensino este prato!
+31ae Você aprendeu a cozinhar Salada de Legumes.
+31e4 Cozinheiro>O meu outro mundo espera por você!
+321a Cozinheiro>Tem feito taça de frutas e salada de legumes?
+3256 Elfo vigia>Quem são vocês?!|Aqui só os elfos podem entrar!
+32c0 4>Não está vendo este <8:39>?|Queremos falar com o ancião.|Elfo vigia>É o brasão do reino de Alvanista...|Perdão. Venham por aqui.
+3390 Ancião>Desculpem a demora.|Muito prazer. Eu sou Brambard, o ancião.
+3404 {4}/Eu sou {4}, e estes são {1} e {2}.
+3430 4>Vou direto ao assunto. Pode dar uma olhada nisto?
+346c Brambard>São Anéis do Pacto.|Mas, pelo que vejo, estão quebrados...|1>Viemos porque ouvimos dizer que há um jeito de consertá-los.|Brambard>Entendo...|Vamos precisar da força da lápide.|Estarei no norte da aldeia. Lá explico os detalhes...
+35b0 1>Parece que aqui não dá para consertar.|4>Pelo jeito, não.|Ele falou de uma lápide...|1>Vamos até lá.
+3642 Elfo arqueiro/Não me digam que isso aí é um tronco sagrado!|Elfo arqueiro/Querem que eu o use para reforçar <8:d8>, que consertei outro dia?
+36d2 Elfo arqueiro>Certo, esperem um pouquinho.
+3702 Elfo arqueiro>Pronto!|Modéstia à parte, este arco é incrível!
+3766 Você obteve <8:db>.
+3786 Elfo arqueiro>É mesmo? Que pena...
+37b2 Elfo arqueiro>Já ouviu falar do tronco sagrado?|Dizem que é o melhor material para arcos, mas só existe no fundo da Floresta de Treant.|Contam que, antigamente, dava para ir até lá pela lápide...|...mas o fundo da floresta era perigoso, e selaram a entrada.
+38fa 1>Um baú de ferro!|
+391a Elfo arqueiro>Não toque nisso!|
+3940 1>D-desculpe...|Elfo arqueiro>Não, tudo bem... Desculpe ter gritado.
+39a6 1>É melhor não tocar...

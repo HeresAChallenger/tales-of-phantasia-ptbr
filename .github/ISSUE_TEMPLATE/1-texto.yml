@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Obrigado por ajudar! Por favor, não envie a imagem do jogo nem links para ela. Falas em japonês **depois** do aviso "FIM DO TRECHO TRADUZIDO", nomes de monstros em japonês e os quatro ícones do menu de combate já são conhecidos e não precisam de relato.
+        Obrigado por ajudar! Por favor, não envie a imagem do jogo nem links para ela. Nomes de monstros em japonês e os quatro ícones do menu de combate já são conhecidos e não precisam de relato.
   - type: textarea
     id: apareceu
     attributes:
@@ -30,6 +30,6 @@ body:
     id: versao
     attributes:
       label: Versão da tradução
-      value: beta 1
+      value: beta 2
     validations:
       required: true

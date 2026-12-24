@@ -1,0 +1,95 @@
+0000 Escola de Esgrima Miguel
+0012 Igreja de São Lenios
+0022 Loja de Armas "Garra do Tigre"
+0036 Pousada "Miguel Inn"
+004e Loja de Variedades "Benjamin"
+0066 Cidade de Miguel
+0074 Padre>Viver como gente, junto à natureza, tal como se é. Esse é o ensinamento da deusa-mãe Martel.
+00d2 Irmã>Vocês estão de viagem?|Que Deus os proteja.|1>Obrigado.
+013a Armeiro>Bem-vindo!
+0154 Armeiro>Valeeeu!
+0174 Dono da pousada>Bem-vindo! São <10:60> galds por noite.|Vai passar a noite?
+01dc Dono da pousada>Fique à vontade.
+0204 Dono da pousada>Desculpe, o seu dinheiro não dá.
+0236 Dono da pousada>Volte sempre!
+0256 Senhor>Ah, que vontade de pescar...
+027c Lojista>Bem-vindo!
+0294 Lojista>Valeu!
+02aa Atendente>Hã? Esta estátua?|Está à venda. Custa 100.000.000 de galds, mas ninguém compra!
+0324 1>Esta não é...|...a estátua que ficava na pousada da vila de Toltus?|5>...É, sim.
+038c Moradora>(murmúrio... murmúrio...)
+03a8 Moradora>Martel, por favor, proteja o mundo...
+03e4 Aluno>A escola é apertada, por isso treino aqui fora.
+0418 Aluno>Dizem que, no tempo do antigo mestre Miguel, a escola era muito maior.
+046e Menina>Na capital, Euclid, parece que há torneio de luta quase todo dia.|Dizem que é para achar um guerreiro que derrote Dhaos.
+04fa Homem animado>Garra, garraaa!!
+051a Morador>Por aqui há poucos monstros. Ainda bem!
+0552 Menino>Eu quero ser cientista!|Quero trabalhar no laboratório de ciências de Euclid.
+05ae Recepcionista>Bem-vindo à Escola de Esgrima Miguel!|Quer se matricular?|Ou prefere só assistir?|Também temos aula experimental!
+063a 1>Escola de Esgrima Miguel...|{1}/(Será que fui eu, de volta ao passado, que a fundei?)
+068e Recepcionista>Bem-vindo à Escola de Esgrima Miguel!|Então, vai se matricular?|1>N-não, obrigado...
+06f8 Instrutor>Ultimamente, temos cada vez mais alunos.
+072a Instrutor>Muita gente vem por causa do torneio de luta de Euclid.|Parece que o prêmio do campeão é dos bons.
+079a Aluno>Hiá!
+07b0 Aluno>Hop!
+07c6 Aluno>Há!
+07da Aluno>Corre um boato...|Alguém teria visto o espírito <9:d8> na Floresta de Treant.|Eu achava que ele era só uma lenda da civilização antiga...|Será que existe mesmo...?
+08b4 Instrutor>Você tem um belo braço!|Não quer treinar mais aqui?|Agora está com desconto.
+0928 1>Não, obrigado.|Instrutor>Então, não quer comprar este livro de técnica secreta?|Agora está barato: 20.000 galds.|<6:2>Quer comprar o livro de técnica secreta?
+09c8 Instrutor>Ah, que pena...
+09e6 Instrutor>Parece que o seu dinheiro não dá.|Mais desconto do que isso não posso fazer.
+0a2c {1} aprendeu <9:9f>.<6:0>|Instrutor>Obrigado!|Continue treinando e fique forte como eu!
+0aa6 Menina>Está vendo, vovô? Quem mandou exagerar?|Ele não desistia de entrar no torneio de luta.
+0b2a Velhinho>Ai, ai, ai...|M-minhas costas...
+0b6e Velhinho>Aquilo foi útil?
+0b96 Velhinho>Não se deve exagerar...
+0bc2 Velhinho>Oh, você usa espada, não é?|Então, fique com o que está naquela cômoda.|Do jeito que estou, eu ia mesmo jogar fora.
+0c76 Menino>Ei, você não me pega!
+0c9e Menina>Não pode correr dentro da pousada!|E você também não pode correr, viu?
+0cfa Mago>Dizem que neste mundo há magias e invocações seladas desde a antiguidade.|Eu queria ver uma vez...
+0d68 Mago>Como será que elas são...?
+0da6 Mago>Ué? Você também é maga?|Quer este livro de magia?|Não é das magias mais fortes, mas...
+0e26 {3} aprendeu <9:c7>.
+0e48 Pessoa de manto>Olá!|Está na moda, ultimamente, juntar <6:2>peças de coleção<6:0>.|Não quer saber mais sobre as <6:2>peças de coleção<6:0>?
+0efc Pessoa de manto>Peças de coleção, como diz o nome, são para juntar e se divertir.|São os itens com o sinal de copyright na frente do nome.|Como são feitas para colecionadores, as lojas pagam uma ninharia por elas.|Mas, para quem gosta, são irresistíveis~
+1046 Pessoa de manto>Para juntar peças de coleção, o importante é trocar!
+1084 Pessoa de manto>Tomem, é para vocês.
+10b6 Você obteve <8:189>.
+10d6 Pessoa de manto>Acho que seria bom ouvir, para o futuro...
+1126 Cozinheiro>Tem feito carne com batatas?
+114c Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+11e4 Cozinheiro>Vou lhe ensinar este prato!
+120a Você aprendeu a cozinhar Carne com Batatas.
+123e Cozinheiro>Oh, que lástima!
+1264 1>A vila mudou, mas esta ponte continua aqui...
+12a2 1>Isto é...|É um livro de técnica secreta!
+12d4 {1} aprendeu <9:94>.
+12f2 Aluno>Não atrapalhe, por favor!|É perigoso!
+1330 5>Então este...|...é o futuro de Toltus?|Harrison>Esta cidade se chama Miguel.|1>Miguel...|A cidade tem o nome do meu pai?|Harrison>Não se sabe por quê, mas Dhaos não ataca este continente, o sul de Euclid.|Por isso, por aqui vocês devem estar seguros.
+1472 4>E Venezia, está bem?
+149c Harrison>Sim.|Primeiro, vamos de navio até Alvanista.|Quero que encontrem Sua Majestade e ouçam o que ele tem a dizer.|Vou na frente até <6:2>Venezia<6:0>, para arranjar o navio.|Venham quando estiverem prontos.|E levem isto.|É o mapa-múndi desta época.
+1606 Você obteve <8:90>.
+1626 1>Certo! Daqui em diante, vamos sempre juntos, os cinco!
+165c Agora o grupo tem cinco pessoas, mas só quatro podem lutar.|Para trocar os membros, use a opção Formação do menu.|Quem está do quinto lugar em diante também ganha experiência, mas sem o bônus dos selos (experiência x1,5 ou x2).
+1766 Cidade de Miguel
+1774 1>Escola de Esgrima Miguel...|Será que fui eu, de volta ao passado, que a fundei?
+17c8 Miguel>Chutes da Andorinha!!
+17e4 1>Uau! Incrível! Incrível!
+1808 Miguel>Esta técnica se chama Chutes da Andorinha.|1>Incrível! Incrível!|Você é demais, pai!!|Miguel>Você acha?|1>Acho! Pai, faz uma mais incrível ainda!
+18bc Miguel>Hum, deixe-me ver. Agora...|Maria>Ora, o que vocês dois estão fazendo?
+1910 1>Mãe!
+1924 1>O papai é incrível! Ele fez pá! Pá! E pááá!|Maria>É mesmo?
+1976 Maria/Estava mostrando as técnicas para {1}?|Miguel/Sim. Logo vou ensinar esgrima, então achei bom mostrar ao menos os movimentos.|{1}/Pai!/Quero ver uma mais incrível!|Miguel/...E acabei caindo nessa conversa.|Miguel/Acho que me empolguei um pouco.|Maria/Então, chegou a hora de {1} aprender a usar a espada?|Miguel/Sim. Quanto mais cedo começar, melhor.|Miguel/Assim se aprende bem.|Miguel/Além disso...|Miguel/Um dia, {1} também vai ter que proteger o pingente do selo...|Maria/...É verdade...|{1}/Pingente?|Maria/Sim. Um dia eu mostro para você, {1}.
+1bd2 1>Hum... Mas, pai, eu quero ver uma técnica mais incrível!|Miguel>Mais incrível, é...? Hum...
+1c46 Miguel>...Esta eu também ainda estou treinando...|...Lá vai!|Técnica secreta!! Corte Voador do Vazio!!!
+1ccc Miguel>...Que tal?
+1cec 1>Incrível! Incrível! Ficou em pedacinhos!
+1d26 Miguel>Ainda falta muito...
+1d4a 1>...
+1d64 Maria/O que foi, {1}?|{1}/Pai...
+1d94 Miguel/Hum?|{1}/Se eu treinar, também vou conseguir fazer isso?|Miguel/C-claro! Vai, sim!|{1}/Sério?|Miguel/Sério! Se treinar bastante, vai ficar mais forte do que eu!|{1}/Então vou treinar um montão!|Miguel/Muito bem! Eu também vou treinar bastante até aperfeiçoar esta técnica!|Miguel/E aí eu ensino para você, {1}!
+1ef2 1>Tá!
+1f04 1>...Pai... Mãe...|Chester>{1}?
+1f52 1>Ah... Desculpe, não é nada.|5>É mesmo...?
+1f9c 1>...Aquela técnica...|Ele me mostrou outras vezes, depois daquele dia...|Será que um dia eu também vou conseguir usá-la?|...
+2030 {1} recebeu o título "<9:188>".

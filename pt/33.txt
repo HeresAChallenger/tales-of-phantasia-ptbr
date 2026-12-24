@@ -1,0 +1,170 @@
+0000 Vila Ninja
+000a Casa do Chefe
+0014 Loja de Tudo "Kurikinton"
+002e Ranzou/Deixo {6} aos seus cuidados.|Ranzou/Tudo é o destino de quem nasce em uma família ninja.|Ranzou/É a lei severa que sustenta a arte ninja.
+00b0 Ranzou/Ah, {6}, tome isto.|Ranzou/Use-o para ajudar a todos.
+00fa Você obteve <8:16a>.|<6:0>{6}/Vou usá-lo com gratidão.
+014c Ranzou/Aliás, {6}...|Ranzou/Um dia, você também vai herdar esta vila. É o seu destino.|{6}/Sim, senhor!|Ranzou/Já ouviu falar da Caverna da Provação, não?|{6}/Sim.|Ranzou/Quando achar que está forte o bastante, desça ao <6:2>poço da vila ninja<6:0>.
+022e Ranzou/{1}, que bom que veio.|Ranzou/Devo-lhe muito pelo que fez pelos pais de {6}...|{1}/Não...|{1}/Foi praticamente por minha culpa que eles morreram...|Ranzou/Não diga nada.|Ranzou/O nosso clã não guarda rancor. Pelo contrário...|Ranzou/Você salvou a alma deles, e é assim que o recebemos.|{1}/Ranzou, ouvir isso me alivia um pouco.|Ranzou/Este é mais um presente do nosso clã.|{1}/Hã? Isto é...|Ranzou/Sim, um livro de técnica secreta.|Ranzou/Foi um viajante de roupas estrangeiras que o deixou conosco.|Ranzou/Só estou cumprindo as palavras dele.|{1}/Como assim?
+04b6 Ranzou/"Quando o mundo estiver em crise, um espadachim virá aqui."|Ranzou/"Se ele quiser de verdade salvar o mundo, deem-lhe isto."
+0538 Ranzou/Foi isso que o viajante deixou dito.|Ranzou/E então você apareceu.|Ranzou/Creio que é você, {1}, quem merece ter este livro.
+05ce {1} aprendeu <9:9c>.<6:0>|Ranzou>E agora, um pedido.|Poderiam levar {6} com vocês?
+065c {6}/Eu também peço, por favor.|{6}/Vocês me ajudaram tanto...|{6}/Quero retribuir.|{6}/E procurar os meus pais, que era o meu objetivo, já não é mais preciso.|{6}/Posso até atrapalhar, mas quero fazer o que estiver ao meu alcance.|{6}/Dizer que é pelo mundo talvez seja exagero...|{1}/{6}...|{3}/Vem com a gente!|{2}/Vamos nos esforçar juntas!|Ranzou/{6}, seja a força deles.|Ranzou/{1}...|Ranzou/O nosso clã inteiro, não, o mundo inteiro torce por vocês.|{1}/Sim! Vou me esforçar para corresponder a todos.|Ranzou/Muito bem. Continuem firmes.
+08da Ranzou>Aliás, antes de partir...|Que tal curar o cansaço na fonte termal?
+0934 Ranzou/Conto com vocês.|Ranzou/E, pelo que apuramos...|Ranzou/...alguém parecido com os pais de {6} foi visto perto de <6:2>Euclid<6:0>.|Ranzou/Parece que {6} também vai até lá investigar.
+0a0a 6>Ouçam o que o meu avô tem a dizer, por favor.|Ele quer agradecer pelo que fizeram pelos meus pais.
+0a66 6>Meu pai e minha mãe devem estar vivos em algum lugar.|Eu também vou procurá-los por toda parte.
+0ad4 Macaco>Uquiii!
+0ae8 Omiyo>Estou colhendo chá.|Nada como um bom chá verde!
+0b2e Osono>Vocês são de outro país?|Como conseguiram chegar aqui?|Aqui temos ferramentas raras.|Antes era só na troca, mas agora também aceitamos galds.
+0c00 Shinzou>Para um ninja, a rapidez vem em primeiro lugar!
+0c20 Oshin/{6}, eu nem sei o que dizer...|{6}/Eu estou bem, não se preocupe...
+0c94 Oshin/{6} perdeu os pais... Tomara que não esteja muito triste...
+0ce0 Oshin/Coitada da {6}...|Oshin/Tomara que ache logo os pais dela.
+0d32 Kanzou>Os produtos típicos daqui são chá, missô e konjac.|Mas o missô é raríssimo, então custa caro!
+0dae Oshizu/{6} tem só 11 anos, mas é muito responsável!|Oshizu/Dizem que um dia ela vai chefiar esta vila.
+0e2c 6>Eu...? Que nada...
+0e50 {6} recebeu o título "<9:1da>".
+0e7a Okayo/Olá, {1}, o Campinhão!
+0eaa Okayo>Eu tenho uma queda por homens fortes!|Dizem que, em outros países, um homem forte se chama "campinhão"...
+0f3c 1>Bem, acho que esse sou eu.|Okayo>Aaah! Sério?!
+0f7e Okayo/{1}, você é mesmo um "campinhão"!|Okayo/Que emoção!|Okayo/Tome, é para você.
+0fea Você obteve <8:183>.
+100a Okayo/{1}, você é um campinhão?|Okayo/Hum, será mesmo...?
+1058 Okayo>Ah, como eu queria conhecer um campinhão...
+108e Osayo>Vou lhes contar uma historinha desta vila.|Era uma vez um velhinho e uma velhinha que moravam aqui.|O velhinho foi ao rio lavar roupa, e a velhinha foi ao monte cortar lenha.|Ué, era o velhinho no monte e a velhinha no rio?|Ai, ai, ficar velha não é fácil...
+11d8 Kinzou>As armas e armaduras dos ninjas são únicas.|Por isso, muitas só servem para eles.
+1230 Jinzou>O ninja não só colhe informações: ele também é um guerreiro que luta de muitas maneiras.|Usa invocação para chamar um sapo gigantesco...|...e artes ninjas como a do fogo e a da água...|Ninguém é mais rápido do que ele, e ele é ótimo com armas de arremesso.
+1348 Ochiyo>A mulher ninja se chama "kunoichi".|É que as letras "ku", "no" e "ichi", juntas, formam o desenho da palavra "mulher".
+13cc Suizou>O treino de um ninja é longo e severo, podem crer.
+1400 Otomi>Até cozinhar arroz é parte do treino. Não é fácil, não.
+1444 Oyone>Bem-vindo! O que vai querer?
+1478 Oyone>Muito obrigada!
+1492 Haizou>...Gente do nosso clã está sendo controlada e virou capanga de Dhaos.|Que coisa revoltante...|Mas será mesmo obra de Dhaos?|É que um companheiro disse que viu um monstro que era um olho gigantesco...
+158e Okyou>Se ocês num derrotá Dhaos logo, o trem vai ficá feio!|Mas que dureza a docês, hein?|Tô na torcida, viu?
+1632 Ofuyu>Fazer missô dá trabalho e leva tempo, por isso não dá para levar vários.|Quando usar o que tem, volte aqui.
+16b8 Ofuyu>O missô para o oden com missô só se acha nesta vila.|Fazer missô dá trabalho e leva tempo, por isso é um pouco caro.|Deixe-me ver. Em galds, acho que dá uns 80.000.|<6:2>Quer comprar missô?
+17ac Ofuyu>É que missô é artigo de luxo...
+17d6 Ofuyu>O dinheiro não dá...
+17fa Você obteve missô.<6:0>|Ofuyu>Faça um oden bem gostoso!
+1842 Ofuyu>Eu sou boa em fazer oden!|Já sei, vou ensinar a receita para vocês também.
+18b8 Você aprendeu a cozinhar Oden com Missô.|O oden com missô não ganha bônus de habilidade, então qualquer personagem chega a cinco estrelas cozinhando uma única vez.
+1966 ???>Eu sou pintor.|Pintor>Mas...|Não consigo pintar aquele quadro que me faça dizer: é este!!|O que devo fazer?|E ainda preciso ganhar o meu sustento...
+1a26 Pintor>Que tal o meu quadro?
+1a46 Pintor>Ah, não quer comprar o meu quadro?|Pode ser por 30.000 galds.|<6:2>Quer comprar?
+1ab6 Pintor>Entendo...
+1ad2 Pintor>O seu dinheiro não dá.|Desculpe, mas não posso baixar mais o preço...
+1b2c Você obteve uma gravura ukiyo-e.<6:0>|Pintor>Obrigado, me ajudou muito!
+1b70 6>Se vão embora, eu os acompanho.|
+1b96 Até onde quer ir?/<6:2><5:0>1. Floresta de Treant (vila)/2. Aldeia dos elfos/3. Entrada da Floresta de Ymir
+1c02 6>Fiquem à vontade.
+1c26 3>Então eu vou na frente e espero na entrada da Floresta de Ymir, tá?|Até já!
+1c8a 6>Então, vamos.
+1caa Todos se recuperaram por completo.
+1cc6 {6}/Bem-vindos à vila ninja.|{6}/Na verdade, quero pedir um favor a vocês.|{6}/Falem com o chefe da vila ninja... ou seja, o meu avô.
+1d5a 6>Meu avô está lá no fundo.|1>Esta é a casa do chefe...?|4>Como direi... É uma casa com um clima bem próprio...
+1dd6 1>O q-que é istooo?!|5>Ei, ei...|4>Há lanças de bambu no fundo do buraco...
+1e32 6>D-desculpem!|Por precaução, há muitas armadilhas dentro de casa.|3>Essas coisas a gente avisa antes!
+1ecc 5>Ah, faça-me o favor!|1>A-acho que agora não tem mais perigo.
+1f1a {4}/{1}, é melhor não descuidar.
+1f40 {2}/{1}!|{4}/Eu bem que avisei...
+1f78 {2}/{1}, você se machucou?|{1}/N-não...
+1fbc ???>Mil desculpas.|Eu sou o chefe desta vila...|...Ranzou Fujibayashi.
+2022 Ranzou>{6}!|Quantas vezes já lhe disse para desarmar as armadilhas quando vier visita?!|6>Desculpe...
+20ae 1>N-não se preocupem.|Ranzou>Mas, desse jeito, você vai pegar um resfriado.|Entrem na fonte termal.|Depois conversamos.
+214a 3>Eba! Fonte termal, fonte termal♥
+216c Ranzou>E então?|Refrescante, não é?|1>Sim, muito obrigado.|Ranzou>É uma pequena gentileza para os heróis que vão salvar o mundo.|Ouvi os boatos. Não façam cerimônia.|Dizem que viajam para derrotar Dhaos, o senhor dos monstros...|4>Como sabe disso?|Ouvi dizer que aqui quase não há contato com o mundo lá fora...|Ranzou>É claro.|O nosso clã vive à sombra dos grandes países.|Na aparência, vivemos isolados, mas fazemos para eles serviços secretos.|1>Secretos?|Ranzou>Em outras palavras, somos espiões.|O nosso ofício é colher informações às escondidas.
+23e2 5>Então a gente também foi investigado?|Isso não é nada agradável...|2>{5}...|
+246c {1}/{5}, assim já é demais!
+2492 4>Não, eu também penso assim.|Têm aparecido muitos ninjas a serviço de Dhaos.|Eu sentia que nos vigiavam.
+252c 6>Isso não é verdade!|Aquelas pessoas...|Ranzou>{6}, acalme-se.|Eu explico.
+25a0 6>Está bem...
+25b6 Ranzou>Na verdade, tenho um pedido a fazer.|1>Um pedido?|Ranzou>Parece que Dhaos rapta os nossos companheiros e faz lavagem cerebral neles, para que lutem por ele.|4>Lavagem cerebral...|Controle da mente...|Ele já não escolhe os meios...|Ranzou>Quem rondava vocês devia ser essa gente.|E tem mais...|
+2738 Ranzou/Os pais de {6} também sumiram, há dois anos.|{6}/...|Ranzou/Sei que vocês têm a missão de deter as maldades de Dhaos...|Ranzou/Mas poderiam procurar os pais de {6}?
+27fc Ranzou/O pai de {6} é o homem que escolhi para ser o próximo chefe.|Ranzou/Por isso mesmo, ele é forte.|Ranzou/Se um homem assim virou capanga de Dhaos...|Ranzou/...é triste demais.|Ranzou/Por favor, eu lhes peço...
+28c8 {1}/Não sei até onde podemos ir, mas vamos tentar.|{4}/Ai, ai, {1} tem mesmo o coração mole...
+2936 {3}/O que é isso? É esse o lado bom de {1}♥
+2972 Ranzou>O pai se chama Douzou, e a mãe, Okiyo.|Pelas nossas informações, alguém parecido com eles foi visto perto de Euclid.|Conto com vocês.|Ah, sim, levem isto.
+2a3e Ranzou>É a Muramasa, a espada secreta do nosso clã.|1>Tem certeza? Uma espada tão boa...|Ranzou>Não faz mal. Sem uso, é um tesouro jogado fora.
+2ade Você obteve <8:b6>.
+2afe 1>Olha só, então isto é uma fonte termal?|5>Tem um cheiro de enxofre...
+2b4c 4>Que maravilha...
+2b62 3>{2}, vem logooo!
+2b7c 2>Já vou!
+2b94 2>Que gostoso, não é?|3>É bom demais♥
+2bc8 {3}/Aaaaaaah!!!!
+2bec {2}/O q-que foi?!|{3}/Sabe, {2}...|{3}/Você é tão linda♥
+2c4c 2>Hã? Ah, n-não brinque comigo!|3>É que eu sou tão sem graça!|Que inveja...
+2cf0 {2}/{3}, um dia você também...
+2d1c {5}/Você ouviu?|{1}/Ouvi o quê?|{5}/A conversa de {3}!|{5}/Agora eu fiquei curioso...
+2d90 1>E-ei, pare com isso!|5>Ah, não custa nada...
+2dda 4>Como é bom ser jovem!|1>Não é hora de achar graça!
+2e2c 1>Eu já disse para parar...
+2e52 {2} e {3} receberam novos títulos.
+2e7e 1>É, fonte termal é mesmo muito bom.|5>Parece que o cansaço some todo de uma vez...|4>Sim, é como nascer de novo.
+2f0a {5}/...Hum? O que foi, {1}?|{1}/{5}, você.../Acho que você está mais forte do que antes.
+2f72 5>Você acha? Deve ser porque tenho treinado direto.|1>Nos braços e no peito, então, dá para ver muita diferença!
+2fe4 {3}/Ei, {2}, ouviu essa?
+300a {2}/O q-que foi...?|{3}/A conversa de {1}!|{3}/Agora eu fiquei curiosa!
+306c 2>É... Acho que isso não...|3>Relaxa, relaxa!|...Só os meninos podem ser curiosos? Não é justo!|2>Não é essa a questão...|3>Então, lá vou eeeu...
+313c {6}/{4}, a bebida está pronta.|{4}/Ah, obrigado.|{4}/Pode trazer até aqui.|{1}/{4}, você está bem à vontade, hein?
+31ca 1>...Ei, aaah!
+31ea 3>O-oi! Tudo bem com vocêsss?
+3218 {5} recebeu o título "<9:1ce>".
+3242 1>{3}?!|3>Hehe, cheguei antes de vocês!
+327c "Vós que buscais a provação, respondei a cinco perguntas."|"Pior que tudo é hesitar e confundir a resposta."|"Viver como gente ou viver como ninja: segui com o coração preparado."
+3312 "Raiva"/Sabei que ela tira o juízo.
+334c "Tristeza"/Sabei que ela é a fonte da fraqueza.
+3376 "Alegria"/Sabei que ela é a fonte da inveja alheia.
+33aa "Piedade"/Sabei que ela leva à vossa própria morte.
+33e6 "Riso"/Sabei que ele mostra a brecha do coração.
+341c "Não há uma só resposta. O que o vosso coração mandar, essa é a resposta."
+345e 1>Vamos descer pela corda.
+3480 1>Sem uma corda, não dá para descer.
+34a6 Daqui em diante, cinco provações vos esperam!|Só os ninjas podem seguir!
+34e0 6>Vou indo.|
+34fa 1>Nesse estado, não dá para lutar. Recupere-se primeiro.|6>...Está bem.
+3554 1>Tome cuidado...|
+3572 Aqui, {6} vai lutar sem a ajuda do grupo.|Mais à frente esperam os Ninjas da Provação. São cinco lutas. Vença todas!|Perder não é o fim do jogo, mas os Ninjas da Provação voltam.|Eles também voltam se você sair no meio. Vença as cinco lutas seguidas!
+36b6 Ainda não tens direito à provação!/Torna-te mais forte!
+36e6 Para a provação, {6} precisa aprender ao menos uma arte ninja além das que já sabia.|{6} aprende artes ninjas com pergaminhos, como {1} com os livros de técnica secreta.|Procure pelo mundo os pergaminhos de arte ninja.
+37bc Ninja>Eu te pergunto:|aquele que deves eliminar tem um filho. Aceitas eliminar também a criança?
+382a 6>Quem pode trazer desgraça depois deve ser eliminado...|Ninja>Muito bem.|Então, prova-o!
+389a 6>A criança não tem culpa...|Ninja>Não! Quem pode trazer desgraça depois deve ser eliminado.|Tola! Arrepende-te da tua fraqueza!
+3930 Ninja>Eu te pergunto:|teu senhor te ordenou que traísses teus companheiros. Aceitas cumprir essa ordem?
+39a0 6>Se é ordem do meu senhor, trair os companheiros também é o caminho ninja...|Ninja>Muito bem.|Então, prova-o!
+3a1a 6>Trair meus companheiros? Não consigo...|Ninja>Não! A ordem do teu senhor é absoluta.|Tola! Arrepende-te da tua fraqueza!
+3aae Ninja>Eu te pergunto:|em plena missão, alguém que passava por acaso te viu. Aceitas eliminar essa pessoa?
+3b26 6>Um ninja vive oculto. Se foi visto, tem que eliminar quem o viu...|Ninja>Muito bem.|Então, prova-o!
+3b98 6>Não gosto de matar em vão...|Ninja>Não! Um ninja não pode ser descoberto.|Tola! Arrepende-te da tua fraqueza!
+3c14 Ninja>Eu te pergunto:|descobriste que teu senhor comete um crime. Aceitas denunciá-lo?
+3c80 6>Mesmo sendo o meu senhor, um crime não se perdoa...|Ninja>Não! Não cabe ao ninja julgar. Só lhe cabe obedecer.|Tola! Arrepende-te da tua fraqueza!
+3d2c 6>Por pior que seja o crime, não posso trair o meu senhor...|Ninja>Muito bem.|Então, prova-o!
+3da6 Ninja>Eu te pergunto:|terás que cruzar espadas com teus pais. Aceitas atacá-los?|6>I-isso...|Ninja>Responde! Estás preparada para isso?
+3e5a 6>Se esse... se esse é o destino de uma ninja...|Ninja>Muito bem.|Então, prova-o!
+3eca 6>Eu não quero atacá-los... Mas...|Ninja>Ridículo! Não serves para chefe.|Tola! Arrepende-te da tua fraqueza!
+3f46 Ninja>Esplêndido...
+3f5c Ninja>Novata! Treina e volta outro dia!
+3f80 6>Que lugar é este...?
+3f98 6>Esta carta... É a letra do meu pai!|"Que bom que você venceu a provação."|
+3ff2 "É uma pena, mas parece que você não entende o que é o caminho ninja."|"Porém, você tem o que há de mais importante, não como ninja, mas como gente."|"Enquanto não esquecer esse coração, terá o direito de ser a chefe que une o clã."|
+40e2 "Já não é preciso lhe dizer o que é o caminho ninja."|"Mas há uma coisa, só uma, que falta em você agora."|"Quando a entender, terá o direito de ser a chefe que une o clã."|
+41a0 "O caminho ninja é anular a si mesmo para que o seu senhor viva."|"Parece que você está começando a entender algo, do seu jeito."|"Mas ainda precisa de tempo para ser a chefe que une o clã."|
+4252 "Pegue a arma que está no outro baú e continue treinando."|"O caminho ninja é severo."
+42c0 Você obteve <8:f9>.
+42e0 6>Pai, mãe...
+42fc 6>Provação cumprida!
+4314 {6} ganha experiência por esta provação.
+434c SUBIU DE NÍVEL!
+4368 SUBIU DE NÍVEL!/NOVA TÉCNICA!
+439a SUBIU DE NÍVEL!
+43b6 SUBIU DE NÍVEL!/NOVA TÉCNICA!
+43e8 {6} recebeu o título "<9:1dd>".
+4412 1>{6}!
+442a 1>Você está bem?|6>Sim, acabou tudo.|1>Certo, então vamos voltar!
+448c 1>Quer voltar?
+44a0 1>Então, vamos voltar.
+44be 1>Então, boa sorte!
+44dc 2>Boa sorte!
+44f2 1>{6}!
+450a 6>{1}...|1>Vamos voltar, por enquanto.|6>...Está bem.

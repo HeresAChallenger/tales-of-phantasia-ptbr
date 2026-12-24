@@ -1,0 +1,104 @@
+0000 Pousada "Euclid Inn"
+001c Armas "Cavaleiro Sagrado"
+0036 Castelo de Euclid
+0046 Mercearia "Rei do Sabor"
+005a Armazém "Lenço na Cabeça"
+0070 Mercearia "Marion"
+0084 Armazém "Baby"
+0098 Armazém "Baby"
+00ac Menino>Mamãe, vamos logo ver o malabarista!
+00de Menino>Logo, logo vêm uns artistas viajantes para a cidade!|Mal posso esperar!
+012e Senhora>Quem sai de casa precisa cuidar bem da pele♥
+0164 Senhora>Não se entra assim na casa dos outros!|1>Ah, m-me desculpe...
+01c2 Dono da pousada>Bem-vindo!|Esta é uma pousada histórica, com mais de cem anos!|Vai passar a noite?|São <10:c> galds por noite, viu?
+026e Dono da pousada>Foi mal, freguês, mas o seu dinheiro não dá.
+02aa Dono da pousada>Então, fique à vontade!
+02d2 Dono da pousada>Valeu mesmo!|Volte sempre, viu?
+031e Moça>Licença, licença!|Estou fazendo a faxina!|Eu trabalho aqui meio período.|Pousada até que paga bem, sabia?
+03c2 1>Está dormindo...|E de olhos abertos...
+0402 Diretor da trupe>Olá!|Sou o diretor da trupe viajante Jaglin Run.|Esta cidade é grande e segura, então vamos trabalhar por aqui durante um tempo.
+04ac Atendente>Não quer aprender um pouco sobre <6:2>cozinha<6:0>?
+04e8 Atendente>Um ingrediente sozinho não serve para quase nada.|É <6:2>cozinhando<6:0> que ele mostra todo o seu efeito.
+0560 Com vários tipos de ingrediente, você pode combiná-los e cozinhar um prato de grande efeito.|Os pratos recuperam HP e TP do grupo todo, curam condições ruins e têm vários outros efeitos.|Usados sozinhos, os ingredientes têm estes efeitos:|<6:2>HP +1%: legumes e outros/<6:1>TP +1%: frutas/<6:3>HP e TP +1%: peixes, carnes e outros|<6:2>Os ingredientes não podem ser vendidos. Aproveite-os na cozinha!
+071a Atendente>É bom conversar também com aquele cozinheiro.
+0750 Atendente>Não desperdice comida!
+076a Dona de casa>Vejamos...|O que vou fazer para o jantar?
+07b8 Morador>Tenho um boato...|Dizem que um homem abandonou os Cavaleiros de Euclid e levou seus subordinados.|Mas é só um boato...
+0856 Velhinha>Nesta cidade não falta nada. É um bom lugar...|Antigamente era só uma terra abandonada, sem nada.
+08dc Garoto>Não aguento comer mais nada...
+0900 Garoto>Eu queria uma maçã...|<6:2>Quer comprar uma maçã para ele?
+0942 1>Desculpe, estou sem dinheiro.|Garoto>Você é pobre, né?
+0982 Garoto>Obrigado!
+099a 1>(Quantas será que ele pretende comer...?)
+09d4 Garoto>Estou com fome!
+09f2 Cozinheiro>Tem feito charuto de repolho?
+0a1c Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+0ab4 Cozinheiro>Vou lhe ensinar este prato!
+0ada Você aprendeu a cozinhar Charuto de Repolho.
+0b14 Cozinheiro>Quanto mais você cozinha, melhor fica!|As estrelas mostram o seu domínio na cozinha!|Com mais estrelas, o prato faz mais efeito. Pratique todos os dias!
+0bba Cozinheiro>Oh, que lástima!
+0be0 Morador>Ai, que fome!|O que será que eu como?
+0c22 Morador>Hoje à noite eu vou beber!!
+0c44 1>Ufa, peguei!
+0c5e 1>É r-rápido!!|<6:2>Ele fugiu.
+0c8c Armeiro>Olá, bem-vindo!
+0ca8 Armeiro>Valeu, obrigado!
+0cca 1>Com licença...|Armeira>...|1>COM LICENÇA!!
+0d24 Armeira>D-desculpe!|É que não tinha nada para fazer...
+0d6a Armeira>Bem-vindo!
+0d88 Armeira>Obrigada, volte sempre!
+0dac Lojista>Ai, que problema!|Parece que o meu bushbaby aprontou de novo.|Tenho pena de pôr coleira nele, mas preciso fazer alguma coisa...
+0e56 Lojista>Bem-vindo! O que vai querer?
+0e7e Lojista>Obrigado!
+0e96 Atendente>Bem-vindo! O pagamento é lá no fundo.
+0ecc Merceeiro>Olá, bem-vindo!
+0eec Merceeiro>Muito obrigado!
+0f0a Sentinela>Tudo em ordem!
+0f20 Sentinela>Isto aqui não é lugar para você.|Hã? Sobre os Cavaleiros Independentes?|Bem, até onde eu sei...|...quem assumiu o posto do antigo comandante, Miguel, foi Mars.|Ele também é um mestre da espada, à altura de Miguel, mas ultimamente ninguém o vê.|Dizem que está de cama, então deve estar em casa...|A casa de Mars?|Acho que fica no nordeste da cidade...
+10e0 Sentinela>Pode entrar à vontade.|Lá dentro estão abertas as inscrições para o torneio de artes marciais.
+1146 Sentinela>É proibido entrar aqui!|O que foi?|1>A ponte a leste de Euclid está quebrada e não dá para passar...|Sentinela>É, ela caiu no terremoto de um mês atrás.|Infelizmente, não há previsão de conserto.
+1232 Menino>O meu cachorro é incrível!|Ele canta!|<6:2>Quer ouvir a música?
+1286 Menino>É verdade, viu?!
+12a4 Menino>Então, escute só!
+12c6 Menino>E aí? Não é incrível?
+12e8 Morador>Você também vai entrar no torneio?
+130c Morador>Dizem que vem uma turma bem forte para o torneio.
+1346 Homem>O que eu faço...?|Será que participo...?|Mas deve doer...
+13b4 Moça>Ele é um indeciso...
+13dc Senhora>Ei, você viu o meu marido?|Francamente, sumir justo nesta correria!
+145c Quer contar?
+1472 1>Ele estava lá fora.|Acho que atrás da pousada.|Senhora>É mesmo? Obrigada!
+14d6 Senhora>Francamente...
+14f4 Senhora>Se encontrar meu marido, me avise.
+151a Trigêmea mais velha>Nós somos...
+1532 Trigêmea do meio>...as irmãs...
+154c Trigêmea caçula>...trigêmeas♥
+156c Sujeito estranho>Vou acabar com todos com o meu supergolpe mortal!!|São 30 golpes seguidos!!|Uoooooh!!!!
+15e6 Homem>Parece que no torneio pode usar armas.|Mas magia não vale.
+1640 Velhinho>Pena que não deixam usar os próprios itens de cura...|...Se bem que eu nem posso competir mesmo.
+16c8 Avaliador de títulos>Eu sou aquele que avalia os títulos.
+18f4 Morador>Parece que Venezia está em apuros.|Não que a cidade tenha sumido, claro.
+196a Esposa de Mars>Aonde será que foi o meu marido?
+19b0 1>A senhora por acaso é...|Esposa de Mars>Sim, sou a esposa de Mars.|Você sabe onde está o meu marido?|1>Ah, não. Um soldado do Castelo de Euclid me falou desta casa.|Miguel, meu pai, já foi comandante dos Cavaleiros Independentes.|Vim porque soube que Mars assumiu o posto dele.|Esposa de Mars>Que gentileza a sua...|Mas o meu marido, bem...|...está desaparecido.|1>Desaparecido?|Esposa de Mars>Há uns três meses, ele vestiu a armadura no meio da noite, saiu e nunca mais voltou.|Achei que fosse trabalho, mas...|...ele nem apareceu no castelo. E continua desaparecido.|1>Entendo...
+1cb0 Senhora>Ora, olá!
+1ccc Homem>Ah, eu também queria ganhar uma bolada no comércio.|Um velho amigo meu se deu bem vendendo mercadorias de fora.|Agora é até diretor!
+1d6e Atendente>Bem-vindo!
+1d88 Atendente>O que foi, freguês?
+1dac 1>É que...
+1dc4 1>Aquele bushbaby ali...
+1dee Atendente>Quê?!
+1e02 Atendente>Ah, não! É o bicho do armazém, de novo!|Quando foi que ele se enfiou aqui?
+1e72 Atendente>Aaaaaah!!!|Alguém pegue esse bushbaby!
+1ecc Freguês>Ai, que fome...
+1eee Freguês>Dona, uma cerveja aí!
+1f18 Freguês>Compras, compras...
+1f38 Freguês>O que vai ser o jantar de hoje?
+1f60 6>Eu espero aqui. Podem ir vocês.|1>Então espere um pouquinho.
+1fcc 6>Eu...|Eu vou esperar aqui.|1>O que foi?|6>Não é nada...|1>...|6>Desculpem, eu não quero ir...|Daqui para a frente, não...|1>Ah, e-entendi...|Desculpe por não ter percebido...|6>Não se preocupe. Podem ir vocês.|Eu fico esperando aqui.|1>Então já voltamos. Espere só um pouco.|6>Não se incomodem comigo.
+21b8 1>Desculpe a demora.|6>Bem-vindos de volta.
+16f2 Avaliador de títulos>O título de <11:5112>{c000} é "<99:0d0080100112518e800cc000c0>"?|Que incrível... É coisa de respeito!
+1759 Avaliador de títulos>O título de <11:5112>{c000} é "<99:0d0080100112518e800cc000c0>"?|Que maravilha!
+17aa Avaliador de títulos>O título de <11:5112>{c000} é "<99:0d0080100112518e800cc000c0>"?|Nada mal!
+17fd Avaliador de títulos>O título de <11:5112>{c000} é "<99:0d0080100112518e800cc000c0>"?|Ainda falta muito.
+184c Avaliador de títulos>O título de <11:5112>{c000} é "<99:0d0080100112518e800cc000c0>"?|Que título mais estranho...
+18a9 Avaliador de títulos>O título de <11:5112>{c000} é "<99:0d0080100112518e800cc000c0>"?|Entendo.

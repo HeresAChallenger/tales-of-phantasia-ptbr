@@ -1,0 +1,108 @@
+0000 Arlee, a cidade da noite eterna
+0014 Pousada "Sonho Noturno"
+002c Loja de Armas "Três da Manhã"
+0040 Loja de Itens "Calada da Noite"
+0058 Café "Dorminhoco"
+0066 Dono da pousada>Bem-vindo! Vai passar a noite?|São <10:78> galds por noite.
+00be Dono da pousada>A saída é às nove da manhã.|Fique à vontade.
+0108 Dono da pousada>Desculpe, o seu dinheiro não dá.
+0138 Dono da pousada>Volte sempre, viajante!
+015a Lojista>Bem-vindo!
+0172 Lojista>Obrigado!
+0184 Lojista>Bem-vindo! Também temos remédios.
+01b2 Lojista>Muito obrigado!
+01d2 Lojista>Bem-vindo ao Café Dorminhoco!|Também vendemos comida.
+0210 Lojista>Obrigado, volte sempre!
+0236 Cozinheiro>Tem feito arroz Hayashi?
+025e Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+02f6 Cozinheiro>Vou lhe ensinar este prato!
+031c Você aprendeu a cozinhar Arroz Hayashi.
+0352 Cozinheiro>Oh, que lástima!
+0378 Criada>Quer um café também?|Esquenta que é uma beleza!
+03b6 Pesquisador>Somos da equipe de pesquisa de Alvanista.|Viemos investigar a causa destas trevas.
+0424 Morador>Estas trevas surgiram há alguns anos.|Foi na mesma época em que Dhaos apareceu. Pode mesmo ser obra dele...
+04a6 Morador>Esta cidade era um ponto de descanso dos mineiros.|Tinha bastante gente, mas, depois que as trevas a cobriram, ficou abandonada.
+053a Espadachim>A caverna a noroeste daqui era uma mina.|Mas, quando Dhaos apareceu, uma montanha inteira foi destruída...|...e a mina acabou.
+05d8 Pesquisador>Aaah, isto esquenta!|O café daqui é uma delícia especial!
+0630 Pesquisador>Com esta escuridão, o trabalho não anda...
+066c Pesquisador>Ué?
+0682 Pesquisador/Por acaso você não é {1}?
+06b2 Pesquisador>O reino de Alvanista nos avisou.|Vocês procuram onde Dhaos está, não é?|1>Sim. Não há nenhuma pista?|Pesquisador>Hum... A nossa equipe também acha estas trevas suspeitas...|...mas não aparece pista nenhuma.|1>É mesmo...?|Pesquisador>Desculpe.|Ah, sim! Tirei este emblema de um monstro que derrotei. Será que serve para algo?|Bem, pode levar.|1>Ah, m-muito obrigado.|<6:2>Você obteve <8:175>.
+08d0 Morador>Brrr, que frio! Queria entrar em uma fonte termal...|Dizem que na vila ninja há uma que cura friagem.|Será que não há uma que cure falta de dinheiro e mal de amor?
+097c Morador>Brrr, que frio! Queria entrar em uma fonte termal...|Dizem que na vila ninja há uma que cura friagem.|Queria entrar nela um dia...|1>Vila ninja...?|Morador>Se não me engano, fica no fundo da Floresta de Treant.
+0a6c Vigia>Que frio... Ficar de vigia em uma hora destas é muito azar.|Dizem que, abaixo de 20 graus negativos, vêm não se sabe de onde uns insetos chamados Poeira Estelar.|E em pleno inverno!|Estranho, não é?
+0b48 Vigia>Por aqui há muitos monstros.
+0b6e Espadachim>Tch, chega! Não aguento mais treinar!!
+0baa Espadachim>Você usa espada?|Quer comprar este livro de técnica secreta?|1>Hã? Técnica secreta?!|Espadachim>Saí em viagem de treinamento, mas já me cansei disso.|Vou voltar para a minha terra.|Que tal?|Faço por 50.000 galds.|<6:2>Quer comprar?
+0cb8 Espadachim>Tch, sem vender isto eu não posso voltar...
+0cf2 Espadachim>O dinheiro não dá.
+0d10 {1} aprendeu <9:a2>.<6:0>|Espadachim>Obrigada! Agora posso voltar para casa.
+0d64 Menina>A Poeira Estelar, mensageira do espírito da neve...|...vive só um dia.|É o ser mais lindo que há, belo e passageiro.|Mas não é um espírito de verdade, viu?|Nas manhãs de muito, muito frio, flutuam no ar umas estrelinhas brilhantes.|É a isso que chamam de Poeira Estelar.
+0ed2 Morador>Esse <9:d8> não é só um espírito de lenda!|Quem se conforma em chamar de lenda já perdeu.|É um sonho, so-nho, DREAM!|A gente tem que sonhar!
+0f8a Atendente>Bem-vindo!|Dizem que alguém viu o espírito das trevas neste continente.|Será verdade?
+0ff6 Artesão teimoso>Tudo bem, jovem?
+1016 Artesão teimoso>Ei, jovem!|Não quer responder a umas perguntas minhas?
+105e Artesão teimoso>Até!
+1074 Artesão teimoso>Do que uma armadura precisa, na sua opinião?|<6:2>1. Preço baixo/2. Qualidade/3. Beleza/4. Não deixar passar frio
+10f0 Artesão teimoso>O que você faz se não fica satisfeito com algo que fez?|<6:2>1. Vende assim mesmo/2. Vende mais barato/3. Quebra em pedaços/4. Capricha mais na próxima vez
+118e Artesão teimoso>O que é uma arma para você?|<6:2>1. Algo para derrotar o inimigo/2. Algo para se proteger/3. Algo para mostrar força/4. Algo que não quero usar
+121a Artesão teimoso>Jovem, a gente se entende!|Leve isto.
+125a Você obteve <8:186>.
+127a Artesão teimoso>...É mesmo?
+1298 Filha do artesão>Meu pai faz armas, mas, no fundo, parece que não gosta delas.|O que ele quer mesmo é fazer enfeites.
+1318 ???/{1}! {1} está aí?!
+1348 1>Quem é você?|Agente>Sou do setor de informações da equipe de Alvanista.|É que alguém viu um castelo gigantesco nas ruínas da mina.|1>Um castelo gigantesco?|Agente>Sim. No meio do caminho, a mina sai na encosta da montanha, e de lá se vê um castelo enorme...|4>Entendo. É suspeito.|1>Certo, vamos até lá.|Agente>As ruínas da mina ficam a <6:2>noroeste<6:0> desta cidade.|Com licença.
+14e8 4>Brrr, que frio, que frio...|O aquecedor, cadê o aquecedor...?
+152c 1>O que foi, {2}?
+154a 2>{1}...|1>Hã? O quê?
+157e {2}/{1}, é que... eu queria... conversar com você.
+15c6 2>Espero atrás da pousada...|Você pode ir até lá... mais tarde?|1>Hã? Ah... C-claro...
+163c {3}/Ué, cadê {2}?
+1662 1>Hã?|Foi dar uma volta, acho...|3>Uma volta??|1>É, isso!|Uma volta!|3>Por que justo uma volta?|5>Cada um faz o que quer!|3>O normal não seria um banho?|Com esse friooo todo!|E ela vai dar uma volta? Por quêêê?|5>Então vá você tomar banho, ora!|3>Ah... Sozinha não tem graça...|5>...|4>Enfim, agora vamos nos esquentar...|Logo em um lugar frio destes...|Brrr, está esfriando ainda mais.
+1896 4>O que foi, {1}?
+18b2 1>Hã? Não, é que...|V-vou dar uma volta...
+1908 3>Então eu também vou!!
+1928 1>É q-que eu queria ir só eu.
+194a 3>Que estraaanho...
+1966 {4}/Em um frio destes, até {1}...
+1990 4>Como é bom ser jovem!
+19b8 3>Não fala que nem velho!|4>Eu falei?|3>Você ainda tem vinte e poucos, né?|4>Bem, tecnicamente, sim...
+1a3e 4>Bom, já que temos tempo, o que será que eu faço...?
+1a74 3>O que foi?|4>Nada, só me ocorreu uma pequena travessura.
+1ac4 4><9:d8>, você não tem o poder de mostrar o mundo de outros tempos?|><9:d8>/...De fato, isso é possível.|<9:d8>/Mas não é permitido ver o futuro.|4>O que eu quero ver é o passado...|Há uma coisa que não me sai da cabeça...|><9:d8>/...|<9:d8>/...É um pedido do meu primeiro mestre.|<9:d8>/Permitirei uma única vez.|4>Só uma vez...|Está bem, é o bastante.
+1c94 3>O que você está fazendo?
+1cb0 <9:d8>/Então, que época e que lugar deseja ver?
+1cea 4>...Desculpem, vocês dois podem sair do quarto?|3>Aaah, por quê?|Está frio lá fora!
+1d62 4>Por favor...|Depois eu pago o que vocês quiserem comer...|3>Mas que coisa! O que deu em todo mundo?!
+1dea <9:d8>/Então, o que deseja?|4>...|><9:d8>/Hã?
+1e36 4>...|><9:d8>/...Hum, entendi.|<9:d8>/Mas por que uma voz tão baixinha?|<9:d8>/Você já não tem idade para ter vergonha.|<9:d8>/Então, vamos...
+1ee2 {5}/Ei, {3}!|{3}/O q-que é?|{5}/Você está indo espiar o que {1} está fazendo, não é?|{5}/Francamente... Que coisa!
+1f68 {3}/Ai, que chato!|{3}/O que eu faço não é da sua conta!|{5}/{1} é como um irmão para mim!|{5}/É da minha conta, sim!
+1ff4 3>Que coisa!|...|Aaai, que raiva! Por que a gente só sabe brigar, hein?!
+2070 5>É você que provoca!|3>O quê?!|Quem vive implicando comigo é você!|Tudo bem você me odiar, mas...|...eu já estou cansada disso...|5>Q-quem disse que eu odeio você?!
+2186 5>Para começar, desde a primeira vez que vi você, eu...
+21be 3>Hã...?|Desde a primeira vez... que me viu?|5>!!!
+221c 5>...Não é nada!
+223a 3>Hummm...|...|Ei, {5}...|Vamos lá fora♥|5>Eu não, estou bem aqui...|3>Vem, vem, anda!
+22d2 1>Desculpe, demorei?|2>Não.|1>É que não achava um jeito de sair de lá...
+233e 1>Posso ficar do seu lado?|2>Pode.
+2368 1>E então...|O que você queria me falar?|2>Olhe... isto aqui.
+23b6 1>Este <8:17c>...
+23d0 1>...|Isto é um <8:32>?|???>Encoste-o na parede...|E salve a menina que está presa na cela...|Vocês dois... com certeza vão conseguir sair da mansão.|1>E-espere um pouco!|Quem é a senhora...?|???>...Por favor...|1>...|Bem, vou encostar o <8:32>.
+254a 2>Brincos com um enfeite de unicórnio são raros, não são?|Eles são o símbolo dos clérigos...|Iguais aos que a minha mãe sempre usava...
+25f0 2>A minha mãe... já se foi, não é?
+2628 1>...|Me desculpe...
+265e 2>Não peça desculpas...
+267c {2}/Se, naquele dia... você não tivesse escondido de mim a morte dela, {1}...
+26d0 2>...acho que eu teria perdido o controle...
+26fc 1>{2}...|2>Muito...|...muito obrigada...
+2752 3>{2}...|5>Ei, vamos voltar.|Está nevando de novo...|3>S-só mais um pouquinho...
+27d0 4>Brrr, que frio...|Vamos descansar na pousada.|5>Concordo...
+2822 {6}/(Pai, mãe...)|{6}/(Falta pouco para a batalha final contra Dhaos.)|{6}/(...)
+2880 {6}/(Pai, mãe...)|{6}/(Agora estou em dúvida.)
+28be {6}/(...Pai, uma ninja realmente não pode ter sentimentos?)|{6}/(Quando estou com eles, não sei por quê, sinto uma coisa estranha.)|{6}/(Será que isso...)|{6}/(Será que isso é fraqueza do meu coração?)|{6}/(...Mãe, que sentimento é este?)
+29bc {6}/(...)|{6}/(...Eu...)|{6}/(...não sei...)|{6}/(...)
+2a24 {6}/(Mas...)|{6}/(Mas, ao menos... na última batalha...)|{6}/(...quero lutar com o coração unido ao deles...)
+2a98 {6}/(Mesmo que eu caia por isso...)|{6}/(...não vou me arrepender.)
+2af0 Você obteve o <8:17c> da arte sagrada.|{2} pode usá-lo como acessório exclusivo.
+2b48 {4} recebeu um novo título.

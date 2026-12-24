@@ -2,30 +2,15 @@
 
 Tradução de fãs de **Tales of Phantasia** (Namco, PlayStation, 1998), feita a partir da versão japonesa, com acentos, cedilha e letras minúsculas.
 
-> **Status: beta 1, incompleta.** A história está em português só no começo. Esta versão existe para saber, com a opinião de quem jogar, se a tradução está boa antes de continuar. [Diga o que achou](../../issues/new/choose).
+> **Status: beta 2.** A história inteira está em português, em primeira versão. Falta jogar tudo do começo ao fim para achar erros. [Diga o que achou](../../issues/new/choose).
 
-## Até onde está traduzido
-
-**A história está em português do início do jogo até a vila de Belladam**, incluindo:
-
-1. A abertura e a vila de Toltus.
-2. A caçada na floresta e o que acontece depois dela.
-3. A cidade de Euclid, a casa do tio de Cress e o calabouço.
-4. A casa de Morrison e o mausoléu.
-5. A chegada à vila de Belladam e a conversa com o ancião Lenios.
-
-O trecho termina quando você recebe o **mapa-múndi** de Lenios. Nesse ponto aparece no jogo o aviso "FIM DO TRECHO TRADUZIDO".
-
-**Da próxima vila em diante, as falas estão em japonês**, com algumas letras trocadas. Dá para notar logo.
-
-Em números: cerca de 600 das 4.800 mensagens de história e diálogo do jogo, ou 12%.
+## O que está traduzido
 
 | Parte do jogo | Situação |
 |---|---|
-| História até receber o mapa-múndi em Belladam | Em português |
-| História depois de Belladam | Em japonês, com letras trocadas |
+| História e diálogos, do começo ao fim | Em português (cerca de 4.700 mensagens) |
 | Menus, ajustes, salvar e carregar | Em português |
-| Itens, técnicas, títulos e receitas do jogo inteiro | Em português |
+| Itens, técnicas, títulos e receitas | Em português |
 | Nomes dos heróis e mensagens do combate | Em português |
 | Nomes dos monstros | Em japonês |
 | Quatro ícones do menu de combate | Em japonês (são desenhos). Significam Técnicas, Estratégia, Formação e Itens |
@@ -35,12 +20,12 @@ Em números: cerca de 600 das 4.800 mensagens de história e diálogo do jogo, o
 
 ## O que já foi testado e o que não foi
 
-**Testado, em um único emulador:** abertura, Toltus, entrada da floresta, primeiros combates (vitória, fuga e derrota), menus, salvar e carregar. As falas traduzidas também foram vistas na tela, uma a uma, fora da ordem da história.
+**Testado, em um único emulador:** abertura, Toltus, entrada da floresta, primeiros combates (vitória, fuga e derrota), menus, salvar e carregar. As falas até Belladam foram vistas na tela uma a uma. Do restante, foi vista na tela uma amostra, com todas as falas que levam números, títulos ou botões.
 
 **Ainda não testado:**
 
-- Jogar a história em sequência depois da caçada na floresta. O texto foi conferido, mas o jogo pode travar ou mostrar uma fala fora de hora.
-- Lojas e técnicas em combate.
+- Jogar a história em sequência depois da caçada na floresta. O jogo pode travar ou mostrar uma fala fora de hora.
+- Lojas, minijogos e técnicas em combate.
 - Os vídeos e as músicas. Os testes usaram uma imagem do jogo sem eles; o aplicador não altera essa parte do disco.
 - Outros emuladores e o PlayStation de verdade.
 
@@ -64,7 +49,7 @@ O que mais ajuda saber:
 1. **O texto soa natural?** Aponte falas estranhas, duras ou fora do jeito do personagem.
 2. **A leitura é confortável?** Diga se a letra está boa, principalmente a pequena dos menus.
 3. **Os nomes agradam?** Itens, técnicas e títulos também contam.
-4. **Vale a pena continuar assim** até o fim do jogo?
+4. **O jogo chegou até onde?** Conte o último lugar que você alcançou sem problemas.
 
 Para responder ou relatar um erro, use os [formulários do projeto](https://github.com/HeresAChallenger/tales-of-phantasia-ptbr/issues/new/choose). Se preferir relatar em outro lugar, copie e preencha:
 
@@ -78,7 +63,7 @@ Captura de tela:
 
 Se o jogo travar, conte também se aconteceu de novo ao repetir.
 
-**Não precisa relatar:** falas em japonês depois do aviso de fim, nomes de monstros em japonês e os quatro ícones do combate. **Relate, sim,** qualquer fala em japonês antes do aviso.
+**Não precisa relatar:** nomes de monstros em japonês e os quatro ícones do combate. **Relate, sim,** qualquer fala em japonês.
 
 ## Créditos e aviso legal
 

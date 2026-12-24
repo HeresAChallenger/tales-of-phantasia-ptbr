@@ -45,3 +45,119 @@
 162f Atendente>Bem-vindo! Só tem coisa boa aqui!|O pagamento é lá dentro, está bem?
 167b Menino>S-sai da frente!!|Estou fugindo!!
 16c3 Menina>Ai, meu irmão nunca ajuda na loja!!
+0046 "História do Reino de Euclid"|O Reino de Euclid tem cerca de 120 anos de história.|Antes dele houve a República de Euclid, formada pela união de três tribos.|Uma era a tribo Deloino, que governava o continente de Venezia.|Outra era a tribo Mailgan, que governava o sul do continente de Euclid.|(Há quem diga que foi ela que construiu o mausoléu subterrâneo que desabou há cinquenta anos.)|E a terceira era a tribo Euclid, que governava o norte do continente de Euclid.|Dela descende o rei atual, Euclid XXI, Ralph de Euclid Nia.
+021c "Povos Raros do Mundo"|Dizem que há no mundo cerca de 250 pequenas tribos com menos de cem pessoas.|Uma delas tem uma cultura muito curiosa.|É a tribo do Japão.|O que há de mais famoso no Japão são os ninjas.|Mas essa tribo, que recusou todo contato com os de fora, teria também utensílios que só existem lá.
+0342 "Sobre os Elfos"|Os elfos vivem muito, têm poder mágico inato e uma bela aparência, traços que os distinguem dos humanos.|Ainda não se sabe ao certo onde eles surgiram.|Hoje, a hipótese mais aceita é a Floresta de Treant.|Outra diz que foram criados por um deus, em uma cidade flutuante da era antiga.|Mas essa parte tem muito de lenda.
+049a "Cultura da Civilização Antiga, Vol. 9"|A civilização antiga parece ter obtido energia da eletricidade ou do óleo.|As máquinas elétricas, em especial, tinham uma técnica muito além do que imaginamos.|Há quem diga que chegaram a fabricar humanos mecânicos.
+06cc Rei de Euclid>Quem são vocês?|4>É uma honra conhecê-lo, Majestade.|Estamos viajando para derrotar Dhaos.|Rei de Euclid>Ah, então são os heróis de quem o rei de Alvanista falou.|3>Heróis? Que exagero!|4>{3}, não seja mal-educada diante de Sua Majestade!|Rei de Euclid>Deixe estar.|Permitam-me contribuir com algum dinheiro para a viagem.|4>Tem certeza, Majestade?|Rei de Euclid>Nosso país não tem exército.|Só podemos contar com jovens guerreiros como vocês.|Não pouparei ajuda.
+08e0 Aceitar a ajuda em dinheiro?
+0900 2>Por favor, não se preocupe conosco.|Rei de Euclid>É mesmo...?|Está bem.|Aguardo boas notícias.
+0990 Você recebeu 80.000 galds.<6:0>|4>Muito obrigado.|Rei de Euclid>Sim. Aguardo boas notícias.
+0a08 Dono da loja "Herohero Q">Olá! Tenho coisa boa aqui!
+0a42 Dono da loja "Meromero">Bem-vindo!
+0a6e Dono>Muito obrigado!
+0a8a Menino>Moço, por acaso você é "<99:0d0080100101008e800cc000c0>"?
+1709 Morador>Sabe aquele prédio enorme no noroeste da cidade?|É um instituto de pesquisa do governo.|Bacana, não é?
+1783 Moça>O quê?!|Você tem um veículo que voa?|Será que eu também encomendo um?|Mas deve ser caro...
+181d Moça>Parece que o instituto de ciências daqui pesquisa como voar.|Mas como será que se voa?
+1897 Moça>Nossa, que gente impressionante!|Só homem grandalhão...|Mas parece que também há uma espadachim.
+190f Soldado>Adiante fica a arquibancada da arena.
+1941 Soldado>Todo dia vem uma multidão assistir.|De onde será que vem tanta gente?
+1995 Guarda>Esta é a sala de audiências.
+19b5 Guarda>Por favor, tenham respeito diante de Sua Majestade.
+19f5 Soldado>Eu explico o torneio de artes marciais da arena.|<6:2>Quer ouvir a explicação?
+1a51 Soldado>O torneio serve para formar uma tropa que enfrente Dhaos.|É por eliminação. Você luta contra os monstros que soltarmos.|Vencendo oito lutas seguidas, o torneio acaba.|Entrar ou não na tropa é decisão sua. De todo modo, quem vence ganha um prêmio.|Não é permitido lutar em grupo.|Só uma pessoa participa.|Pode usar espada e técnicas de espada, mas é proibido usar magia.|Dos itens de cura, só valem os que nós fornecemos.|Quem quiser, depois de oito vitórias seguidas, pode enfrentar um monstro ainda mais forte.|E se vencer esse monstro...|...o resto é surpresa!|As inscrições são no fundo do corredor à esquerda.
+1d47 Espadachim>Lutar com monstros...|Não estou com muita vontade, não...
+1d87 Espadachim>Muito bem, vou testar a minha força!!
+1db9 Morador>Esse aí só fica repetindo a mesma coisa e nunca luta!
+1dff Morador>Ai, ai, ai... Que dor de barriga...
+1e37 Morador>Ouvi dizer que existe um item que libera todas as técnicas, até as secretas... ou não.
+1e99 Morador>Deu dor de barriga nele bem na hora de lutar.|Que vexame...
+1ef3 Morador>Entre os itens de coleção, há alguns que pedem vários itens em troca de um só.|Pense bem se vale a pena.
+1f7b Espadachim>Oito lutas seguidas...|Puxado, hein?
+1fb3 Mago>Droga, não pode usar magia?
+1fd9 Moça>Ora, veio visitar?|Aceita um chá?
+2017 Criada>Antes, Dhaos não atacava até aqui...|Há alguns meses, atacaram o porto de Venezia.
+2095 Criada>Ser criada não é nada fácil.
+20b7 Criada>Limpa, limpa, lá, lá, lá♥
+20df Guarda>Este é o quarto de Sua Majestade!
+2105 Guarda>O rei quer estar mais perto do povo.|Por isso o castelo fica sempre aberto ao público.|Dá até para visitar o quarto do rei.|Mas nada de roubar as coisas, hein?
+21d3 Criada>Eu detesto aquele ministro!|Ele reclama de tudo, não dá para aguentar!
+222d Ministro>Estes são os aposentos de Sua Majestade, ouviram bem?|Tratem de não sujar nada, ouviram bem?
+2285 Criança>Uau, que altura!
+22a9 Criança>Que alto, que alto!
+22c3 Criança>Buá... Que medo...
+22e7 Criança>Meu amigo aqui tem medo de altura.
+230b Menina>Sabe...|Eu coleciono cartões.|Eu queria tanto <8:189>...
+238b Menina>Ah, você tem!|Troque comigo por <8:188>!
+23d3 Menina>Oba♥
+23eb Você obteve <8:188>.
+240b Menina>Ué, você já tem um monte de <8:188>?|Então não precisa trocar.|Até mais♥
+2487 Menina>Que pena...
+24a3 Menina>Aah, <8:189>...
+24bd Criança>Dá para ver o mar!
+24d5 Professora>Eu sou professora.|Hoje trouxe as crianças da minha turma para um passeio.
+2525 Homem>Uau, que altura!
+254b Moça>Este andar serve mais para receber visitas.|No fundo também há uma biblioteca.
+25a5 Soldado>Aqui ficam os livros que o rei reuniu.|A leitura é livre.
+2601 Soldado>Estão diante de Sua Majestade!|Tenham respeito!
+263d Soldado>Que sono...
+2653 Soldado>O exército de Dhaos ainda não chegou aqui, mas todo cuidado é pouco.
+2699 Soldado>Bem-vindo ao Castelo de Euclid!
+26bd Soldado>Eu também queria ver o torneio...
+26db Cavaleiro>Você conhece a Lenda de Ishtar?|Para proteger a deusa Ishtar do demônio Druaga...|...o herói Gilgamesh e a sacerdotisa Ki se ergueram e derrotaram o demônio.|Mas será que é só uma lenda...?|Quer ouvir mais um pouco?
+2807 Cavaleiro>Existem neste mundo os nove itens que aparecem na lenda.|Espada, elmo, armadura, luvas, botas, cajado e dois escudos.|...Assim são só oito.|Ah, sim, acho que também havia uma ferramenta.|"Que dá luz na escuridão"...
+291f Só para você, vou contar.|1. "<8:ba>"/2. "<8:107>"/3. "<8:124>"/4. "<8:138>"|5. "<8:14c>"/6. "<8:e3>"/7. "<8:11a>"/8. "<8:11c>"|9. "<8:9a>"
+29c5 Cavaleiro>Será que é mesmo só uma lenda...?
+29ed Cavaleiro>Hum, está bem.
+2a05 Soldado>Não quer ouvir com o que tomar cuidado na luta?
+2a45 Soldado>No campo de batalha, quem só olha o que está à sua volta não garante a vitória.
+2a97 Para ver melhor o campo de batalha, use o zoom da tela.|Pause a luta com START. Depois, segure <9:203> e use <9:200> para aumentar ou diminuir a imagem.
+2b43 Soldado>O importante é enxergar o todo, ver o conjunto da batalha.
+2b7d Soldado>Quanta confiança!
+2b95 Rainha>Em respeito à sua coragem, permita-me chamá-lo de herói.|Herói, por favor, salve o mundo.
+2c09 Soldado>Você também vai entrar no torneio?
+2c2f Soldado da recepção>Aqui são as inscrições do torneio. Quer participar?
+2c71 Soldado>Esperamos o seu desafio!
+2c93 Tem certeza?
+2cab Soldado>Esperamos o seu desafio!
+2ccd Soldado>Então vou guardar os seus itens de cura por enquanto.|Para ser justo, só podem ser usados os itens de cura que nós fornecemos.|Boa sorte na luta!
+2d6f 5>{1}, manda ver!|2>Não se arrisque demais, está bem?|4>É uma boa chance de testar a sua força.|3>Boa sorte♥|1>Certo!
+2dff Soldado>A arena fica atrás desta porta.
+2e25 Soldado>Boa sorte!
+2e3f Cavaleiro>Quase todos saíram em campanha contra os monstros.
+2e7b Cavaleiro>Nós somos os Cavaleiros Negros de Euclid!
+2ea9 Cavaleiro>O nosso teste de admissão é o mais rigoroso do mundo.|Aqui só entra a elite da elite!
+2f13 Cavaleiro>Hoje não há entre os cavaleiros quem possa liderar.|Antigamente havia mestres da espada como Mars e Miguel...
+2fa3 Cozinheiro>Tem feito bife?
+2fc7 Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+305f Cozinheiro>Vou lhe ensinar este prato!
+3085 Você aprendeu a cozinhar Bife.
+30b7 Cozinheiro>Oh, que lástima!
+30dd Rei>Fiquem à vontade.
+30ff Harrison>É por aqui.
+3119 Harrison>Esta é a Academia Real de Ciências de Euclid.
+3155 2>{1}, você está bem?
+317b 1>Onde estou...?|4>Na enfermaria do Castelo de Euclid.|Foi uma pena, o torneio.|5>Bom, fica para a próxima...|3>Você pode tentar quantas vezes quiser. Boa sorte na próxima♥|2>Consegue se levantar?|1>Sim, estou bem.
+3271 Rei de Euclid>A sua luta no torneio foi realmente esplêndida!|1>Muito obrigado!
+32e1 Rei de Euclid>Mas é mesmo uma pena.|Se heróis como vocês entrassem para a nossa tropa contra Dhaos...|1>Sinto muito.|Rei de Euclid>Tudo bem.
+33a9 Rei de Euclid>Tenho um pedido a lhes fazer.|O torneio não serve só para exibir a força.|Na verdade, procuramos membros para uma tropa que derrote Dhaos.|Quero muito que vocês entrem nela.|O que me dizem?|1>Hã? Bem, é que...|4>Majestade, com todo o respeito...|...pretendemos enfrentar Dhaos por nossa própria conta.|É difícil explicar, mas sinto que algo nos liga a Dhaos através do tempo.|Rei de Euclid>...|Hum, entendo...|Não vou insistir.
+3643 Rei de Euclid>Então, recebam a recompensa.|Por favor, aceitem.
+3693 Rainha>Que lhes seja útil na viagem.|1>Muito obrigado!
+36dd 1>É um livro de técnica secreta!
+36fb {1} aprendeu <9:98>.
+371d Você obteve o kit de produtos típicos.
+3745 Você obteve o kit de amuletos.
+376d Você obteve o kit de carnes.
+3793 Você obteve o kit de ervas.
+37b9 Você obteve o kit de frascos.
+37e1 Você obteve o kit de itens mágicos.
+3813 Você obteve o kit estelar de magos.
+384b Você obteve o kit estelar de guerreiros.
+3881 Você obteve o kit de gomas.
+38a7 Você recebeu 30.000 galds.
+38d1 Rei de Euclid>Rezo para que façam boa viagem e derrotem Dhaos.
+390d 1>Pronto, pode ir.
+392b 1>Vê se não apronta mais!
+3949 Atendente>Muito obrigada mesmo!|1>Não foi nada demais.|Atendente>Que nada! Tome, é um agradecimento.
+39cb Você obteve <12:610c>{c000}.<6:0>|1>Ah, m-muito obrigado!

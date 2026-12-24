@@ -1,0 +1,122 @@
+0000 1>Essa foi por pouco...|4>É melhor só andar quando o guarda não estiver à vista.
+0056 Rei>Aguardo boas notícias.
+0078 Rei>Contem comigo sempre que precisarem.
+009a Rainha>Rezo para que a deusa da felicidade sorria sempre no caminho de vocês.
+00f4 Guarda>Tomem cuidado.
+010c Guarda>Boa sorte!
+0128 Guarda>Bem-vindo ao Castelo de Alvanista!
+014e Guarda>Tenham respeito diante de Sua Majestade.
+0184 Criada>Sou a criada que serve ao rei.|Não derrubem poeira aqui, viu?
+01e0 Criada>Que bom que o príncipe voltou ao normal...
+021c Homem>Dizem que os elfos reuniram na Floresta de Ymir os companheiros espalhados pelo continente.|Eles teriam os seus motivos...
+02b0 Criada>Amor entre elfo e humano só traz infelicidade.|Na grande migração dos elfos, tempos atrás...|...muitos casais foram separados à força, pelo que contam.
+0362 Homem>Em Midgards, há décadas se pesquisa uma "nova força" para substituir a magia.|Ela se chama magitecnologia...|Dizem que é uma técnica para os humanos dominarem a magia...
+0442 Soldado>Na Floresta de Ymir, as árvores crescem em cima de um grande lago!|Eu queria ver isso um dia.
+04b2 Mago>Os elfos são contra a aliança de Alvanista com Midgards.|Mas não consigo entender bem o motivo.|Por que será?
+0576 Criada>Falam em guerra, guerra, mas isso não tem a ver com a gente, não é?|Se bem que paz demais também dá tédio.
+05e6 Homem>Será que os elfos têm medo de que os humanos aprendam a usar magia?|Afinal, os humanos são em maior número.
+0664 Vigia>Ficar de vigia não é fácil!|Hã? História de espíritos?|Como é que eu vou saber?|Pergunte ao pessoal do laboratório de magia.|Ah, espere!|Já ouvi em algum lugar esta lenda.|Há muito tempo, quando não havia monstros como hoje...|...uns homens maus queriam espalhar veneno pelo mundo.|Com ele, pretendiam dominar tudo.|O espírito da lua desceu à terra para impedi-los.|Mas a força dele vem do luar, e em uma noite sem lua os maus o capturaram.|E os maus eram os reis de algum país.|...|1>E depois?|Vigia>Não me lembro do resto.|Desculpe!
+0932 Ex-ás do Pega-Pedra>Já ficou claro quem venceu.
+096e Ás do Pega-Pedra>Quero mais uma partida!
+0992 Ás do Pega-Pedra>Você aí! Não quer jogar um jogo?|Se vencer, eu lhe dou um presente.
+0a02 Quer jogar?
+0a1a Ás do Pega-Pedra>Espero o seu desafio.
+0a42 Ás do Pega-Pedra>Quer ouvir as regras?
+0a64 Ás do Pega-Pedra>Vamos jogar o Pega-Pedra.|Há um monte de pedras, e cada um tira algumas, na sua vez.|Quem pegar a última perde.|Pode-se tirar no máximo 3 por vez, e não vale passar.|Há limite de tempo. Se ele acabar, vale o número que estiver escolhido.|Se quiser parar no meio, cancele na hora de escolher o número.
+0c06 Ás do Pega-Pedra>Então, tome o seu lugar.
+0c2c Ás do Pega-Pedra>Neste pote há <14:5110>{c000} pedras.|Quer começar?
+0c8c Ás do Pega-Pedra>Então, vamos lá!
+0caa Ás do Pega-Pedra>Vai parar? Espero o próximo desafio.
+0ce6 Ás do Pega-Pedra>Grrr...|É a m-minha derrota total.|Como prometido, este item é seu.
+0d5e Você obteve <8:165>.<6:0>|Ás do Pega-Pedra>E também lhe concedo o título de ás.|Ex-ás do Pega-Pedra>A partir de hoje, o Ás do Pega-Pedra é você!
+0de4 {1} recebeu o título "<9:18d>".
+0e0e Ás do Pega-Pedra>Grrr...|Parece que eu perdi.|Como prometido, este item é seu.
+0e8a Você obteve <8:7c>.<6:0>|Ás do Pega-Pedra>Grrr, que tal mais uma partida?
+0ed8 Ás do Pega-Pedra>Que pena, você perdeu!|Espero o próximo desafio.
+0f28 Músico novato>A música do castelo tem que combinar com os novos tempos!|Pensando assim, tem que ser deste jeito.
+0fb8 Músico veterano>A música do castelo tem que ser solene e delicada.|Pensando assim, deve ser deste jeito.
+1036 Harrison>Segundo a nossa equipe que investiga Thor, havia na cidade um aparelho que mostra ilusões.|Será também obra dos monstros?
+10bc Lundgrom>Há neste mundo um lugar que, não se sabe desde quando, vive fechado nas trevas.|Lá existe uma cidade.|Se forem até ela, talvez achem alguma pista.
+1178 Lundgrom>Há milhares de anos, na chamada era antiga, três potências disputavam o continente.|Eram Odin, Fenrir e Thor.|Depois que Thor ruiu com a queda súbita de um meteorito...|...a guerra virou um atoleiro, até que homens misteriosos a encerraram, destruindo os dois países.|As três armas sagradas que eles usavam existem em algum lugar do mundo.|Fundidas, elas se tornariam uma espada mágica que controla o tempo.|Perguntem os detalhes no <6:2>laboratório de magia<6:0>.|Conto com vocês.|Não temos mais a quem recorrer.
+142e Soldado>Dizem que, entre as peças de coleção, há cinco estátuas chamadas "Cinco Santos do Credo Sensato".|Parece até um trava-língua!
+14d6 Espadachim>Em Freyland há um vulcão gigantesco.|Já fui estudá-lo. Até hoje a lava jorra na superfície.
+1560 Moça>Dizem que há uma igreja gigantesca em Freezekeel.|Parece que é da época da civilização antiga.
+15d2 Criada>Aceita um chá preto, aprovado pela família real?
+15f8 Emily>Eu sou a Emily.|Uma garota que sonha...|Ah, veterano...
+164e Emily>Queria correr com ele pelo campo, dando risada...
+1686 Emily>Queria que ele provasse a minha comida...
+16be Emily>Queria que ele fizesse carinho no meu cabelo e dissesse: "Gosto de você"...
+1706 Emily>Queria fazer com ele um livro cheio de amor...
+1742 Emily>Queria cutucar a bochechinha dele com o dedo...
+177a Emily>Queria fazer isso, aquilo e mais um monte de coisas...
+17b8 Criada>Com certeza! Com certeza!
+17d6 Criada>Estamos falando de quem a Emily gosta.
+180e Bibliotecário>Aqui é a biblioteca.
+182a Criada>Só pode ser o veterano!
+1854 Criada>Vai ver é a princesa!|É brincadeira, brincadeira!
+1896 Espadachim>Antes eu vivia em Midgards.|Consegui escapar do ataque de Dhaos por pouco.
+18f0 Espadachim>Até uma técnica secreta é inútil para quem não sabe a hora de usá-la.
+1932 Espadachim>Vejo que você usa espada.|Quer comprar este livro de técnica secreta?|Faço por 18.000 galds.|<6:2>Quer comprar?
+19ae Espadachim>Venha comprar quando quiser.
+19d0 Espadachim>O dinheiro não dá.
+19ea {1} aprendeu <9:9b>.<6:0>|Espadachim>Obrigado!
+1a22 Estudioso>Não quer ouvir sobre os livros?
+1a4a Estudioso>Ah, sim.
+1a60 Estudioso>Os livros de que vocês precisam são de três tipos.|Um é o de técnica secreta, com o qual os espadachins aprendem técnicas.|Outro é o de magia, com o qual os magos aprendem feitiços.|E o terceiro é usado em pesquisas, principalmente por invocadores.|Às vezes ele também serve de arma mágica.|É mais ou menos isso.
+1ba6 Soldado>Vocês sabem o que é oden?|Dizem que os ninjas adoram!|Mas eu prefiro arroz com curry.
+1c3e Guarda>Este é o quarto da princesa.|Tenham respeito, por favor.
+1c84 Guarda>Este é o quarto do príncipe.
+1ca6 Guarda>A princesa...|...é uma beleza de pessoa.
+1cdc Guarda>O príncipe voltou ao normal!|Agora Alvanista está a salvo.
+1d2a Moça>Meu namorado é aventureiro e me contou uma coisa interessante.|O pirata Aifread teria mais de 20 esconderijos pelo mundo!|Deve dar trabalho achar todos.
+1df2 Mago>Li algo interessante em um texto da civilização antiga.|O espírito <9:d8> teria o poder da regeneração.|É o poder de consertar o que se quebrou...|...mas também o de transformar várias coisas em uma só.|Antes, <9:d8> era só um espírito lendário...|...mas, com uma explicação tão detalhada, pode muito bem existir.|O lugar deve ser Heimdall, o santuário dos elfos...|Ele aparece em quase todos os textos sobre <9:d8>.
+2020 Homem>Meu ancestral era o ás do Pega-Pedra.|Mas eu já larguei esse jogo.
+208a Homem>Agora eu comando o jogo dos botões.|Se apertar os botões como eu disser, ganha um prêmio. Quer jogar?
+2122 Homem>É mesmo? Volte quando tiver vontade.
+215a Homem>Quer ouvir as regras?
+2336 Homem>Então, vou começar...
+2422 Homem>Que pena, o tempo acabou!
+2446 Homem>Oh, você acertou!
+2464 Homem>Errou!
+247e Homem>Tente de novo outro dia.
+2640 Homem>Isto é seu.|Volte para jogar de novo!
+2684 Você obteve <12:511a>{c000}.
+26a2 "As Línguas da Era Antiga, 1"|Dizem que na civilização antiga se desenvolveram duas línguas.|Uma é a chamada Língua Antiga Superior. Ela é tão velha que teria surgido há dez mil anos, ou até cem mil.|A outra é a chamada Língua Comum.|Acredita-se que a nossa fala venha dela.|Também foram achadas muitas tábuas de pedra com textos que combinam as duas línguas em forma de selo.
+2820 "Os Feitiços Proibidos"|Entre as magias deste mundo...|...há os feitiços proibidos, selados desde a antiguidade.|Um deles é a magia do autossacrifício.|Quem a usa transforma toda a sua energia em calor, comprime-a com todo o seu poder mágico e a faz explodir.|O curioso é que, logo antes, surge em volta uma barreira que limita o alcance da explosão.|Não se sabe se é para aumentar o ataque ou para poupar o que está ao redor.
+29a6 "A Arte da Cura"|A maioria das magias serve para atacar, mas haveria também um poder milagroso capaz de curar.|A magia usa a energia de quem a lança. Já a cura viria da ajuda da terra e dos deuses.|Porém, a sua existência ainda não foi confirmada.
+2a98 "A Lua e as Estrelas"|Das luas que sempre vemos, a maior se chama Sylvarant, e a menor, Tethe'alla.|As duas são satélites deste planeta onde vivemos.|Sylvarant dá uma volta no planeta em cerca de 35 dias, e Tethe'alla, em cerca de 42.|Entre as duas luas flutuam incontáveis meteoritos, por causa da gravidade de ambas.|Mas, infelizmente, só dá para vê-los com um telescópio.
+2c24 "Thor, a Cidade da Era Antiga"|No auge da sua cultura, Thor era maior do que qualquer outro país.|Tinha uma tecnologia muito mais avançada, que era a base da nação.|Mas dizem também que se desenvolveu de forma extremamente fechada.|Foi o próprio povo de Thor que tornou possível tanta tecnologia.|Parece que era uma raça de capacidades raras.
+2d94 "Feitiços Proibidos, Edição Revista"/Muitas das magias seladas desde a antiguidade controlavam o tempo e o espaço.
+2dee "A Música da Antiguidade"|Na civilização antiga estava na moda uma música rápida e agitada, diferente da de hoje.|O ritmo vinha da bateria, um instrumento de percussão, e os acordes, da guitarra elétrica.|O baixo, instrumento parecido com o contrabaixo, fazia os sons graves.|E havia ainda o teclado, um piano tocado com eletricidade.
+2f44 1>Parece um diário...|>Mês ?, dia ?, sol/Hoje eu conversei com o veterano que eu admiro, lindo de morrer!|Ele é alto, tem rosto de modelo... E eu conversei com ele!|A Emily está super feliz♥|MAS, na frente dele, meu coração dispara...|...e eu nem sei mais o que estou falando!|Ah, veterano...♥|O que é isto?
+309a 1>Está cheio de pedrinhas.
+30c0 1>Parece que está vazio.
+30dc 3>Ufa, agora estão todos aqui, né?|4>Então, vamos procurar o quarto do príncipe.|Todos em silêncio...
+3150 Lundgrom>Digam por que invadiram o castelo no meio da noite.
+3196 4>Para salvar o príncipe.
+31b6 Laird>Q-que bobagem é essa...?|Rei>Laird, você não sabe de nada.|Fique calado.|4>Nós precisamos de magia.|Viemos de Euclid até Alvanista em busca de feitiços mais fortes.|Lundgrom>Para que a magia?|4>Para derrotar Dhaos, que dizem só poder ser ferido por magia.|Rei>O quê? É verdade?!|Seriam só ladrões que salvaram Laird por acaso?|Ou queriam salvá-lo desde o começo?|Era isso que eu queria esclarecer.|Agradeço de coração!
+340c Laird>Eu era controlado por Dhaos?|Pai, é verdade?|Rei>Sim, é verdade.|Por isso, o nosso reino não podia lutar na guerra que se aproxima.|Devia ser esse o objetivo de Dhaos.
+3500 1>Vai haver uma guerra?|Lundgrom>Já devem ter ouvido boatos pelo caminho, não?|O confronto entre Midgards, nossa aliada, e o exército de Dhaos está próximo.|4>Estamos cientes.|Rei>Quando sentirem que a busca por feitiços já rendeu o bastante...|...pensem também em nos ajudar na guerra.|4>Sim, Majestade.
+3664 Lundgrom>Isto foi achado no corpo do monstro que vocês derrotaram.|Podem ficar.|E também...
+36f4 4>Um livro de magia!!|Podemos mesmo ficar com ele?
+3730 Lundgrom>E para você, isto.|Também estava com o monstro.
+3794 1>Isto é...?!|Lundgrom><8:bf>...|Dizem que é a lança forjada para a batalha do fim dos deuses.|Rei>Não façam cerimônia.|E, se algo os afligir, contem sempre comigo.|4>Muito obrigado!|Então, já gostaria de pedir a autorização para explorar a mina Moria.|Lundgrom>E para quê?|Não deve ser só uma caça ao tesouro, não é?|4>Não.|É que lá estaria o anel para o pacto com <9:d4>, o espírito da lua.|Rei>Muito bem.|Peguem-na outro dia, na <6:2>Guilda dos Aventureiros<6:0> da cidade.
+39f8 Lundgrom>Majestade, vou voltar ao laboratório.|Laird>Eu também vou voltar ao meu quarto.
+3a54 Você obteve o Anel do Pacto <8:15a>, <8:bf> e <8:e8>.
+3a86 Guarda/"Quem está aí?!"
+3aac Harrison>Aqui estão eles.|Lundgrom>Bom trabalho.
+3af2 1>Lundgrom!!
+3b12 5>Quem é?|3>Alguém que conhecemos no passado.|É o mago da corte daqui!
+3b60 2>Nunca pensei que o veríamos de novo...|Lundgrom>Não é à toa que tenho sangue de elfo.|Eu não queria que o reencontro fosse assim...|Mas também estou feliz em vê-los.|4>O senhor não mudou nada.|Lundgrom>Temos muito o que conversar, mas podem ver Sua Majestade primeiro?|1>Sim.
+3ce8 Lundgrom>Majestade, eu lhe trago os mensageiros do passado.|Rei de Alvanista>Bom trabalho.
+3d5a Rei>Harrison já deve ter contado: Dhaos é hoje uma ameaça ao mundo inteiro.|Enquanto ele puder saltar no tempo, sempre para o futuro...|...isto será um jogo de gato e rato sem fim. Isso já está claro.|Mas também não ficamos só lutando de braços cruzados.|4>O que quer dizer?|Lundgrom>No legado antigo achado em Thor havia uma informação que pode ser a chave do problema.|1>A chave?|Lundgrom>Há milhares de anos, na chamada era antiga, três potências disputavam o continente.|Já devem ter ouvido falar: Odin, Fenrir e Thor.|Depois que Thor afundou no mar, com a queda de um meteorito...|...surgiram homens misteriosos, que encerraram a guerra destruindo os dois países.|Eles usavam três armas sagradas.|Foi achado um texto que diz onde elas estão.|4>Com elas, dá para derrotar Dhaos?|Lundgrom>Fundidas, elas se tornariam uma espada mágica que controla o tempo.|4>Ou seja, dá para impedir Dhaos de saltar no tempo?|Lundgrom>Exatamente.|Perguntem os detalhes no <6:2>laboratório de magia<6:0>.|Rei>Mas pensar que gente tão jovem vai derrotar Dhaos...|A história de vocês virou lenda no nosso reino.|Há 150 anos, vocês derrotaram Dhaos, o inimigo do mundo.|Esgotamos todos os meios. Só nos resta contar com vocês.|Aguardo boas notícias.
+437a Lundgrom>Então, enfim, vocês as acharam!!|4>Sim. Agora precisamos saber onde está Dhaos.|Lundgrom>Hum, na verdade, não se sabe ao certo.|1>O quê?|Lundgrom>Mas há uma pista.|Vocês conhecem o lugar que, não se sabe desde quando, vive fechado nas trevas?
+44da Lundgrom>Pois esse lugar existe.|Não sei os detalhes, mas lá fica uma cidade chamada <6:2>Arlee<6:0>.|Dhaos deve ter o poder de controlar o tempo.|Se forem até lá, talvez achem alguma pista.|4>É natural pensar que as trevas eternas também sejam obra de Dhaos.|Lundgrom>Sim. E talvez ele esconda a sua base em um espaço que não se vê normalmente.
+468c Lundgrom>De todo modo, tudo isso é suposição.
+46ce 4>Então, vamos a <6:2>Arlee<6:0>, a cidade nesse país das trevas eternas.|Lundgrom>Bem, com licença.|Boa sorte!
+4770 Restam <14:5110>{c000} pedras./Quantas vai pegar?
+47a8 Restam: <14:5110>{c000}/Pegar: <14:5112>{c000}/Não há tantas pedras.
+47e6 Ás do Pega-Pedra>Vou pegar <14:5112>{c000}.
+217a Homem>Eu digo ao acaso a ordem dos botões.|Por exemplo, assim...|<99:0d000110022a510e000fc00300>{c016}{c00c}{c000}<99:0d000110022a510c000fc00300>{c016}{c00c}{c000}<99:0d000110022a510a000fc00300>{c016}{c00c}{c000}<99:0d000110022a5108000fc00300>{c016}{c00c}{c000}<99:0d000110022a5106000fc00300>{c016}{c00c}{c000}<99:0d000110022a5104000fc00300>{c016}{c00c}{c000}<99:0d000110022a5102000fc00300>{c016}{c00c}{c000}<99:0d000110022a5100000fc00300>{c016}{c00c}{c000}:/aperte nesta ordem.|Decore rapidinho!|Depois é só apertar os botões na mesma ordem.|Quer ouvir de novo?
+235a Homem><99:0d000110022a510e000fc00300>{c016}{c00c}{c000}<99:0d000110022a510c000fc00300>{c016}{c00c}{c000}<99:0d000110022a510a000fc00300>{c016}{c00c}{c000}<99:0d000110022a5108000fc00300>{c016}{c00c}{c000}<99:0d000110022a5106000fc00300>{c016}{c00c}{c000}<99:0d000110022a5104000fc00300>{c016}{c00c}{c000}<99:0d000110022a5102000fc00300>{c016}{c00c}{c000}<99:0d000110022a5100000fc00300>{c016}{c00c}{c000}:/aperte nesta ordem!
+249e Sua resposta: <99:0d0001100228510e000fc00300>{c016}{c00c}{c000}<99:0d0001100228510c000fc00300>{c016}{c00c}{c000}<99:0d0001100228510a000fc00300>{c016}{c00c}{c000}<99:0d00011002285108000fc00300>{c016}{c00c}{c000}<99:0d00011002285106000fc00300>{c016}{c00c}{c000}<99:0d00011002285104000fc00300>{c016}{c00c}{c000}<99:0d00011002285102000fc00300>{c016}{c00c}{c000}<99:0d00011002285100000fc00300>{c016}{c00c}{c000}/Resposta certa: <99:0d000110022a510e000fc00300>{c016}{c00c}{c000}<99:0d000110022a510c000fc00300>{c016}{c00c}{c000}<99:0d000110022a510a000fc00300>{c016}{c00c}{c000}<99:0d000110022a5108000fc00300>{c016}{c00c}{c000}<99:0d000110022a5106000fc00300>{c016}{c00c}{c000}<99:0d000110022a5104000fc00300>{c016}{c00c}{c000}<99:0d000110022a5102000fc00300>{c016}{c00c}{c000}<99:0d000110022a5100000fc00300>{c016}{c00c}{c000}/Tempo: <14:511a>{003c}{c00a}{c000}.<14:511a>{003c}{c00b}<10:6c009>{c00a}{c000}s/Botões apertados: <14:5104>{c000}

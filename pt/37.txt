@@ -1,0 +1,45 @@
+0000 Floresta de Treant
+000e 4>Não há dúvida: <9:d8> está aqui.|1>Aqui?|4>Sim. Quando refizeram o Anel do Pacto, no passado...|...eu vi <9:d8>, só por um instante.
+00d6 5>{3}!
+00ea 1>Hã?!
+00fc 3>Hehe♥|Eu vim mesmo assim!|4>Entendi, você veio pelo céu.|2>Graças à força de <9:d7>, não é?
+017a 4>Você não tem jeito...
+019a {3} voltou ao grupo./Você pode mudar a formação.
+01ce 4>Opa, não é hora de ficar rindo.
+020a <9:d8>/Ó vós que rompestes os selos do fogo e do gelo e viestes ao santuário...
+0244 <9:d8>/Estais preparados?
+026a 4>É o que queremos!
+0282 <9:d8>/Ugh...|<9:d8>/E-eu, cair diante de humanos...|<9:d8>/...O que quereis?|4>Quero fazer com você o pacto da invocação...|Mas, antes, preciso da sua força.|Sem ela, não dá para criar a Espada do Tempo.|{1} já tem a espada de fogo e a espada de gelo.|><9:d8>/A Espada do Tempo?|<9:d8>/Jovem, para que a desejas?|1>Para derrotar Dhaos!|Sem a Espada do Tempo, ele salta no tempo e foge para o futuro!|><9:d8>/Dhaos...|<9:d8>/Então, agora ele é a ameaça a este mundo...|<9:d8>/Hehehe...|5>Qual é a graça?!|Será que você não entendeu a sua situação?!|><9:d8>/Já pensastes por que Dhaos surgiu neste mundo?|<9:d8>/Quem é ele?|<9:d8>/De onde veio?|<9:d8>/Por que faz isso contra os humanos?|2>É verdade que não sabemos quase nada sobre Dhaos.|Mas muita gente sofre pelo que ele faz.|1>Nós queremos proteger este mundo!|O mundo em que todos vivem!
+06e4 <9:d8>/...|<9:d8>/Pois bem...|<9:d8>/Eu fui derrotado...|<9:d8>/Obedecerei a vós.|<9:d8>/Quereis a Espada do Tempo, não é?|<9:d8>/Então, deixai as duas espadas e o anel de diamante diante da lápide e afastai-vos.
+07ce 1>Esta é a Espada do Tempo...
+07f0 Você obteve <8:fb>.<6:0>|1>O q-que é isto?!|Ela fala direto na minha cabeça...|Eternal Sword, a Espada do Tempo/"Ó tu que empunhas a espada que marca o tempo, une-te à minha força e derrota os corações malignos!"
+08c0 1>A-alguma coisa está entrando na minha cabeça...
+08fc {1} aprendeu <9:8a>, <9:a3> e <9:a4>.
+092c {1} recebeu o título "<9:18e>".
+0958 <9:d8>/Agora, o pacto da invocação.|<9:d8>/O anel de diamante...
+099c 4>Agora rogo ao espírito da origem:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+0a1e {4} já pode invocar <9:d8>.
+0a52 {4} recebeu o título "<9:1b4>".
+0a7e 4>Agora só falta descobrir onde está Dhaos.|2>Mas onde será que ele está?|3>Será que Lundgrom não sabe?|1>Certo, então vamos a Alvanista!|3>Então, vamos num pulo!|<6:2>O que vai fazer?/<5:0>1. Ir de uma vez/2. Ir a pé
+0bbe 3>Então, eu espero na saída da floresta, tá?
+0bf4 1>Brambard!
+0c10 2>E esta lápide?|Brambard>Ymir, que também é o nome da floresta, quer dizer "origem".|Dizem que aqui dorme Origin, o espírito que rege a origem de tudo.|1><9:d8>...|Brambard>Contam que é o rei dos espíritos.|Na batalha do fim, na era antiga...|...que nós, elfos, chamamos de "Ragnarok"...|...ele teria aparecido neste mundo uma única vez.
+0dce Brambard>Talvez por isso, dizem que esta lápide tem o poder de refazer a matéria.|4>Hum...|É justamente a força que dizem que <9:d8> tem.|Brambard>Talvez os antigos a ligassem a <9:d8> por causa desse poder misterioso.
+0f04 2>Então, por favor.|Brambard>Afastem-se...
+0f52 Brambard>Terminei.|2>Eram anéis tão lindos!|4>Certo, agora é o pacto com <9:d4>, o espírito da lua.|2>E depois vamos ajudar Morrison, não é?|Brambard>Então vão à <6:2>Torre dos 12 Signos<6:0>, entre Freyland e Midgards.|Dizem que lá mora um espírito.|Não sei qual, mas, se puderem invocá-lo, será uma grande ajuda na luta.|4>Entendido. Muito obrigado.|Brambard>Então, volto para a aldeia antes de vocês.
+1188 Você obteve os Anéis do Pacto <8:15f> e <8:160>.
+11b8 1>É {6}!|...Então aqui é...?|6>Eu estava à espera de vocês.
+121e 6>...
+1238 6>Venham por aqui, por favor.|3>Esperaaa!
+126a 3>Me leva tambééém!
+128e 1>É um livro de magia!
+12ae {3} aprendeu <9:c5>.
+12d0 1>Mas comigo não adianta nada. Vou pôr de volta...
+1316 4>Que lápide mais estranha...
+133e 1>Dizem que daqui dá para ir ao fundo da floresta...|3>Vai ver <9:d8> sabe de alguma coisa!|4>É verdade.
+13ca {4}/<9:d8>, dizem que esta floresta tem uma parte ainda mais funda. Como se chega lá?|<9:d8>/Ninguém pode entrar no fundo desta floresta.|{4}/Por quê?|<9:d8>/Porque quem entra no fundo da Floresta de Treant jamais consegue sair.|{3}/Mas por quê?|<9:d8>/Ignorantes como vós não entenderiam. Mas, em poucas palavras...|<9:d8>/...além desta lápide, a floresta é um espaço fechado, uma dimensão isolada de tudo.|{4}/Não acredito...|{4}/<9:d8>, não há um jeito de entrar lá e voltar?|<9:d8>/Por pouco tempo, eu até poderia mandar-vos para lá...|{3}/Quanto tempo?|<9:d8>/Pouco tempo.|<9:d8>/Só digo que depende da <6:2>força mental de {4}<6:0>.|<9:d8>/Quereis mesmo ir ao fundo da Floresta de Treant?
+16aa Quer ir ao fundo da Floresta de Treant?
+16d4 3>Esperaaa!
+16e8 <9:d8>/Achastes o tronco sagrado. Nada mau, nada mau!|<9:d8>/Dizem que muitos tesouros dormem no fundo da floresta.|<9:d8>/Talvez vós consigais obtê-los.
+17ba <9:d8>/Nem a minha força é infinita.|<9:d8>/Não vos excedais.|<9:d8>/Aliás, o melhor é nem ir ao fundo da Floresta de Treant.
+1844 3>Então, eu espero na saída da floresta, tá?

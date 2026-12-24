@@ -30,6 +30,21 @@
 0b94 1>...
 0bac Morrison>Por que não vai lá fora respirar um pouco de ar puro?|Vai lhe fazer bem.
 0c04 Ajudante>Eu ajudo nesta casa.|Este lugar é ótimo.|O ar e a água são puros, e há natureza por todo lado...
+0c88 Pintor viajante>Eu sou o Kurio.|Na verdade, sou pintor. E o que mais mexe com a minha alma de artista é mesmo o corpo feminino!
+0d00 Pintor viajante>Está cuidando bem do meu <8:182>?|É uma peça única, viu?
+0d5a Pintor viajante>Oh, o que você tem aí não é um livro cheio de corpos femininos?!|Não me daria esse <8:e4>?
+0dea Pintor viajante>Uau, que demaaais!|Ah, não, a-ham...|Isto é magnífico!|Tome, é para você.
+0e7e Você obteve <8:182>.
+0e9e Pintor viajante>Hum, que pena...
+0ec4 Pintor viajante>Hum, o que é a arte...?
+0eea Menina>Meu bisavô foi um clérigo incrível!|E o avô do avô dele foi um herói que derrotou o rei demônio!|Não é mentira, não!
+0f92 Harold D. Morrison>Não tenho muito a oferecer, mas fiquem à vontade.
+0fe6 ???>Hum, quem são vocês?|Agora estou ocupado.|1>Você é o senhor Morrison?|???>De fato, eu me chamo Harold D. Morrison...|Harold>E vocês...|Será que você é {1}, de quem o meu avô falava?!|1>Sim, sou eu.|Harold>Então são vocês...|Eu deveria ajudá-los, mas...|...não tenho força para lutar contra Dhaos.|Como devem saber, o meu avô era Trinicus D. Morrison...|...e o antepassado dele era Edward...|Aqueles dois tinham uma força magnífica.|Mas, infelizmente, eu não herdei esse talento...|1>A sua boa vontade já basta.|4>Mais importante: o seu avô não contou o que vai acontecer com a gente?|Harold>Será que posso mesmo contar?|5>Deixa isso para lá. Eu não quero ouvir.|3>Por quê?|Que mal faz ouvir?|5>Ai, que chata! Já disse que não quero ouvir!|4>Calma, nada de discutir aqui.|5>...|4>É, melhor não perguntar...|3>Ah, mas por quê?|Que mal faz ouvir?!|4>Há coisas que os humanos não devem saber, ou que é melhor não saber.|3>Será...?|4>Desculpe, senhor Harold. Pode esquecer a minha pergunta?|Harold>Tudo bem, não se preocupem...|3>É que nem ler a sorte, a gente podia ouvir...|5>Se a gente ouvir e só depois agir, a história muda, não é?|Harold>...|Eu acho que cada um abre o próprio caminho no destino.|Os adivinhos gostam de dizer uma coisa...|"99% do destino de uma pessoa já está decidido."|"Mas o 1% que resta pode mudar com o esforço de cada um."|Na verdade, o meu avô não contou nada sobre o que acontece com vocês.|Cada um pode entender isso de um jeito.|Mas eu acho que ele não quis tirar de vocês esse 1% de esperança.|1>Sim, eu também acho.|3>Hein?|Só tem 1% de esperança?|2>Não acho que seja isso.|Ele quis dizer que o importante é se esforçar de coração.|4>Quem já sabe o resultado acaba relaxando ou desistindo.|3>Aaah, é mesmo!|5>Você entendeu de verdade?|3>Entendi, sim!!|Como você enche!!|4>Ei, ei, sem briga.|3>...|Harold>Bem, não tenho muito a oferecer...|...mas, ao menos, fiquem à vontade.
+1adc Cozinheiro>Tem feito pescatore?
+1b04 Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+1b9c Cozinheiro>Vou lhe ensinar este prato!
+1bc2 Você aprendeu a cozinhar Pescatore.
+1bf8 Cozinheiro>Oh, que lástima!
 1c1e 2>E nós, o que fazemos agora?
 1c56 5>O senhor Morrison disse aquilo, mas eu me recuso a ficar esperando!
 1cac 2>Eu...
@@ -71,3 +86,31 @@
 2be4 Você obteve <8:9e>.<6:0>|1>O que é isto?|2>Acho que vai ser útil.
 2c3e Morrison>{1}, que tal respirar um pouco de ar puro lá fora para se distrair?
 2c8a 1>Ah, sim.
+2c9e 1>É a despedida, não é...?|4>É...|Daqui, vamos só nós dois até Thor.|3>Não esqueçam da gente, tá?|Eu nunca, nunca vou me esquecer de vocês...|Nunca mesmo...
+2d8a {4}/{2}, não chore.|{4}/Tivemos um encontro que, normalmente, seria impossível...|{4}/Não... Conseguimos ter esse encontro.|{4}/Acho que devemos é ficar felizes por termos nos conhecido.|{2}/...|{2}/Sim...|{1}/{4}.../{3}...|{1}/Fiquem bem, vocês dois.|{4}/Sim, vocês também...
+2eda 3>Então, tchau, tchau!
+2f00 Morrison>O q-que é isso?!
+2f1c 3>Gente, olha aquilo!!
+2f3c 4>P-parece que passou...|1>O que está acontecendo, afinal?!
+2fa2 ???>Ah, parece que cheguei!|Esta é mesmo a casa do senhor Trinicus D. Morrison.
+3004 Morrison>Essa luz foi a do salto no tempo...|Quem é você?|???>Eu sou Harrison. Vim de 50 anos no futuro, por ordem do rei de Alvanista.
+30ae 4>O quê?|Do futuro?!|Harrison>Já faz alguns anos que Dhaos surgiu no nosso mundo.|O mundo está à beira da ruína. Esgotamos todos os meios, e só nos resta contar com vocês...|1>Então aquele meteorito era mesmo de Dhaos?!|Harrison>Ele atacou, como eu temia.|Dhaos deve ter medo de que eu leve vocês do passado para lá.
+324e 1>Não acredito...|Dhaos não tinha morrido?!
+32a0 3>Não dá para ficar parado aqui!
+32c8 4>Parece que ainda é cedo para a despedida.
+32f0 1>Vamos para o futuro!
+330e 2>Sim!
+3320 Morrison>Desta vez, sou eu que só atrapalharia.
+3356 Morrison>Vou esperar por vocês.|1>Sim.|Morrison>Quando voltarem, eu conto histórias dos seus pais, de antigamente.|...Voltem mesmo, está bem?|1>Sim!
+3400 1>{5}, venha também!
+3420 5>É claro!
+3432 3>Hummm...
+344a 3>Hum, hum...
+3464 3>Ele parece meio fraquinho...
+3486 5>?!|3>É que ele não passa muita confiança, sabe?
+34ce 5>O quê?! Sua...
+34ec 1>Pare com isso, {5}!|2>Sem briga, vocês dois!
+352c 3>Tá bom...
+3548 3>Bom, vê se se esforça, vo-cê!
+357c {1}/{5}, desculpe {3}.
+35a4 {1}/Não foi por mal.|{5}/...

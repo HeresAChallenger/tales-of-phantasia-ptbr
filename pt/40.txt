@@ -1,0 +1,128 @@
+0000 Capitão>Então, boa sorte!|Se quiserem descansar, usem o dormitório.|E, quando quiserem voltar, é só falar comigo.
+007c 1>Aqui é...|Parece o escritório de Demitel.|4>Talvez haja alguma coisa.|Vamos examinar com cuidado.
+00f0 Marinheiro>Que lugar sinistro...
+0112 Marinheiro>Tudo branco, não dá para ver nada!
+0138 1>É um livro de magia!!
+015a {3} aprendeu <9:c8>.
+017c 1>Mas comigo não adianta nada.|Vou pôr de volta.
+01c6 Capitão>Quer voltar?
+01e0 Capitão>Então, zarpar!
+01f6 Capitão>Quando quiser voltar, é só chamar.
+022a Capitão>Ué, já vai voltar?|O que vocês vieram fazer aqui, afinal?|Bom, tanto faz. O preço é o mesmo.|Tudo incluído, <14:5114>{c000} galds por cabeça. O grupo todo, <14:5116>{c000} galds.|Vamos?
+02e0 Capitão>Está bem.
+02f2 Capitão>Sem dinheiro não dá.
+0316 Capitão>Tem certeza?
+0332 Capitão>Está bem.
+0344 Capitão>Então, zarpar!
+035e Marinheiro>Estou descarregando o navio.
+0386 Marinheiro>Quero dar o fora deste fim de mundo!
+03ba Marinheiro>Não se apaixone por um homem do mar!
+03e2 Marinheiro>Tudo a estibordo!|Içar velas!|Eu sou aprendiz de marinheiro.|Um dia quero gritar isso com vontade!
+0484 Marinheiro>Até eu acho isso...|Marinheiro tem tudo a mesma cara.|Por que será?
+0500 Cozinheiro>Tem feito cozido de carne?
+0524 Cozinheiro>Eu sou um habitante do "Maravilhoso Mundo do Sabor".|Quero levar este sabor a mais gente!|Não quer conhecer o meu mundo também?
+05bc Cozinheiro>Vou lhe ensinar este prato!
+05e2 Você aprendeu a cozinhar Cozido de Carne.
+0614 Cozinheiro>Oh, que lástima!
+063a 1>O que um prisma faz em um lugar destes?|É pesado demais para mover.|Mas parece que dá para girar.
+06be Você encontrou uma chave.<6:0>|1>De onde será esta chave?
+06f6 Você obteve <8:37>.
+0716 1>Vou usar a chave que achamos no escritório.
+073a 1>Está trancada...
+075a 1>Que árvore imponente...
+077a 2>Não parece haver nada de diferente...
+07ae 4>Hum?|A árvore se mexeu agora mesmo?|1>Não foi só impressão?
+0804 4>Está se mexendo mesmo!
+0826 1>Certo, mais uma vez!!
+0844 4>É aqui?|Que casarão...|1>...|Mas por que Demitel atacou Hamel?|7>Acho que foi para mostrar o poder dele.|Para isso, Demitel matou até o próprio mestre...|2>O mestre?
+095c 7>Sim.|O meu pai, e também...
+0996 7>...a minha mãe...
+09b2 4>Vamos logo.|Não sou tão bonzinho a ponto de deixar um sujeito desses à solta.
+0a04 "Neste mundo há dois tipos de gente: os que mandam e os que obedecem."|"A massa é simples e, mais ainda, tola. 'Igualdade' é só um pretexto inventado por aqueles a quem nada foi dado."
+0ac4 "No fundo da escuridão, onde há chama negra e sombra negra, a luz brilha ainda mais."
+0b06 1>Entra um vento frio por aqui.
+0b2a ???>Que visitas mais barulhentas.
+0b48 1>Você é Demitel?!
+0b68 ???>Em pessoa.|Demitel>E o que tem isso?
+0ba8 1>Você matou os pais de {7}!|Prepare-se!|Demitel>Ora, conhecem o casal Scarlet?|Mas eu o reverenciava como mestre. Por que me tratam como assassino?|O casal morreu em um acidente.|1>O quê?!
+0caa Demitel>Quem foi que lhes contou essa história?|1>{7}, a filha dos Scarlet, é claro!
+0d28 Demitel>De fato, os Scarlet tinham uma filha...|E dizem que esta garota é ela?
+0da6 Demitel>Vão embora em paz.|Eu lhes conto a verdade.|{7}, a filha querida do meu mestre, morreu no acidente junto com os pais.
+0e32 Demitel>Não sei quem é essa garota nem o que ela pretende com isso...|...mas que história mais tola!|Ela não se parece em nada com {7}!
+0eee 4>Afinal, qual dos dois diz a verdade?|1>{7}, diga que é ele quem está mentindo!!
+0f56 Demitel>Se deixarem a garota aqui, eu os perdoo por invadirem a minha casa.|<6:2>Em quem você acredita?/<5:0>1. Na garota que diz ser {7}/2. No que Demitel está dizendo
+1016 1>(Eu quero acreditar nela... Deve haver algum motivo.)
+105a 1>(Ela não é {7}... O que eu faço?)
+109a 1>Aquela sombra!!|Você enfim se entregou!|Também serve a Dhaos!!
+10fe Demitel>O quê?!|Tch, você consegue ver?
+1138 1>Você, se esconda!
+115a Demitel>Hahahahaha!!|Não pensem que vão sair vivos daqui!!|Preparem-se!!!
+11ca 4>...|Será que fizemos a coisa certa?
+1208 2>{7}?!
+1220 4>Você está bem?!|7>Pessoal... M-muito obrigada...|2>Aguente firme!|7>A-agora eu também... posso ir para junto dos meus pais.|2>O quê?|7>Um último pedido...|Cuidem bem... da minha amiga de bom coração...|1>{7}, aguente firme!|Que amiga...?
+13a0 2>{7}!!
+13b8 2>V-vocês viram?|1>Eu vi!|4>O que foi aquilo?
+1404 2>{7}, parece que há algo na sua mão...|Isto é... uma fita?|1>Uma fita?
+1476 ???>Onde é que eu estou?|E {7}?|O que aconteceu com {7}?
+14ca 2>{7}...?|???>{7}?|Não... Eu sou...|Eu sou {3}.|4>{3}?!|3>{7} é a minha melhor amiga...
+1584 Há várias garrafas de bebida.
+159c Você obteve <8:8a>.
+15b8 1>Aqui não há nada.|Vamos procurar em outro lugar...
+15f2 Apareceu um pedaço de papel.<6:0>|1>Vejamos...|"Nada aqui. Que pena..."|...
+1668 "Um Elfo e Sua Visão da Vida"|<5:0><6:2>Quer ler?<6:0>
+169e A arte de tecer o mana, na origem, só pertencia aos elfos.|E assim devia ter continuado.|O caos do mundo começou quando surgiram os que têm sangue de elfo: os meio-elfos.|A magia devia ser só uma ferramenta do dia a dia.|Mas os meio-elfos ousaram usá-la como arma para matar.|É certo que, com muito estudo da magia, dá até para fazer cair as estrelas sobre a terra.|Mas, em um passado remoto, os elfos, meus ancestrais, selaram muitos feitiços poderosos.|Eu desejo um mundo que não precise deles.
+1890 "Memórias de Quem Viveu com os Elfos"|<5:0><6:2>Quer ler?<6:0>
+18ce O dia dos elfos começa com o nascer do sol.|Os homens saem para caçar na floresta. As mulheres cuidam da casa e depois da horta.|Terminam o trabalho antes do meio-dia. Depois do almoço, passam uma tarde calma, lendo.|Ao anoitecer, a vila se anima com os preparativos do jantar.|Quando o sol se põe, agradecem a Deus por mais um dia em paz e vão dormir.
+19f4 "Como os Elfos Usam a Magia"|<5:0><6:2>Quer ler?<6:0>
+1a2c Na vila dos elfos não há lenha.|Porque os elfos acendem o fogo com magia.|Na vila dos elfos não há depósito de gelo.|Porque os elfos fazem gelo com magia.|Na vila dos elfos não há pás.|Porque os elfos cavam a terra com magia.|Na vila dos elfos não há leques.|Porque os elfos fazem vento com magia.
+1b4e "A Origem do Mana"|<5:0><6:2>Quer ler?<6:0>
+1b7c Para quem usa magia, é sabido que o mana nasce de Yggdrasil, a árvore do mundo.|Mas entre os humanos, por incrível que pareça, quase ninguém sabe disso.
+1c08 1>Ai, que quente...
+1c20 5>Ei, por que a gente veio aqui?|1>Hã? É que... achei que pudesse haver alguma coisa.|4>Eu já tenho um pacto com Undine, da minha época.|5>É aqui que Undine estava?|Como se chama este lugar?
+1cf8 3>Ai, que gente chata!
+1d1c 3>É a Caverna da Erosão! Da "refeição"!
+1d44 4>Hum?
+1d56 4>Você não falou alguma coisa esquisita agora?
+1d8a 3>...Deixa pra lá, deixa pra lá!
+1db4 3>Falar em refeição me deixou com fome...
+1dfa 2>???|1>(Caverna da Erosão... dá fome?)
+1e36 3>Ei... {1}!
+1e52 3>Vamos fazer uma refeição aqui?
+1e7a 1>Bom, pode ser.
+1e9c 3>Oba♥
+1eb0 1>Vamos seguir viagem.
+1ec8 3>Aaah!
+1edc 3>Não tem melão? Melão?
+1f00 3>Eu adoooro melão!
+1f26 3>Pão de melão também♥
+1f44 5>Que papo é esse...?
+1f68 3>Tchã-rã!|Hoje eu fiz um prato especial!
+1fb4 Você aprendeu a cozinhar Prato Especial (?).
+1fea 1>Opa! Que cheiro bom!
+2012 5>Ei...
+2024 5>Isso é seguro mesmo?
+2044 3>Se é para reclamar, não coma!|4>Ei, ei, parem com isso.
+209a 4>Seja como for, vamos comer.
+20cc 1>Argh!
+20e2 4>Buááágh!
+20f8 5>Aaaaaaaah!
+2116 3>Ué?
+212a 3>{2}... os homens ficaram todos esquisitos.
+215e 2>...
+2178 1>{2}, pare de comer!
+219e 1>Você está pálida!
+21b8 O Prato Especial foi lacrado.
+21de 1>{3}!
+21f2 1>Você provou isto enquanto fazia?
+2226 3>D-do que você está falando?
+2244 3>Uáááááh!!!
+2260 3>O que é isto?
+2278 1>Como assim, "o que é"...?
+2292 5>Grrrrr...!
+22b0 5>Escuta aqui, {3}!
+22ca 5>Isto não é comida!|Sua cozinheira de araque!
+230c {3} recebeu o vergonhoso título "<9:1ad>".
+2344 3>H-hunf! Vou recuperar essa má fama rapidinho!
+2382 4>...E para que recuperar a má fama?
+23ac 4>Má fama a gente limpa...
+23d4 3>Ah, ué?

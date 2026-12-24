@@ -1,0 +1,64 @@
+0000 Caverna da Erosão
+0008 Há uma alavanca./Quer mudar a posição?
+0036 Há um interruptor./Quer apertar?
+0062 1>Isto é...|É um livro de magia!
+0094 {3} aprendeu <9:c0>.
+00b6 1>Mas comigo não adianta nada...|Vou pôr de volta...
+010c 1>Isto é...|É um livro de magia!
+013e {3} aprendeu <9:c4>.
+0160 1>Mas comigo não adianta nada...|Vou pôr de volta...
+01b6 ???/Quem é?!|???/Quem ousa perturbar o meu sono?!
+01f8 1>Q-quem está aí?!
+0210 <9:d0>/São vocês?!
+0228 <9:d0>/T-tende piedade...|<9:d0>/O que desejais?|4>Quero fazer um pacto.|><9:d0>/Que assim seja...|<9:d0>/Mostrai-me, pois, o anel de água-marinha.
+02d8 4>Agora rogo ao espírito da água:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+0358 {4} já pode invocar <9:d0>.
+038a 1>Ué, não abre...
+03aa 5>Ei, por que viemos aqui?|1>Hã? Bem... Achei que podia ter alguma coisa.|4>Com Undine, eu já fiz o pacto na minha época.|5>Undine morava aqui?|Mas que lugar é este?
+0482 3>Ai, como você enche!
+04a6 3>É a Caverna da Refeição! Re-fei-ção!
+04ce 4>Hum?
+04e0 4>Você não falou uma coisa esquisita agora?
+0514 3>...Deixa pra lá, deixa pra lá!
+053e 3>De tanto falar em refeição, fiquei com fome...
+0584 2>???|>{1}/(Caverna da Erosão... e a fome?)
+05c0 3>Ei, {1}...
+05dc 3>Vamos comer alguma coisa aqui?
+0604 1>É, pode ser.
+0626 3>Oba♥
+063a 1>Vamos seguir logo.
+0652 3>Buuu!
+0666 3>Não tem melão? Melão?
+068a 3>Eu adoooro melão!
+06b0 3>E pão de melão também♥
+06ce 5>Como é que é...?
+06f2 3>Tcharam!|Desta vez, fui eu que fiz um prato especial!
+073e Você aprendeu a cozinhar Prato Especial?
+0774 1>Opa! Que cheiro bom!
+079c 5>Ei...
+07ae 5>Isto é seguro mesmo?
+07ce 3>Se é para reclamar, então não coma!|4>Ei, ei, parem com isso.
+0824 4>Seja como for, vamos comer.
+0856 1>Uaaah!
+086c 4>Blargh!
+0882 5>Uaaaaaaaah!
+08a0 3>Hein?
+08b4 {3}/{2}... Os meninos estão todos esquisitos...
+08e8 2>...
+0902 {1}/Não coma isso, {2}!
+0928 1>Você está ficando pálida!
+0942 O Prato Especial foi proibido para sempre.
+0968 1>{3}!
+097c 1>Você provou isto enquanto cozinhava?
+09b0 3>D-do que você está falando?
+09ce 3>Eeeeca!!!
+09ea 3>O que é isto?
+0a02 1>"O que é isto"...?
+0a1c 5>Hmmmmm...!
+0a3a 5>Escute aqui, {3}!
+0a54 5>Isto não é comida!|Sua cozinheira...!
+0a96 {3} ganhou a má fama de "<9:1ad>".
+0ace 3>H-hunf! Essa má fama eu recupero rapidinho!
+0b0c 4>...E para que você quer recuperar a má fama?
+0b36 4>Má fama é para a gente se livrar dela...
+0b5e 3>Ué? É mesmo?

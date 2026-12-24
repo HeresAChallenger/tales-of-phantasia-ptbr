@@ -1,0 +1,78 @@
+0000 4>Certo, vou invocar os espíritos.
+0022 1>Aqui é...|4>Será que é aqui que se invocam os espíritos?|2>Com certeza!|E há quatro salas.|4>Certo. Vocês esperem aqui.
+00da Mina Moria, subsolo <14:40a0>{c000}
+00f4 Há uma alavanca.|Quer mudar a posição?
+0122 "Sem saída"
+0132 "<9:d0>, espírito que rege a água, repousa em uma ilha do mar do norte."
+0164 4>Já temos o pacto com <9:d0>.
+0190 4>Uma ilha do mar do norte... Deve ser a ilha deserta ao norte de Venezia.|Vamos pedir ao capitão que nos leve.
+0212 "<9:d2>, espírito que rege o fogo, vaga pela Caverna das Areias Quentes."
+0244 4>Já temos o pacto com <9:d2>.
+0270 4>Caverna das Areias Quentes?|Deserto, só há em Freyland...
+02c0 "<9:d1>, espírito que rege a terra, mora na Caverna dos Espíritos."
+02f4 4>Já temos o pacto com <9:d1>.
+0320 4>A Caverna dos Espíritos fica a leste de Belladam.|O jeito é ir até lá...
+037c 4>Nunca ouvi falar dessa Caverna dos Espíritos...|Acho melhor perguntar em Alvanista.
+03fc "<9:cf>, espírito que rege o vento, dança no Vale dos Lamentos."|4>Já temos o pacto com <9:cf>.
+0456 Quer voltar?
+046c Qual espírito vai invocar?/<5:0>1. <9:d2>  2. <9:d1>/3. <9:cf>  4. <9:d0>
+04c2 Esse espírito já foi invocado.
+04f0 Já há um espírito aqui.|Ele vai ser trocado. Tudo bem?
+0532 Esse espírito já foi invocado ao norte.|Quer mudá-lo de lugar?
+0584 Esse espírito já foi invocado a leste.|Quer mudá-lo de lugar?
+05d6 Esse espírito já foi invocado ao sul.|Quer mudá-lo de lugar?
+0628 Esse espírito já foi invocado a oeste.|Quer mudá-lo de lugar?
+067a ???/Quem é?
+0692 ???/Quem me chama?!
+06b8 4>O q-que foi isso?|De quem é essa voz?!
+06e6 ???/Venham até a lápide...
+0710 {1}/Será que aquele é <9:d3>?
+073a 4>Você é <9:d3>, que comanda os quatro grandes espíritos?|><9:d3>/Isso mesmo...|<9:d3>/São vocês?|<9:d3>/Vocês me chamaram?|4>Exatamente.|><9:d3>/E o que querem?|4>Procuro o anel do pacto com <9:d4>.|Queria que abrisse a porta que leva ao fundo.|><9:d3>/Entendo...|<9:d3>/Lá no fundo fica o tesouro...|<9:d3>/Pode ser que esteja lá o que vocês procuram.|<9:d3>/Mas, antes, mostrem a sua força!
+08f6 <9:d3>/Uuuugh...|<9:d3>/V-vocês não falavam à toa...|{4}/Vamos, <9:d3>! Abra a porta do fundo.|<9:d3>/E-está bem.|<9:d3>/Ho, ho, ho...|<9:d3>/Gostei de vocês!|<9:d3>/Eu até poderia lhes emprestar a minha força...|{4}/...?!|<9:d3>/Por que o espanto?|<9:d3>/Estou propondo um pacto entre nós.|{4}/I-incrível!|{4}/Um pacto com <9:d3>, que comanda os quatro grandes espíritos!|{3}/Obrigada, vovô♥
+0ad0 <9:d3>/(V-vovô...)|<9:d3>/A-ham!|<9:d3>/E-então, o anel de turquesa...
+0b3e 4>Agora rogo ao espírito das moléculas:|pelo pacto do anel, que o espírito me obedeça...|Meu nome é {4}...
+0bc0 {4} já pode invocar <9:d3>.
+0bf4 {4} recebeu o título "<9:1b3>".
+0c20 1>A G-Gungnir...|><9:d3>/Ho, ho, ho!|<9:d3>/A verdadeira força dessa lança é muito maior.|<9:d3>/Eu só despertei um pouquinho dela.
+0cc4 Parte da força da Gungnir foi libertada.
+0cf8 2>Qual espírito devemos invocar em cada lugar?
+0d32 3>Charada não é muito comigo...
+0d56 1>Parece que aqui não há inimigos. Vamos pensar com calma.
+0d9a {1}/Sem {3}, não dá para ler o que está escrito na lápide.
+0dd8 "Na direção que sugere a morte, convida aquele que rege a destruição."|"Onde se sente o sopro da vida, ali é o lugar daquele que rege o nascimento."|"A donzela que chora pelos que partem deve ser chamada onde se sente a morte à esquerda."|"O vento, de frente para a donzela, sopra igual para todos, como o correr do tempo."|3>É isso que está escrito!
+0ee4 3>Será que é para invocar os espíritos da terra, da água, do fogo e do vento em algum lugar, e aí a porta abre?
+0f38 4>Invocar os espíritos, sim... Mas qual deles, e em que lugar?
+0f92 4>Os espíritos da terra, da água, do fogo e do vento?|Ainda não temos pacto com todos eles.|2>Acho que em Alvanista podemos descobrir onde eles estão.|4>É verdade. Vamos até lá.
+1048 Tropa de abastecimento>Somos a tropa de abastecimento de Alvanista.|Fornecemos mantimentos, mas os civis pagam o valor inteiro.|Do que precisam?
+10fa Tropa de abastecimento>É que são as regras...
+1124 Aventureiro>Este é o acampamento da equipe que pesquisa as ruínas dos anões.|Que tal descansarem um pouco também?
+119c Aventureiro>Não sabemos se é natural ou artificial...|...mas no centro das ruínas há uma cavidade gigantesca.|Parece que os anões fizeram as suas casas ali.
+125a Soldado>Os monstros são fortes demais. Não dá para avançar.
+1290 Aventureiro>Dizem que os anões eram habilidosos e faziam itens misteriosos.
+12d8 Vigia>Vocês também são exploradores?|A entrada das ruínas dos anões fica na sala a nordeste daqui.
+1344 Soldado>Daqui para baixo ficam as ruínas dos anões, achadas há pouco.
+1388 Soldado>Voltem sãos e salvos...
+13a8 Aventureiro>Aqui dá para descansar.|<6:2>Quer descansar?
+13e4 1>O que é isto?
+13f8 4>Esta lápide...|2>Há desenhos gravados.|Também parecem letras de alguma língua.
+1458 4>Isto é...!|Não consigo ler...|3>Hum, deixa eu ver...
+14a8 4>Você sabe que letras são essas?!
+14d0 3>Saber Élfico Primordial...|É a língua que os antigos elfos usavam!|É normal os humanos não entenderem.
+1568 1>Que incrível, {3}!|Mudei de ideia sobre você.
+159c 3>Eu sou meio-elfa, claro que eu sei!|...|Vai dizer que você achava que eu era burra?
+1630 4>B-bem, não fique com raiva.|E então, dá para saber o que está escrito?
+1680 3>Buuuu... Espera aí!
+16a4 1>Vamos até lá!|4>Sim, vamos.
+16da Vigia>Vocês também são exploradores?|A entrada das ruínas dos anões fica na sala a nordeste daqui.|1>É mesmo?|Vigia>Sim.|4>Ruínas dos anões...
+1796 Aventureiro>Daqui para baixo ficam as ruínas dos anões, achadas há pouco.|4>Ruínas dos anões...
+1802 3>Quanto tesouro♥|Que demais!
+1838 1>Achei!
+184e 4>Sério?!
+1864 4>...
+187e 4>Isto é um enfeite comum.|Não parece ser o anel do pacto.
+18ca 3>Achei um anel!
+18e4 2>Aqui também há um.
+1902 1>Mas isto...|...está quebrado...|4>E o resto?|2>Parece que não há mais nada parecido com um anel.
+1984 4>...
+199e 3>E agora?|4>Com a minha força, não...|Talvez seja melhor voltar a <6:2>Alvanista<6:0>...
+1a1e Você obteve dois anéis quebrados.
