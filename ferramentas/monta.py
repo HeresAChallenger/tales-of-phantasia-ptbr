@@ -554,6 +554,8 @@ def monta(saida):
     _,E_=codigo();_,F_=codigo2(E_);f=enc(C.aplica(COMB(),sys.modules[__name__],F_,*F_['titulos']));print('combate',len(f));grava(1045,f)
     import monstros as Z
     P=Z.nomes(B0);grava(Z.LIVRO,Z.livro(raw(Z.LIVRO),sys.modules[__name__],P))
+    import sorteio as A
+    grava(A.ENT,A.nomes(raw(A.ENT),sys.modules[__name__]))
     import imagens as I
     grava(0,I.tudo(0,bytes(D[W[0]&~0x7ff:W[1]&~0x7ff]),sys.modules[__name__])[0])
     for i in I.ENT:grava(i,I.tudo(i,D0[W[i]&~0x7ff:W[i+1]&~0x7ff],sys.modules[__name__])[0])

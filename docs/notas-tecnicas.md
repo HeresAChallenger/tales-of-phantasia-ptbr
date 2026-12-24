@@ -50,3 +50,4 @@ Feitos com To-Recomp/ps2recomp no modo interpretado, com uma imagem sem vídeos 
 - **Letreiros do combate:** textura da entrada 994 (bloco em 100) e tabela de recortes no bloco em 9356 (u, v, largura, altura, dx, dy). Cada letreiro usa 48 x 13 pontos.
 - **Outros desenhos:** entrada 0 (bloco em 9348: botões de itens, balões, elementos), entrada 23 (créditos) e entrada 4 (título). Tudo em `ferramentas/imagens.py`.
 - **Tipo do equipamento:** no original vem em uma linha com barra larga; duas linhas cobriam a descrição, por isso usa hífen.
+- **Botão Auto da tela de nomes:** entrada 10, tabela de 2.481 endereços em 8 e nomes a partir de 0x136d (homens até 1099, mulheres, e em hiragana os de Suzu). `ferramentas/sorteio.py` troca por nomes nossos.

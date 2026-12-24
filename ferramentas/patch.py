@@ -47,7 +47,7 @@ def entrada(i):
         nonlocal pos
         assert o[src:src+t]==n[pos:pos+t];P.append(['c',a+src,t]);pos+=t
     if i in(2,1045):b(0,0)
-    elif i==17:
+    elif i in(10,17):
         for p in delta(o,n):
             if isinstance(p,list):P.append(['c',a+p[0],p[1]])
             else:P.append(['l',p])
