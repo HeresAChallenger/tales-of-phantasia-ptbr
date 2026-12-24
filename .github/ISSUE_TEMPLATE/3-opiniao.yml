@@ -1,0 +1,33 @@
+name: Opinião sobre a tradução
+description: Diga se o texto está natural, se a letra é boa de ler e se vale a pena continuar assim
+title: "[Opinião] "
+body:
+  - type: textarea
+    id: texto
+    attributes:
+      label: O texto soa natural?
+      description: Aponte falas estranhas, duras ou fora do jeito do personagem.
+    validations:
+      required: true
+  - type: textarea
+    id: letra
+    attributes:
+      label: A letra está boa de ler?
+      description: Principalmente a pequena dos menus.
+  - type: textarea
+    id: nomes
+    attributes:
+      label: Os nomes de itens, técnicas e títulos agradam?
+  - type: input
+    id: ate
+    attributes:
+      label: Até onde você jogou
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      value: beta 1
+    validations:
+      required: true

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tales of Phantasia (PS1) em português: aplicador</title>
+<style>
+:root{color-scheme:light dark;--fundo:#f6f4ee;--texto:#23211c;--suave:#625d52;--linha:#cfc8b8;--acao:#1f5f4a;--sobre:#fff;--erro:#a3301c}
+@media(prefers-color-scheme:dark){:root{--fundo:#1b1c1a;--texto:#ece8dd;--suave:#aca693;--linha:#45443d;--acao:#8fd0b5;--sobre:#12251d;--erro:#f09a86}}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 system-ui,sans-serif}
+main{max-width:38rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 .75rem}
+p{margin:0 0 1rem}.suave{color:var(--suave);font-size:.95rem}
+label.escolha{display:block;border:2px dashed var(--linha);border-radius:10px;padding:1.5rem;margin:1.5rem 0;cursor:pointer}
+label.escolha:focus-within,label.escolha.sobre{border-color:var(--acao)}
+label.escolha strong{display:block;margin-bottom:.5rem}
+input[type=file]{max-width:100%;font:inherit}
+progress{width:100%;height:.8rem;accent-color:var(--acao)}
+a.baixar{display:inline-block;background:var(--acao);color:var(--sobre);text-decoration:none;font-weight:600;border-radius:8px;padding:.7rem 1.1rem;margin:0 .5rem .6rem 0}
+.erro{color:var(--erro);font-weight:600}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Tales of Phantasia (PS1) em português do Brasil</h1>
+<p><strong>Versão beta 1.</strong> Os menus, os itens e o começo da história estão em português, até o fim da conversa com Lenios na vila de Belladam. Um aviso dentro do jogo marca esse ponto.</p>
+<p class="suave">Da vila seguinte em diante, as falas continuam em japonês, com algumas letras trocadas. Isso é esperado e não precisa ser relatado.</p>
+<p class="suave">Tudo acontece no seu computador. Nada é enviado pela internet e a sua imagem original não é alterada: a página cria uma cópia traduzida.</p>
+<label class="escolha" id="zona"><strong>Escolha o arquivo .bin do jogo original japonês</strong>
+<input type="file" id="arq" multiple></label>
+<div id="andamento" hidden><p id="passo" aria-live="polite"></p><progress id="barra" max="1" value="0"></progress></div>
+<p id="erro" class="erro" role="alert" hidden></p>
+<div id="pronto" hidden>
+<p id="resumo"></p>
+<p id="links"></p>
+<p class="suave">Baixe os dois arquivos para a mesma pasta e abra o .cue no emulador. Comece um jogo novo: um estado salvo (save state) da versão japonesa traz os menus antigos de volta.</p>
+</div>
+</main>
+<script>
+'use strict';
+const RECEITA = '@@RECEITA@@';
+/* ---------- leitura do CD ---------- */
+class Falha extends Error {}
+const bytes = async (f, a, b) => new Uint8Array(await f.slice(a, b).arrayBuffer());
+const u32 = (d, o) => (d[o] | d[o+1] << 8 | d[o+2] << 16 | d[o+3] << 24) >>> 0;
+const txt = (d, a, b) => String.fromCharCode(...d.subarray(a, b));
+
+async function abreDisco(f) {
+  const c = await bytes(f, 0, 16);
+  if (txt(c, 0, 8) === 'MComprHD') throw new Falha('Este arquivo é um CHD. Converta-o antes para .bin com o programa chdman (chdman extractcd -i jogo.chd -o jogo.cue) e escolha o .bin gerado.');
+  if (txt(c, 0, 4) === '\0PBP') throw new Falha('Este arquivo é um EBOOT de PSP (PBP). É preciso a imagem do CD em .bin ou .iso.');
+  if (txt(c, 0, 3) === 'ECM') throw new Falha('Este arquivo está em ECM. Descompacte-o antes para .bin.');
+  if (txt(c, 0, 2) === 'PK' || txt(c, 0, 2) === '7z' || txt(c, 0, 4) === 'Rar!') throw new Falha('Este arquivo está compactado. Descompacte-o antes e escolha o .bin.');
+  for (const [tam, ini] of [[2352, 24], [2352, 16], [2048, 0], [2336, 8]]) {
+    const v = await bytes(f, 16 * tam + ini, 16 * tam + ini + 2048);
+    if (v.length === 2048 && v[0] === 1 && txt(v, 1, 6) === 'CD001') return { f, tam, ini, pvd: v, setores: Math.floor(f.size / tam) };
+  }
+  throw new Falha('Não encontrei um CD de PlayStation neste arquivo. Escolha o .bin maior, com cerca de 580 MB.');
+}
+async function leArquivo(disco, lba, tamanho, avanco) {
+  const n = Math.ceil(tamanho / 2048), saida = new Uint8Array(n * 2048), LOTE = 2048;
+  if (lba + n > disco.setores) throw new Falha('A imagem do CD está incompleta. Confira se a cópia terminou corretamente.');
+  for (let s = 0; s < n; s += LOTE) {
+    const q = Math.min(LOTE, n - s);
+    const cru = await bytes(disco.f, (lba + s) * disco.tam, (lba + s + q) * disco.tam);
+    if (disco.tam === 2048) saida.set(cru, s * 2048);
+    else for (let i = 0; i < q; i++) { const o = i * disco.tam + disco.ini; saida.set(cru.subarray(o, o + 2048), (s + i) * 2048); }
+    if (avanco) avanco(q * 2048);
+  }
+  return saida.subarray(0, tamanho);
+}
+async function lista(disco) {
+  const achados = [], vistos = new Set();
+  async function pasta(lba, tam, caminho) {
+    if (vistos.has(lba)) return; vistos.add(lba);
+    const d = await leArquivo(disco, lba, tam);
+    for (let b = 0; b < tam; b += 2048)
+      for (let o = b; o < b + 2048 && d[o];) {
+        const L = d[o], nome = txt(d, o + 33, o + 33 + d[o + 32]);
+        if (nome !== '\0' && nome !== '\x01') {
+          const item = { nome: caminho + nome.replace(/;\d+$/, ''), lba: u32(d, o + 2), tamanho: u32(d, o + 10) };
+          if (d[o + 25] & 2) await pasta(item.lba, item.tamanho, item.nome + '/'); else achados.push(item);
+        }
+        o += L;
+      }
+  }
+  await pasta(u32(disco.pvd, 158), u32(disco.pvd, 166), '');
+  return achados;
+}
+/* ---------- SHA-1 ---------- */
+class SHA1 {
+  constructor() { this.h = new Int32Array([0x67452301, 0xEFCDAB89, 0x98BADCFE, 0x10325476, 0xC3D2E1F0]); this.w = new Int32Array(80); this.r = new Uint8Array(0); this.n = 0; }
+  poe(d) {
+    this.n += d.length;
+    if (this.r.length) { const j = new Uint8Array(this.r.length + d.length); j.set(this.r); j.set(d, this.r.length); d = j; }
+    const fim = d.length - d.length % 64; for (let o = 0; o < fim; o += 64) this.bloco(d, o);
+    this.r = d.slice(fim);
+  }
+  bloco(d, o) {
+    const w = this.w, h = this.h; let x;
+    for (let i = 0; i < 16; i++, o += 4) w[i] = d[o] << 24 | d[o+1] << 16 | d[o+2] << 8 | d[o+3];
+    for (let i = 16; i < 80; i++) { x = w[i-3] ^ w[i-8] ^ w[i-14] ^ w[i-16]; w[i] = x << 1 | x >>> 31; }
+    let a = h[0], b = h[1], c = h[2], e = h[3], g = h[4];
+    for (let i = 0; i < 80; i++) {
+      const t = (a << 5 | a >>> 27) + g + w[i] + (i < 20 ? (b & c | ~b & e) + 0x5A827999 : i < 40 ? (b ^ c ^ e) + 0x6ED9EBA1 : i < 60 ? (b & c | b & e | c & e) + 0x8F1BBCDC : (b ^ c ^ e) + 0xCA62C1D6) | 0;
+      g = e; e = c; c = b << 30 | b >>> 2; b = a; a = t;
+    }
+    h[0] += a; h[1] += b; h[2] += c; h[3] += e; h[4] += g;
+  }
+  fim() {
+    const n = this.n, p = new Uint8Array((n % 64 < 56 ? 64 : 128) - n % 64), v = new DataView(p.buffer);
+    p[0] = 128; v.setUint32(p.length - 8, Math.floor(n / 2 ** 29)); v.setUint32(p.length - 4, n * 8 % 2 ** 32); this.poe(p);
+    return [...this.h].map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
+  }
+}
+const sha1 = d => { const s = new SHA1(); s.poe(d); return s.fim(); };
+const de64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+/* ---------- compressão usada pelo jogo ---------- */
+const R = 4096;
+function anel() {
+  const r = new Uint8Array(R); let p = 0;
+  for (let i = 0; i < 256; i++) for (let k = 0; k < 8; k++) r[p++] = k & 1 ? 0 : i;
+  for (let i = 0; i < 256; i++) for (let k = 0; k < 7; k++) r[p++] = k & 1 ? 255 : i;
+  return r;
+}
+function abre(d, o) {
+  const tipo = d[o], n = u32(d, o + 1), cap = u32(d, o + 5), s = d.subarray(o + 9, o + 9 + n), run = tipo === 3, saida = new Uint8Array(cap);
+  if (tipo === 0) return s.slice(0, cap);
+  const r = anel(); let p = R - (run ? 17 : 18), i = 0, w = 0, fl = 0, b = 0;
+  const poe = c => { if (w < cap) { r[p] = c; p = p + 1 & 4095; saida[w++] = c; } };
+  while (i < n && w < cap) {
+    if (!b) { fl = s[i++]; b = 8; }
+    const t = fl & 1; fl >>= 1; b--;
+    if (t) { if (i >= n) break; poe(s[i++]); continue; }
+    if (i + 1 >= n) break;
+    const a = s[i], c = s[i + 1], l = c & 15, h = c >> 4; i += 2;
+    if (run && l === 15) { let k, v; if (h) { k = h + 3; v = a; } else { k = a + 19; v = s[i++]; } while (k--) poe(v); continue; }
+    const q = a | h << 8; for (let k = 0; k < l + 3; k++) poe(r[q + k & 4095]);
+  }
+  if (w !== cap) throw new Error('bloco incompleto');
+  return saida;
+}
+function fecha(s) {
+  const n = s.length, h = new Uint8Array(n + R), r = anel(), st = R - 17;
+  for (let k = 1; k <= R; k++) h[R - k] = r[st - k & 4095];
+  h.set(s, R);
+  const ml = new Int32Array(n + 1), mp = new Int32Array(n + 1), hd = new Int32Array(262144).fill(-1), pv = new Int32Array(n + R);
+  for (let i = 0; i < n + R - 2; i++) {
+    const x = Math.imul(h[i] | h[i + 1] << 8 | h[i + 2] << 16, -1640531535) >>> 14;
+    if (i >= R) {
+      const p = i - R, mx = Math.min(n - p, 17); let q = hd[x];
+      while (q >= 0 && i - q <= 4095) { let l = 0; while (l < mx && h[q + l] === h[i + l]) l++; if (l > ml[p]) { ml[p] = l; mp[p] = q - R; if (l === mx) break; } q = pv[q]; }
+    }
+    pv[i] = hd[x]; hd[x] = i;
+  }
+  const c = new Uint32Array(n + 1), t = new Uint16Array(n + 1); let run = 0;
+  for (let i = n - 1; i >= 0; i--) {
+    run = i < n - 1 && s[i] === s[i + 1] ? run + 1 : 1; c[i] = c[i + 1] + 9; t[i] = 0;
+    for (let l = 3; l <= ml[i]; l++) if (c[i + l] + 17 < c[i]) { c[i] = c[i + l] + 17; t[i] = l; }
+    const m = Math.min(run, 274); for (let l = 4; l <= m; l++) { const k = c[i + l] + (l <= 18 ? 17 : 25); if (k < c[i]) { c[i] = k; t[i] = l | 0x8000; } }
+  }
+  const o = new Uint8Array((n * 9 >> 3) + 73); let w = 9, fp = 9, bit = 8;
+  for (let i = 0; i < n;) {
+    if (bit === 8) { fp = w++; bit = 0; }
+    const l = t[i] & 0x7fff;
+    if (!l) { o[fp] |= 1 << bit; o[w++] = s[i++]; }
+    else if (t[i] & 0x8000) { if (l <= 18) { o[w++] = s[i]; o[w++] = l - 3 << 4 | 15; } else { o[w++] = l - 19; o[w++] = 15; o[w++] = s[i]; } i += l; }
+    else { const a = st + mp[i] & 4095; o[w++] = a & 255; o[w++] = a >> 8 << 4 | l - 3; i += l; }
+    bit++;
+  }
+  o[0] = 3; new DataView(o.buffer).setUint32(1, w - 9, true); new DataView(o.buffer).setUint32(5, n, true);
+  return o.slice(0, w);
+}
+/* ---------- códigos de correção dos setores do CD ---------- */
+const EDC = new Uint32Array(256), F2 = new Uint8Array(256), BI = new Uint8Array(256);
+for (let i = 0; i < 256; i++) {
+  let e = i; for (let k = 0; k < 8; k++) e = e >>> 1 ^ (e & 1 ? 0xD8018001 : 0); EDC[i] = e;
+  const j = (i << 1 ^ (i & 128 ? 0x11D : 0)) & 255; F2[i] = j; BI[i ^ j] = i;
+}
+function ecc(z, ma, me, mu, inc, dest) {
+  const tam = ma * me;
+  for (let a = 0; a < ma; a++) {
+    let ix = (a >> 1) * mu + (a & 1), x = 0, y = 0;
+    for (let b = 0; b < me; b++) { const v = z[12 + ix]; ix += inc; if (ix >= tam) ix -= tam; x ^= v; y ^= v; x = F2[x]; }
+    x = BI[F2[x] ^ y]; z[dest + a] = x; z[dest + a + ma] = x ^ y;
+  }
+}
+function setor(z) {
+  let e = 0; for (let i = 16; i < 2072; i++) e = e >>> 8 ^ EDC[(e ^ z[i]) & 255];
+  new DataView(z.buffer, z.byteOffset).setUint32(2072, e >>> 0, true);
+  const cab = z.slice(12, 16); z.fill(0, 12, 16);
+  ecc(z, 86, 24, 2, 86, 2076); ecc(z, 52, 43, 86, 88, 2248); z.set(cab, 12);
+}
+/* ---------- tradução ---------- */
+async function receita() {
+  const s = new Blob([de64(RECEITA)]).stream().pipeThrough(new DecompressionStream('deflate'));
+  return JSON.parse(await new Response(s).text());
+}
+async function traduz(D, H, r, avisa) {
+  const B = [];
+  for (let i = 0; i < r.blocos.length; i++) {
+    const [o, d] = r.blocos[i]; let x = abre(D, o);
+    if (d) {
+      const p = d.map(k => typeof k === 'string' ? de64(k) : x.subarray(k[0], k[0] + k[1])), y = new Uint8Array(p.reduce((s, q) => s + q.length, 0)); let w = 0;
+      for (const q of p) { y.set(q, w); w += q.length; } x = y;
+    }
+    B.push(fecha(x)); if (i % 4 === 0) { avisa(i / r.blocos.length); await new Promise(f => setTimeout(f)); }
+  }
+  const N = D.slice(), HN = H.slice(), v = new DataView(HN.buffer);
+  for (const [a, partes] of r.entradas) {
+    let w = a;
+    for (const p of partes) {
+      if (p[0] === 'c') { N.set(D.subarray(p[1], p[1] + p[2]), w); w += p[2]; }
+      else if (p[0] === 'z') { N.fill(0, w, w + p[1]); w += p[1]; }
+      else { const q = p[0] === 'b' ? B[p[1]] : de64(p[1]); N.set(q, w); w += q.length; }
+    }
+  }
+  for (const [i, d] of r.cab) v.setUint32(4 * i, v.getUint32(4 * i, true) + d, true);
+  if (sha1(N) !== r.depois[0] || sha1(HN) !== r.depois[1]) throw new Error('a tradução não conferiu no fim');
+  return [N, HN];
+}
+async function processa(f, avisa) {
+  avisa('Abrindo a imagem do CD…', 0);
+  const disco = await abreDisco(f), arqs = await lista(disco), acha = n => arqs.find(a => a.nome.toUpperCase().endsWith(n));
+  const ad = acha('DATA.BIN'), ah = acha('HEAD.BIN');
+  if (!ad || !ah) throw new Falha('Este CD abriu, mas não parece ser o Tales of Phantasia.');
+  if (disco.tam !== 2352 || disco.ini !== 24) throw new Falha('Preciso da imagem completa do CD, em .bin com setores de 2352 bytes.');
+  let l = 0; const r = await receita();
+  const D = await leArquivo(disco, ad.lba, ad.tamanho, n => avisa('Lendo o jogo…', .3 * (l += n) / ad.tamanho)), H = await leArquivo(disco, ah.lba, ah.tamanho);
+  avisa('Conferindo a versão…', .3); await new Promise(f => setTimeout(f));
+  const s = [sha1(D), sha1(H)];
+  if (s[0] === r.depois[0]) throw new Falha('Esta imagem já está traduzida.');
+  if (s[0] !== r.antes[0] || s[1] !== r.antes[1]) throw new Falha('Esta imagem não é a original japonesa (SLPS-01770) ou já foi modificada por outra tradução.');
+  const [N, HN] = await traduz(D, H, r, p => avisa('Traduzindo…', .35 + .45 * p));
+  const partes = []; let pos = 0, trocados = 0; const T = 2352;
+  for (const [arq, antes, agora] of [[ah, H, HN], [ad, D, N]].sort((a, b) => a[0].lba - b[0].lba)) {
+    const q = Math.ceil(arq.tamanho / 2048); let i = 0;
+    const igual = k => { for (let o = k * 2048, e = Math.min(o + 2048, arq.tamanho); o < e; o++) if (antes[o] !== agora[o]) return false; return true; };
+    while (i < q) {
+      if (igual(i)) { i++; continue; }
+      let j = i + 1; while (j < q && j - i < 512 && !igual(j)) j++;
+      const a = (arq.lba + i) * T, cru = await bytes(f, a, a + (j - i) * T);
+      for (let k = i; k < j; k++) { const z = cru.subarray((k - i) * T, (k - i + 1) * T); z.set(agora.subarray(k * 2048, Math.min((k + 1) * 2048, arq.tamanho)), 24); setor(z); }
+      partes.push(f.slice(pos, a), cru); pos = a + cru.length; trocados += j - i; avisa('Gravando a cópia traduzida…', .8 + .2 * i / q); i = j;
+    }
+  }
+  partes.push(f.slice(pos));
+  return { blob: new Blob(partes, { type: 'application/octet-stream' }), trocados };
+}
+/* ---------- tela ---------- */
+const $ = id => document.getElementById(id), NOME = 'Tales of Phantasia (PT-BR, beta 1)';
+let urls = [];
+function link(blob, nome, rotulo) {
+  const a = document.createElement('a'); a.className = 'baixar'; a.download = nome; a.href = URL.createObjectURL(blob); a.textContent = rotulo; urls.push(a.href); $('links').append(a);
+}
+async function comeca(lista) {
+  const f = [...lista].sort((a, b) => b.size - a.size)[0]; if (!f) return;
+  $('erro').hidden = $('pronto').hidden = true; $('andamento').hidden = false; $('arq').disabled = true;
+  urls.forEach(u => URL.revokeObjectURL(u)); urls = []; $('links').textContent = '';
+  try {
+    const r = await processa(f, (t, p) => { if ($('passo').textContent !== t) $('passo').textContent = t; $('barra').value = p; });
+    $('resumo').textContent = 'Pronto. A cópia traduzida foi conferida.';
+    link(r.blob, NOME + '.bin', 'Baixar o .bin (' + Math.round(r.blob.size / 1e6) + ' MB)');
+    link(new Blob(['FILE "' + NOME + '.bin" BINARY\r\n  TRACK 01 MODE2/2352\r\n    INDEX 01 00:00:00\r\n']), NOME + '.cue', 'Baixar o .cue');
+    $('pronto').hidden = false;
+  } catch (e) {
+    $('erro').textContent = e instanceof Falha ? e.message : 'Algo deu errado (' + e.message + '). Mande esta mensagem na conversa.';
+    $('erro').hidden = false;
+  }
+  $('andamento').hidden = true; $('arq').disabled = false;
+}
+$('arq').addEventListener('change', e => comeca(e.target.files));
+for (const t of ['dragover', 'dragleave', 'drop']) $('zona').addEventListener(t, e => {
+  e.preventDefault(); $('zona').classList.toggle('sobre', t === 'dragover'); if (t === 'drop' && !$('arq').disabled) comeca(e.dataTransfer.files);
+});
+</script>
+</body>
+</html>

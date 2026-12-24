@@ -1,0 +1,47 @@
+0000 1>Se não me engano, a casa do meu tio fica a noroeste.
+0034 Cidade de Euclid
+058e "Hospede-se aqui!/Ótimo serviço, boa comida!/Pousada Euclid Inn"
+05e0 1>Atrás não há nada escrito.
+0606 "Armazém Utilidades/Leve uma goma na sua viagem!/Gomas de todo tipo, só aqui"
+0652 1>Ô de casa!|Será que não tem ninguém?
+068a 1>Ué, não abre...|O que terá acontecido?
+0ac5 Menino>Nunca vi você por aqui.|De onde você veio?
+0b0b Menino>Você é do interior?
+0b2f Menino>Que demais!|Será que aquele cara é do circo?
+0b73 Menino>Será que eu vou caçar monstros na muralha do norte?|Mas a minha mãe disse que não posso...
+0bf1 Menino>Do que eu vou brincar hoje?
+0c19 Menina>Agora não estou entediada.|Venha brincar outro dia!
+0c59 Menina>Hahahaha!|Que engraçado!!
+0c97 Menina>Ei, moço, brinca comigo?
+0cbd Menina>Ai, que tédio...
+0cdd Morador>Soube que alguém atacou a vila de Toltus.|Será que aqui é seguro?
+0d41 Morador>Aqui é tão calmo que às vezes até queria que acontecesse algo.|Não há nenhuma emoção por aí?
+0dd1 Morador>Ah, que paz!|Não há nada melhor que a paz!
+0e37 Mulher>Como ele é bom!|Como será que consegue tanta habilidade?
+0e9f Mulher>O que será que o artista vai nos mostrar?
+0ed7 Mulher>Soube que logo vem um artista viajante à cidade.|A paz daqui é ótima, mas falta um pouco de diversão.
+0f53 Velho>Ho, ho, ho! Esse tal de "malandrista" é divertido!|1>(Ele deve querer dizer "malabarista"...)
+0fd1 Velho>Que dia bonito!
+0ff5 Velho>Aliás, há uns dias vi cavaleiros entrando e saindo da casa do Olson. O que seria?
+105f 1>Com licença, onde está o dono desta casa?|Senhor>Ah, o Olson?|Ele desapareceu de repente.
+10eb Senhor>Esta mansão é a casa do Olson.
+1125 Senhor>Havia umas nuvens bem escuras lá para o sul.|Será que caiu um temporal?
+118f Namorado>Ah, se este momento durasse para sempre...
+11c7 Namorado>Só de estar com você, eu já...|Ah, parece um sonho...
+121d Namorada>Que tédio...|Ele nunca me leva para passear!
+1273 Namorada>...
+128b Espadachim>Com licença.|Como chego à vila de Toltus?|Quero encontrar o mestre Miguel.
+12fd Espadachim>Dizem que o mestre Miguel já foi comandante dos Cavaleiros de Euclid.|Sua bravura é famosa em todo o continente.|Gostaria de medir forças com ele um dia.
+13c1 Malabarista>Eu sou o maior malabarista do mundo e domino doze bolinhas ao mesmo tempo!
+141f Malabarista>Venham, venham todos ver!|Quem assistir não vai se arrepender!
+1481 Malabarista>Hop, hop, hop...
+14af Menino>Como será que ele faz isso tão bem?
+14e9 Menino>Eu também queria tentar!
+1509 Menino>Eba, eba!!
+1527 Menino>Puxa, esse malabarista é incrível!
+155d Homem>Desculpe, com licença.
+1583 Homem>Estou fugindo da minha mulher.|Ô, mulher para falar...
+15dd Esposa>Você aí!!|Nada de ficar aqui de papo para o ar!!
+162f Atendente>Bem-vindo! Só tem coisa boa aqui!|O pagamento é lá dentro, está bem?
+167b Menino>S-sai da frente!!|Estou fugindo!!
+16c3 Menina>Ai, meu irmão nunca ajuda na loja!!

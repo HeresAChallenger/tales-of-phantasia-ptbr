@@ -1,0 +1,368 @@
+Vazio
+?Espada*14
+?Lança
+?Machado
+?Machado
+?Alabarda
+?Arco*7
+?Cajado*3
+?Livro*6
+?Roupa*2
+?Armadura*4
+?Elmo*3
+?Boina
+?Lança
+?Machado
+?Arco
+Pingente
+Mascote
+Brinco
+Rubi Espectral
+Livro de Morrison
+Arco Quebrado
+Orbe Elemental
+Chave de Demitel
+Autorização
+Emblema
+Carta de Lundgrom
+Anel Quebrado
+Chave de Lava
+Baralho
+Espelho Misterioso
+Chave de Ouro
+Pacote Alado
+Documento Antigo
+Vestido de Rosania
+Chave Comum
+Tora Sagrada
+Mercúrio
+Incenso Kyara
+Ukiyo-e
+Coral
+Mármore
+Panela de Barro
+Tapeçaria
+Ébano
+Pele
+Cordyceps
+Xícara de Chá
+Shamisen
+Marfim
+Cenoura
+Repolho
+Alface
+Nabo
+Pepino
+Batata
+Tomate
+Cebola
+Maçã
+Limão
+Morango
+Banana
+Abacaxi
+Melão
+Uva
+Mangostão
+Ameixa
+Atum
+Cavalinha
+Sardinha
+Lula
+Polvo
+Camarão
+Frango
+Carne de Boi
+Carne de Porco
+Leite
+Queijo
+Konjac
+Alga Kombu
+Ovo
+Missô
+Pão
+Arroz
+Alga Nori
+Temperos
+Macarrão
+Goma de Maçã
+Goma de Laranja
+Goma Mista
+Goma de Limão
+Goma de Abacaxi
+Goma Milagrosa
+Elixir
+Escama de Basilisco
+Sálvia
+Segurelha
+Verbena
+Lavanda
+Sálvia Vermelha
+Segurelha Vermelha
+Verbena Vermelha
+Lavanda Vermelha
+Frasco Panaceia
+Frasco da Vida
+Frasco Flamejante
+Frasco de Licor
+Frasco Sagrado
+Frasco Sombrio
+Frasco Rúnico
+Frasco de Charme
+Charme Milagroso
+Mapa-múndi
+Orbe Batedor
+Ampulheta
+Cronoampulheta
+Contador de Combo
+Lente Mágica
+Picareta
+Batom Mágico
+Lanterna Vermelha
+Tocha Verde
+Vela Azul
+Corda
+Bateria
+Jan-pai
+Livro dos Monstros
+Livro de Coleção
+Ingresso
+Espada Longa
+Sabre
+Rapieira
+Sabre Militar
+Verdun
+Colichemarde
+Sabre Fino
+Espada Valona
+Rosto da Fama
+Espada Matadora
+Falcata Lunar
+Espada Damasco
+Sinclair
+Destruidora
+Espada Sagrada
+Dente de Dragão
+Baselard de Fogo
+Caixão de Gelo
+Lâmina Laser
+Espada de Duelo
+Lâmina da Sorte
+Muramasa
+Rapieira do Vizir
+Rapieira Santa
+Lâmina da Ruína
+Excalibur
+Espada Vorpal
+Flamberge
+S.D.
+Corsesca
+Gungnir
+Gládio Súbito
+Vanguarda
+Vento Supremo
+Gungnir
+Gungnir
+Machado Bélico
+Machado Lunar
+Bardiche
+Machado Raio
+Cutelo Pesado
+Machado Bahamut
+Alabarda
+Machado de Haste
+Alabarda de Aço
+Alabarda Santa
+Arco Curto
+Arco Longo
+Arco Composto
+Cranequim
+Arco Aquático
+Arco Flamejante
+Arco da Areia
+Arco do Vendaval
+Arco Crescente
+Arco Élfico
+Arco Impiedoso
+Arco Berserker
+Arco Élfico +
+Cajado
+Cajado de Gemas
+Varinha de Rubi
+Cajado Rúnico
+Chifre Unicórnio
+Cajado Sagrado
+Maça Estelar
+Cajado B.C.
+Revista de Musas
+N.G.
+Necronomicon
+Rei de Amarelo
+Frag. de Celaeno
+Livro de Eibon
+Aquadingen
+Frag. de G'harne
+Mistério dos 7
+Missa de Réquiem
+Magia Verdadeira
+Vassoura
+Vassoura Mística
+Vassoura Mágica
+Vassoura Sílfide
+Vassoura Incrível
+Vassoura Estelar
+Esfregão
+Tanto Peônia
+Tanto Íris
+Tanto Campânula
+Tanto Lírio Negro
+Tanto Cerejeira
+Espada Eterna
+Gibão de Couro
+Cota de Malha
+Cota de Anéis
+Cota de Talas
+Peitoral
+Arnês de Placas
+Placas de Mythril
+Reflexo
+Placas de Prata
+Placas Raras
+Ruína Materna
+Armadura de Ouro
+Manto
+Manto de Âmbar
+Manto de Prata
+Manto Sagrado
+Manto Estelar
+Malha de Mythril
+Vestido de Bruxa
+Kisaragi
+Yayoi
+Nagatsuki
+Kannazuki
+Escudo de Madeira
+Escudo Redondo
+Escudo Pipa
+Escudo de Feito
+Escudo Fino
+Escudo Ankh
+Escudo Raro
+Escudo Linha V
+Escudo Estelar
+Escudo Linha A
+Escudo Anel
+Elmo de Couro
+Celada de Ferro
+Elmo Fechado
+Elmo Cruzado
+Elmo de Duelo
+Elmo Raro
+Elmo de Ouro
+Elmo Estelar
+Boina
+Boina Ankh
+Boina Redonda
+Boina Fina
+Boina Estelar
+Capuz
+Máscara
+Fita Azul
+Fita Azul Longa
+Fita Listrada
+Fita Bonita
+Fita Mágica
+Luvas de Couro
+Luvas de Ferro
+Manoplas
+Luvas de Mythril
+Manoplas Raras
+Luvas Estelares
+Manoplas Hiper
+Garras de Mão
+Luva de Cozinha
+Luva Bonita
+Luvas da Mãe
+Luvas Brancas
+Antipedra
+Talismã
+Talismã Azul
+Antiparalisia
+Piyohan
+Antiveneno
+Pé de Coelho
+Amuleto de Fogo
+Amuleto de Gelo
+Símbolo Manji
+Capa de Prata
+Capa de Princesa
+Botas Pesadas
+Botas Élficas
+Botas a Jato
+Botas Persas
+Botas Pesadelo
+Aranha-d'água
+Capa
+Capa de Couro
+Capa de Ladrão
+Capa Élfica
+Capa Flamejante
+Capa Aquática
+Água-marinha
+Ametista
+Esmeralda
+Opala
+Granada
+Sardônica
+Safira
+Turquesa
+Diamante
+Topázio
+Pedra da Lua
+Rubi
+Anel do Feitiço
+Anel Esmeralda
+Anel de Fada
+Anel Mental
+Anel Protetor
+Anel da Força
+Anel Resistente
+Anel Refletor
+Anel Canalizador
+Anel de Corrida
+Anel Técnico
+Boneco Reverso
+Sefira
+Sefira Azul
+Pedra de Picles
+Ônix Negro
+Névoa Branca
+Névoa Mágica
+Cristal da Lua
+Emblema de Delis
+Símbolo do Feito
+Selo de Ataque
+Símbolo Sagrado
+Símbolo Místico
+Selo Sombrio
+Selo Demoníaco
+Brinco
+Comando de Combo
+Quebra-muro
+Bolsinha Mágica
+Bolsa Mágica
+Adesivo da Cópia
+©Espelho do Clio
+©Cartão Vermelho
+©Cartão Verde
+©Cartão Azul
+©Cartão Amarelo
+©Cartão Branco
+©Cartão Marrom
+©Cartão Preto
+©Estátua B
+©Estátua J
+©Estátua F
+©Estátua L
+©Estátua D
+©Bandeira S

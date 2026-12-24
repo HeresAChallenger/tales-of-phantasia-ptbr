@@ -1,0 +1,35 @@
+name: Erro de texto
+description: Português errado, tradução errada, texto cortado, letra trocada ou texto em japonês
+title: "[Texto] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar! Por favor, não envie a imagem do jogo nem links para ela. Falas em japonês **depois** do aviso "FIM DO TRECHO TRADUZIDO", nomes de monstros em japonês e os quatro ícones do menu de combate já são conhecidos e não precisam de relato.
+  - type: textarea
+    id: apareceu
+    attributes:
+      label: O que apareceu na tela
+      description: Copie o texto como está no jogo e, se puder, arraste para cá uma foto ou captura.
+    validations:
+      required: true
+  - type: input
+    id: onde
+    attributes:
+      label: Em que parte do jogo
+      placeholder: "Ex.: Toltus, conversa com a mãe de Cress antes da caçada"
+    validations:
+      required: true
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: Como deveria ser
+      description: Se tiver uma sugestão.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      value: beta 1
+    validations:
+      required: true

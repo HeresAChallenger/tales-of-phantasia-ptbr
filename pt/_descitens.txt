@@ -1,0 +1,352 @@
+48 Presente de Miguel, seu pai, no aniversário de 15 anos
+49 Presente de Ami: um bichinho de pelúcia
+50 Brincos recebidos de uma mulher misteriosa
+51 Joia que guarda almas dos mortos. Abre uma porta especial
+52 Livro recebido de Trinicus D. Morrison
+53 Arco que era de <7:5>. Agora está quebrado
+54 Joia dos espíritos do vento. Permite falar com Yggdrasil
+55 Chave das portas da mansão de Demitel
+56 Permissão real de Alvanista para entrar nas ruínas da Mina Moria
+57 Emblema real de Alvanista. Permite entrar na aldeia dos elfos
+58 Carta de Lundgrom para Edward
+59 Anel de contrato quebrado, achado na Mina Moria
+60 Chave achada na caverna das areias quentes
+61 Baralho achado em Thor, com um emblema estranho gravado
+62 Espelho de mão azulado. Uso desconhecido
+63 Chave que brilha como ouro
+64 Pássaro Raro guardado em uma cápsula fácil de levar
+65 Texto no código do clã Aifread que diz onde está o tesouro
+66 Vestido que Aifread deu à esposa. Hoje está sujo e irreconhecível
+67 Chave da porta da sala comum
+68 Tora sagrada e dourada, usada para fazer o arco lendário
+69 Metal raro, líquido à temperatura ambiente. Essencial na alquimia
+70 Incenso especial feito de madeira perfumada da melhor qualidade
+71 Gravura de traço único e exagerado
+72 Feito de restos de corais. Material de artesanato
+73 Pedra valiosa para construções e artesanato
+74 Cerâmica ótima para cozidos. Tem forma e cor encantadoras
+75 Tecido de trama delicada que parece uma pintura
+76 Madeira de móveis de luxo. O negro elegante dá requinte
+77 Pele de animal com pelos. Muito valorizada em roupas
+78 Fungo usado como ingrediente da medicina tradicional
+79 Bela peça branca. Alguns pagam muito caro por ela
+80 Instrumento de três cordas. Exige técnica para variar o som
+81 Presa de elefante, usada em peças de artesanato
+82 Legume de cor e forma graciosas. Cozido, fica doce e gostoso
+83 Bom cru ou cozido. Há até uma arte de picá-lo
+84 A verdura feita para saladas. A rainha das saladas!
+85 Vai bem no cozido oden. Lembra belas pernas femininas
+86 Parente da abóbora. Fica amarelo maduro, mas se come verde
+87 Tem mil preparos, mas no vapor, com casca e sal, é incomparável
+88 Bom quente ou frio. Também vira suco e molho
+89 Popular em toda parte. Come-se o bulbo
+90 Maçã doce e crocante, de sabor firme e marcante
+91 Fruta de nome difícil de escrever. Refrescante e bem azeda
+92 Combina muito com leite e creme. Ótimo para enfeitar bolos
+93 Fruta de casca amarela e polpa branca e macia
+94 Fruta de terras quentes. Madura é ótima, mas atrai insetos
+95 Fruta de luxo com casca rendada. Faz sucesso como presente
+96 Fruto da videira, doce e gostoso. Cuidado: o suco mancha a roupa
+97 Fruto de polpa cremosa, perfumada e deliciosa
+98 Fica boa seca, em geleia e de muitos outros jeitos
+99 Peixe popular. No inverno fica mais gordo e saboroso
+100 Peixe de muito sabor, com uma marca na lateral do corpo
+101 Peixe útil até fora da cozinha. É gostoso
+102 Molusco de dez braços, temido em alguns lugares como demônio do mar
+103 Molusco de oito braços, temido em alguns lugares como demônio do mar
+104 Tem casca dura e carne macia. Símbolo de vida longa
+105 Carne de ave criada solta e saudável. Qualidade garantida
+106 Carne macia e saborosa, fruto da criação em plena natureza
+107 O segredo do sabor é a gordura na medida certa
+108 Bebida nutritiva. De manhã, garante energia o dia todo
+109 Leite fermentado e sólido. O cheiro não agrada a todos
+110 Massa feita do tubérculo de konjac cozido com leite de cal
+111 Vai bem no cozido oden. É rica em minerais
+112 Usado em muitos pratos. Rico em proteínas
+113 Pasta de soja feita com capricho. É o segredo de um bom oden
+114 Pão bem assado e cheiroso
+115 Arroz cozido. Acertar a água exige técnica
+116 Alga prensada em folhas finas e seca
+117 Indispensáveis para dar sabor. Em alguns lugares são remédio
+118 Nome geral de espaguete, macarrão e outras massas
+119 Remédio em goma, sabor maçã. Recupera uns 30% dos HP
+120 Remédio em goma, sabor laranja. Recupera uns 30% dos TP
+121 Remédio em goma, sabor misto. Recupera uns 30% dos HP e TP
+122 Remédio em goma, sabor limão. Recupera uns 60% dos HP
+123 Remédio em goma, sabor abacaxi. Recupera uns 60% dos TP
+124 Goma de sabor milagroso. Recupera uns 60% dos HP e TP
+125 Elixir que recupera todos os HP e TP
+126 Escama do raro basilisco. Cura paralisia, revive e enche os HP
+127 Erva medicinal. Aumenta os HP máximos em 5%
+128 Erva medicinal. Aumenta os TP máximos em 5%
+129 Erva medicinal. Aumenta a agilidade em 1
+130 Erva medicinal. Aumenta a força em 1
+131 Erva medicinal. Aumenta os HP máximos em 10%
+132 Erva medicinal. Aumenta os TP máximos em 10%
+133 Erva medicinal. Aumenta a agilidade em 2
+134 Erva medicinal. Aumenta a força em 2
+135 Remédio universal. Cura veneno, paralisia e petrificação
+136 Água da vida. Traz de volta quem está fora de combate
+137 Bebida forte. Em combate, aumenta o ataque em 30% por um tempo
+138 Evita veneno, paralisia e petrificação por um tempo. Ataque cai 20%
+139 Guarda uma aura sagrada que afasta os inimigos
+140 Guarda uma aura maligna que atrai os inimigos
+141 Frasco mágico. Usado em um item, causa várias transformações
+142 Realça o seu charme. Usado na loja, dá 30% de desconto
+143 Deixa você ainda mais charmoso. Dá 50% de desconto na loja
+144 Mostra onde você está e informações de cada lugar
+145 Orbe mágico que muda a frequência dos encontros
+146 Para os inimigos por pouco tempo em combate
+147 Ampulheta do deus do tempo. Para os inimigos por muito tempo
+148 Permite ligar e desligar os combos na tela, em Ajustes
+149 Lente misteriosa que mostra HP, TP e elemento do inimigo
+150 Usada para quebrar rochas
+151 Batom que nunca acaba. Dá ?% de desconto nas lojas
+152 Lanterna de chama vermelha. Ilumina o escuro de vermelho
+153 Tocha de chama verde. Ilumina o escuro de verde
+154 Vela de chama azul. Ilumina o escuro de azul
+155 Corda para subir e descer
+156 Tambores e pratos. Que tal bancar o baterista?
+157 Objeto de marfim mágico feito por um artesão. Dizem ter poderes
+158 Mostra a aparência e os dados dos monstros. Complete-o!
+159 Essencial para quem coleciona itens. Será que falta algum?
+160 Ingresso para o concerto de "Yomi"
+161 Espada longa de ferro, com lâmina de uns 90 centímetros
+162 Espada reta, feita só para cortar
+163 Espada fina, feita só para estocar
+164 Usada pelos Cavaleiros Negros de Euclid. Corta melhor que as das lojas
+165 Tipo de rapieira. Ponta afiada, com estocada mais forte
+166 Tipo de rapieira. Refinada e fácil de usar
+167 Espada semicurva de boa qualidade
+168 Uma espada maior que a espada longa
+169 Lâmina curva, fina e afiada. Marcas verdes surgem no azul do aço
+170 Espada maldita que só deseja matar os que vivem neste mundo
+171 Espada de luz. Seu brilho é tênue e frio como o luar
+172 Espada longa de aço de Damasco, flexível e resistente
+173 Tipo de sabre com desenho refinado
+174 Espada de magitecnologia. Aumenta a chance de golpe crítico
+175 Espada sagrada abençoada pelo deus supremo
+176 Espada longa forjada com um dente de dragão
+177 Espada fina com o poder de Flamberg, o demônio do fogo
+178 Leva o nome do selo de gelo. Já foi o trunfo contra o dragão vermelho
+179 Arma criada pela ciência de Thor, a cidade antiga no fundo do mar
+180 Espada dada a um guerreiro tido como herói em um reino antigo
+181 Abençoada pela deusa da sorte. Aumenta a sorte
+182 Katana de forja secreta. Corta tão bem que nem se sente dor
+183 Espada fina tradicional que foi de um nobre famoso
+184 Espada fina e sagrada, abençoada pelo deus supremo
+185 Seu nome é quebra-ruína. A lâmina absorve o mal e escurece
+186 Prova do rei dos reis. Foi de Gilgamesh, herói da lenda de Ishtar
+187 Espada maldita com lâmina de gelo. Uma das três armas
+188 Espada maldita com lâmina em forma de chama. Uma das três armas
+189 Espada misteriosa. Não é abreviação de "super deformed"
+190 Lança de três pontas, também chamada de lança alada
+191 Dizem ter sido feita para a última batalha dos deuses
+192 Lança com lâmina parecida com a de um sabre
+193 Lança longa de um herói que liderou muitas batalhas
+194 Leva o nome do grande vento. Cada golpe levanta uma rajada
+195 A verdadeira Gungnir, livre do selo, da última batalha dos deuses
+196 Lança da última batalha dos deuses. Prova do dono do cavalo divino
+197 Machado feito para a guerra
+198 Machado com lâmina em lua crescente
+199 Tipo de machado crescente com desenho refinado
+200 Protegido pela fera do trovão. A lâmina brilha azul, eletrizada
+201 Machado de aço de Damasco. É leve e rápido
+202 Machado de guerra capaz de rasgar até um dragão lendário
+203 Arma excelente que une o machado e a lança
+204 É um machado, mas com qualidades de alabarda
+205 Tipo de alabarda feita com um metal especial
+206 Alabarda sagrada abençoada pelo deus supremo
+207 Arco curto feito de um só tipo de madeira
+208 Arco longo feito de um só tipo de madeira
+209 Arco feito de vários materiais
+210 Besta poderosa. Muito precisa, mas pesada
+211 Tem a magia do gelo à deriva. Forte contra monstros de fogo
+212 Tem a magia das chamas. Forte contra monstros de água
+213 Tem a magia da terra. Forte contra monstros de vento
+214 Tem a magia do vento. Forte contra monstros de terra
+215 Chamado de arco de luz. A flecha voa como um raio
+216 Arco sagrado dos elfos. Nunca erra o alvo
+217 Arco lendário e impiedoso. Dizem que perfura qualquer armadura
+218 Arco usado para vencer um berserker que assolou o continente
+219 Arco sagrado dos elfos, reforçado. Nunca erra o alvo
+220 Cajado de carvalho
+221 Cajado com uma joia barata na ponta
+222 Cajado com um rubi na ponta
+223 Cajado valioso, gravado com runas que dão forma à magia
+224 Chifre do sagrado unicórnio. Fortalece muito a arte sagrada
+225 Cajado sagrado abençoado pelo deus supremo
+226 Cajado mágico que deixa um rastro belo como estrelas
+227 Cajado de Cristal Azul, objeto sagrado da lenda de Ishtar
+228 Leitura para homens adultos. É fina, então o ataque é fraco
+229 Livro com um personagem redondo e amarelo na capa. Não é "no good"
+230 Grimório, também chamado de livro dos mortos ou livro proibido
+231 Grimório de capa carmesim com um selo em tinta amarela
+232 Grimório proibido que estava selado no porão de uma biblioteca
+233 Grimório com trechos escritos em sangue
+234 Grimório com capa de couro de um animal inexplicável
+235 Grimório traduzido de placas achadas em ruínas do norte
+236 Grimório lendário, muito comentado no leste do continente
+237 Grimório que esconde feitiços na forma de uma peça de teatro
+238 O grimório supremo, intitulado "A Verdade da Magia"
+239 Vassoura voadora. Tem selim para não machucar
+240 Linda vassoura com detalhes em prata
+241 Vassoura de uma bruxa que veio de outro mundo
+242 Vassoura com o poder dos espíritos do vento
+243 Vassoura estranha que soa como um instrumento ao voar
+244 Vassoura mágica que deixa um rastro de estrela cadente
+245 Serve para limpar. Quem acredita deve conseguir voar!
+246 Adaga ninja feminina. As ninjas a carregam desde crianças
+247 Adaga ninja feminina. Forte contra monstros de fogo
+248 Adaga ninja feminina violeta. Forte contra monstros de vento
+249 Adaga ninja feminina. Poucas sabem dominá-la
+250 Adaga ninja feminina. Com ela, o sangue cai como flores de cerejeira
+251 Espada mágica do espaço-tempo. Tem o poder de controlar o tempo
+252 Armadura de couro para o tronco
+253 Armadura para o tronco, feita de anéis de metal de 1 a 2 cm
+254 Armadura de couro com anéis de metal de uns 4 cm
+255 Cota de malha reforçada com placas de metal no peito
+256 Armadura que cobre o tronco com placas de metal
+257 Armadura que cobre o corpo todo com placas de metal
+258 Armadura de placas de mythril, um metal mágico
+259 Armadura mágica que leva o nome do reflexo
+260 Armadura de placas de prata
+261 Obra-prima única, com a alma do mestre ferreiro Gies
+262 Armadura protegida pela grande deusa da terra
+263 Armadura de ouro que foi de Gilgamesh, da lenda de Ishtar
+264 Manto de tecido resistente
+265 Manto de tecido com enfeites de âmbar
+266 Manto tecido com fios de prata
+267 Manto sagrado abençoado pelo deus supremo
+268 Manto mágico que às vezes brilha como as estrelas
+269 Manto tecido com fios de mythril, um metal mágico
+270 Vestido de bruxa. É discreto, mas brilha com uma aura mágica
+271 Quimono ninja feminino. Leve e fácil de vestir
+272 Quimono ninja feminino. A arte do mestre aumentou a defesa
+273 Quimono ninja feminino, com um selo protetor no forro
+274 Quimono ninja feminino. Ataques de vento curam quem o usa
+275 Escudo de madeira
+276 Escudo redondo de metal
+277 Escudo de metal de quatro pontas. Melhor que o redondo
+278 Escudo de metal para espadachins
+279 Tipo de escudo de feito. Refinado e fácil de usar
+280 Escudo com um ankh, símbolo sagrado, no centro
+281 Obra-prima única, com a alma do mestre Gies. Resiste à água
+282 Escudo da linha vermelha. Empunhá-lo desperta o espírito de luta
+283 Escudo de metal desconhecido. Leve e com muita defesa
+284 Escudo da linha azul. Empunhá-lo desperta a coragem
+285 Parece um anel, mas ao erguê-lo surge um escudo translúcido
+286 Elmo de couro que só cobre o alto da cabeça
+287 Elmo de ferro que só mostra a parte de baixo do rosto
+288 Elmo de ferro que cobre a cabeça e o rosto
+289 Tipo de elmo fechado com desenho refinado
+290 Elmo dado a um guerreiro tido como herói em um reino antigo
+291 Obra-prima única, com a alma do mestre Gies. Resiste ao trovão
+292 Elmo de ouro que foi de Gilgamesh, da lenda de Ishtar
+293 Elmo de metal desconhecido. Leve e com muita defesa
+294 Protege do calor e do frio e completa o visual
+295 Chapéu preferido dos religiosos
+296 Boina redonda. Cuidado para o vento não a jogar no vale
+297 Chapéu bem-feito, elogiado até pelos artesãos
+298 Chapéu mágico que às vezes brilha como as estrelas
+299 Pano que cobre a cabeça. Serve mais para esquivar que defender
+300 Pano que cobre a cabeça. Serve mais para esquivar que defender
+301 Fita azul, presente da melhor amiga, Lia
+302 Fita azul longa. Fica linda balançando ao vento
+303 Fita com listras
+304 Uma fita muito graciosa
+305 Fita com uma magia poderosa
+306 Luvas de couro
+307 Luvas de ferro
+308 Manoplas de ferro
+309 Manoplas de mythril, um metal mágico
+310 Obra-prima única, com a alma do mestre Gies. Resiste à terra
+311 Manoplas de metal desconhecido. Leves e com muita defesa
+312 Aceleram os golpes de espada e aumentam a precisão
+313 Manoplas com garras de ferro. Aumentam a defesa e o ataque
+314 Luva dividida em duas partes: polegar e os outros dedos
+315 Luvas muito graciosas
+316 Feitas por Lucce, sua mãe. Reduzem em 10% o dano de elementos
+317 Luvas brancas de noiva. Aumentam a sorte
+318 Amuleto que evita a petrificação
+319 Amuleto que aumenta a defesa em 5%
+320 Amuleto que aumenta a defesa em 10%
+321 Amuleto que evita a paralisia
+322 Amuleto que reduz o tempo de desmaio à metade
+323 Amuleto que evita o veneno
+324 Amuleto famoso. Aumenta a sorte em 10%
+325 Anel com joia de chama. Reduz em 30% o dano de água
+326 Anel com joia de gelo. Reduz em 30% o dano de fogo
+327 Amuleto da aldeia ninja. Aumenta a precisão
+328 Seda feminina com fios de prata. 30% de chance de anular fogo
+329 Seda feminina translúcida e fina. 50% de chance de anular fogo
+330 Deixam mais lento em combate, mas mais difícil de derrubar
+331 Botas dos elfos. Aumentam em 20% a velocidade em combate
+332 Botas mágicas masculinas. Aumentam em 50% a velocidade em combate
+333 Botas em forma de pata de gato. Reduzem todo o dano em 30%
+334 Botas femininas de súcubo. Aumentam em 50% a velocidade em combate
+335 Dizem que andam sobre a água. 50% de chance de anular água
+336 Capa de pano. Todo aventureiro deveria ter uma
+337 Capa de couro para quem já viajou muito. Boa em dias de chuva
+338 Capa preta preferida dos ladrões. Também aumenta a esquiva
+339 Capa verde dos elfos. Também aumenta a esquiva
+340 Capa com emblema de fogo. 30% de chance de anular fogo e terra
+341 Capa com emblema de água. 30% de chance de anular água e vento
+342 Anel de contrato. Reduz à metade o dano de água
+343 Anel de contrato. Reduz à metade o dano de trevas
+344 Anel de contrato. Resiste a tudo menos luz. Muito forte contra trevas
+345 Anel de contrato. Reduz à metade o dano de vento
+346 Anel de contrato. Reduz à metade o dano de fogo
+347 Anel de contrato. Reduz à metade o dano de trovão
+348 Anel de contrato. Aumenta a defesa
+349 Anel de contrato. Aumenta os TP máximos
+350 Anel de contrato. Aumenta várias capacidades
+351 Anel de contrato. Reduz à metade o dano de luz
+352 Anel de contrato. Aumenta os HP máximos
+353 Anel de contrato. Reduz à metade o dano de terra
+354 Anel com o poder do espírito do fogo. <9:203> lança chamas
+355 Anel com uma fada gravada. Reduz o gasto de TP a dois terços
+356 Anel com uma fada gravada. Reduz o gasto de TP à metade
+357 Em combate, recupera 1 TP de tempos em tempos
+358 Anel do deus da guerra. 10% de chance de anular golpes físicos
+359 Anel do deus da guerra. 20% de chance de anular golpes físicos
+360 Anel da deusa. 10% de chance de anular ataques de elementos
+361 Anel da deusa. 20% de chance de anular ataques de elementos
+362 Anel misterioso. Parece que capta ondas "pipipi"
+363 Anel que permite correr quando quiser
+364 Anel que permite controles técnicos
+365 Estátua que se sacrifica por você. Revive na hora quem a usa
+366 Estátua de deusa sem nome. Você ganha 1,5 vez mais galds
+367 Estátua de deusa famosa. Você ganha o dobro de galds
+368 Pedra pesada. Anula o Raio Trator
+369 Joia que aumenta os HP máximos em 30%
+370 Cristal com fumaça dentro. Fuga 30% mais rápida
+371 Cristal com fumaça mágica dentro. Fuga 50% mais rápida
+372 Joia que aumenta os TP máximos em 30%
+373 Emblema de ouro com trabalho complexo. Uso desconhecido
+374 Emblema de guerreiro. Aumenta o ataque em 10%
+375 Emblema de guerreiro veterano. Aumenta a chance de golpe crítico
+376 Emblema sagrado. Recupera 5% dos HP de tempos em tempos
+377 Emblema de mago. Reduz à metade o tempo de conjuração
+378 Selo maligno. Experiência x1,5, sem técnicas e meia defesa
+379 Selo demoníaco. Experiência x2, sem técnicas e defesa zero
+380 Prova de clériga e lembrança da mãe. Anula magias sem elemento
+381 Permite soltar técnicas com sequências de botões
+382 Acessório com 50% de chance de anular ataques de terra
+383 Às vezes solta itens quando você anda em calabouços
+384 Às vezes solta bons itens quando você anda em calabouços
+385 Cole nas costas e sinta mais força!?
+386 Obra-prima única do pintor Clio. Algo acontece em Ajustes
+387 Cartão da coleção TOP: "flor<6:4>, ave, vento e lua<6:0>"
+388 Cartão da coleção TOP: "<6:4>flor, <6:0>ave<6:4>, vento e lua<6:0>"
+389 Cartão da coleção TOP: "<6:4>flor, ave, <6:0>vento<6:4> e lua<6:0>"
+390 Cartão da coleção TOP: "<6:4>flor, ave, vento e <6:0>lua"
+391 Cartão da coleção TOP: "céu<6:4>, terra e gente<6:0>"
+392 Cartão da coleção TOP: "<6:4>céu, <6:0>terra<6:4> e gente<6:0>"
+393 Cartão da coleção TOP: "<6:4>céu, terra e <6:0>gente"
+394 Uma das estátuas dos cinco princípios: BRAVE
+395 Uma das estátuas dos cinco princípios: JUSTICE
+396 Uma das estátuas dos cinco princípios: FRIENDSHIP
+397 Uma das estátuas dos cinco princípios: LOVE
+398 Uma das estátuas dos cinco princípios: DREAM
+399 Bandeira especial. O S carmesim é demais!

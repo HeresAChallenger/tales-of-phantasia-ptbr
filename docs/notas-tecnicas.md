@@ -1,0 +1,41 @@
+# Notas técnicas
+
+Versão japonesa, SLPS-01770. Imagem de 612.778.320 bytes, SHA-1 `7d182ea8ce547ad3b10229a5fae45fbcd27d950a`.
+
+## Arquivos do disco
+
+| Arquivo | Conteúdo |
+|---|---|
+| `DAT/HEAD.BIN` | 1.364 palavras de 32 bits: setor e resto de cada entrada de `DATA.BIN` |
+| `DAT/DATA.BIN` | Quase tudo: código, mapas, textos, imagens (125 MB) |
+| `DAT/MOVIE.BIN` | Vídeos STR |
+| `DAT/XAM.BIN`, `DAT/XAS.BIN` | Áudio XA |
+
+Bloco compactado: cabeçalho de 9 bytes (tipo 0, 1 ou 3, tamanho compactado, tamanho final) seguido de LZSS. O tipo 3 também aceita repetições de um byte.
+
+## Mapas e falas
+
+- As entradas 45 a 666 são mapas: quantidade de partes, pares de tipo e posição, e os dados.
+- A parte de tipo 8 traz o roteiro e as falas. São 61 roteiros diferentes, com cerca de 4.800 mensagens.
+- Cada letra ocupa 16 bits: número do desenho + 0x10. Controles: 0 fim, 3 linha, 4 página, 5 ritmo, 6 cor, 7 nome de personagem, 8 item, 9 técnica, título ou botão, 12 item em variável, 0xf espera.
+- As falas em português usam um byte por letra. O código 1 liga esse modo e o código 2 salta para outro ponto do texto, quando a tradução não cabe no lugar da original.
+
+## Motor
+
+- A entrada 0 traz as letras. A entrada 2 é o motor, carregado em 0x8008e970.
+- As letras em português ocupam o lugar de kanji usados em falas ainda não traduzidas. Por isso o japonês depois do trecho traduzido aparece com algumas letras trocadas.
+- As descrições dos menus usam bytes a partir de 0x80 para pares de letras.
+
+## Combate
+
+- Entrada 1045, tipo 3, carregada em 0x800e9308. O resto indicado no `HEAD.BIN` não vale para ela: é preciso ler os setores inteiros.
+- A escrita de letras é própria, em 0x8013329c e 0x801335d4. O `combate.py` troca as chamadas, os rótulos e os títulos.
+- Os rótulos dos quatro ícones do menu são imagens. Os nomes dos monstros têm 12 bytes, dentro dos dados de cada um.
+
+## Aplicador
+
+O aplicador guarda só o texto e o código novos, mais as instruções para remontar cada bloco com o jogo de quem aplica. Ele refaz a compactação e corrige EDC e ECC dos setores alterados.
+
+## Testes
+
+Feitos com To-Recomp/ps2recomp no modo interpretado, com uma imagem sem vídeos e sem músicas. A lista do que falta testar está no [README](../README.md).

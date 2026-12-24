@@ -1,0 +1,45 @@
+0000 1>Uma voz de mulher, do outro lado do buraco!|???>Dê-me a sua mão...|1>Quem...<5:10> <5:ffff>é você?|???>A sua mão...|Estenda a mão para mim...|Eu quero... ajudar você...|><6:2>Estender a mão?<6:0>
+0106 1>...|Isto é... <8:32>?|???>Encoste-o na parede...|E salve a menina que está presa no calabouço...|Você...|com certeza vai conseguir sair desta mansão...|1>E-espere!|Quem é você...?|???>...Eu lhe peço...|1>...|Bom, vou tentar usar isto na parede.
+0290 1>Mas isto é...|Preciso encontrar aquela mulher e agradecer...
+02e4 ???>Estenda a mão...|A mão...
+031e 1>Hum, por este buraco não dá para sair...
+037c 1>Só com as mãos não dá...
+039c 1>Aqui...|Parece ser um beco sem saída...
+03d8 2>Acho que por aqui se chega ao canal.|Será que não dá para abrir?
+0434 1>Hááá!!
+044a A grade cedeu com <8:c5>.<6:0>
+0474 1>Pronto, dá para passar!|2>Conseguimos!|><6:2>A arma <8:c5> quebrou.
+04c8 Você equipou <8:a1>.
+04e4 1>Com uma espada comum não vai dar...|Será que não há nada que quebre a grade?
+053e 1>Parece que dá para sair por aqui, pelo canal subterrâneo...
+0576 1>Se eu avançar mais, vão me ver...
+05ae 1>(É melhor não contar...)
+05d0 1>(Ela não sabe que a mãe morreu.)|(Seria cruel demais mostrar isso a ela...)
+0638 1>Não pode ser...|Então de quem era o calor daquela mão...?
+0688 1>Você está bem?|Está ferida?|???>...!|1>Não precisa ter medo./Eu vim salvar você.|Meu nome é {1}. E o seu?
+0726 ???>{2}...|Eu me chamo {2} Adenade.|2>É que...|Muito obrigada por me salvar.|1>Bom, eu também fui capturado.|Vamos sair juntos daqui.|2>Sim.|1>Não podemos ficar aqui para sempre.|2>É que...|Salve também a minha mãe, por favor...|Ela deve estar presa em uma cela do outro lado.
+08ba 1>O quê?
+08cc 1>...|Não havia ninguém lá.|Vamos, rápido!!|2>M-mas...|Eu ouvi a voz da minha mãe, tenho certeza!|A voz dela me dando forças...|Era a minha mãe, eu...
+09b4 1>Não há tempo! Se demorarmos, podem nos encontrar...|2>...
+0a22 2>Está bem...
+0a40 1>Cravaram uma espada nela...|Que crueldade...|><6:2>Dá para retirar a espada./Quer retirá-la?<6:0>
+0ab2 1>Descanse em paz, por favor./...Com licença.
+0af2 Você obteve <8:a1>.
+0b12 1>É melhor deixar como está.
+0b32 Guarda>Vamos, entre!
+0b4a Guarda>Não enrole!!
+0b68 Guarda>Se quiser viver muito, é bom se comportar.
+0ba6 1>Droga!!
+0bbc Soldado>Capturamos o filho de Miguel!
+0bf0 ???>Bom trabalho.
+0c06 ???>Hum, então estava com um moleque como você...|1>Foi você que atacou a vila!!|???>E se foi? O que vai fazer, seu fraco?|1>Grr...
+0cb0 1>D-devolva!!|???>Este pingente agora é meu...|Ei, tomem a arma deste moleque e joguem-no na cela.
+0d3e ???>Hehehe...|Agora, finalmente...
+0d76 1>(M-mas o que é aquilo?!)
+0d96 ???>Consegue...<5:20> <5:ffff>me ouvir?
+0dd0 1>O que foi isso?|Agora há pouco...|Não era uma voz de mulher?
+0e1e 1>Que crueldade...
+0e3c 1>Este manto é de uma clériga!|Isto também foi obra deles?
+0ecc Você obteve <8:c5>.
+0356 Você arrombou a porta com <12:511e>{c000}.
+0e86 1>Acho que é melhor não jogar isto fora...|><6:2>Você pegou <12:511e>{c000}.

@@ -1,0 +1,14 @@
+0000 1>(É melhor não voltar para lá...)
+0034 1>Chegando aqui, já devemos estar a salvo...
+006a 1>{2}, cuidado!!
+0086 1>Ugh!!|2>{1}!!
+00b4 1>Droga, eu me distraí...
+00d6 2>{1}, aguente firme!
+00fc 2>{1}!!
+0114 2>Estão atrás de nós?|Precisamos fugir...
+0144 1>O que será aquilo?|2>É um círculo da memória.|1>Círculo da memória?|2>Quem pisa nele deixa ali gravado o eco de tudo o que já viveu.
+01ea No círculo da memória você pode salvar o jogo, mesmo dentro de masmorras.|É comum haver um deles perto de lutas e eventos importantes. Fique de olho!
+0292 Demônio de Barro>Acharam que iam escapar?!|Daqui ninguém passa!!
+02f0 Você recuperou as armas tomadas.
+0318 {2} se juntou ao grupo.
+0338 Nas lutas, {2} ajuda {1} com as artes sagradas.|Ela age por conta própria, mas você pode escolher uma arte específica em "Técnicas", no menu.|Também em "Técnicas" você pode proibir ou permitir o uso de cada arte.|Use <9:203> para proibir ou permitir. As artes proibidas aparecem em cor escura.

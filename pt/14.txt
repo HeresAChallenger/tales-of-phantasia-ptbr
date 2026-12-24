@@ -1,0 +1,76 @@
+0000 Armas e armaduras "Double K.O."
+001a Loja de itens "Draw"
+002c 1>Vou dar uma olhada dentro da lareira.
+0050 1>Já são <14:50b6>{c000} vezes...
+006c Quer descansar?
+0082 Sophia, esposa de Lenios>Fiquem à vontade.
+00b6 Sophia, esposa de Lenios>Vocês não estão com fome?
+00fa Sophia>Comam bastante!
+0118 Você aprendeu a cozinhar Cheeseburger.
+0150 Sophia>Voltem quando quiserem.
+016e Lenios>Derrotaram Dhaos e ainda fizeram Yggdrasil reviver?|Então não precisam mais ficar nesta época...|Adeus, meus jovens. Foi muito bom ter conhecido vocês.
+0238 Lenios>Um jeito de salvar Yggdrasil?|Hum... não sei...|Para começar, a arte sagrada nem existe nesta época...
+02d6 Lenios>Ah, vocês conheceram meu irmão de Venezia?|1>Sim, ele mandou lembranças.
+034a Lenios>É mesmo...|De vez em quando eu devia ir vê-lo...
+0392 Lenios>Ora, aquela mocinha ali é maga?|Então vou lhe dar este livro de feitiços.|Comigo ele não tem serventia...
+0436 {3} aprendeu <9:c7>.
+0458 Lenios>Já encontraram {4}?|Ora, ainda não?|{4} mora na vila de Euclid.
+04c6 Lenios>Quando as coisas ficarem difíceis, voltem para cá.|Vocês sempre terão onde dormir.|1>Obrigado, ancião.
+0542 Velhinho>Vou lhe contar uma história interessante.|Há muito, muito tempo, quando ainda não...|1>Essa eu já ouvi.|O espírito da lua foi salvo pelo soldado, não foi?|Velhinho>Ho, ho, ho!|Está enganado: a história continua!|Depois disso, o soldado voltou para dentro da barreira.|Ele podia ter ficado vivendo no mundo de fora...|Mas quis contar a todos como era lá.|Só que logo foi preso pelo rei.|O rei não deu ouvidos ao que o soldado dizia.|A pena por traição era a morte...|Mas, por tudo o que ele já tinha feito pelo reino, escapou dela.|Em troca, o estranho poder do rei o transformou num inseto pequenino, e ele foi expulso.|Do céu, o espírito da lua viu tudo, ficou triste e chamou o soldado para junto de si.|E os dois viveram felizes para sempre.|Pois aquele inseto era uma fada, um povo que hoje não existe mais.
+0964 Velhinho>E então, como vou passar o tempo hoje...?|Desde que os monstros apareceram, não dá mais para sair da vila.|Francamente...
+0a20 Velhinho>Bem, preciso preparar o jantar...
+0a5e Menina>Eu também quero ser uma grande maga!|Estou treinando magia.|E depois vou me aventurar com um herói bem bonito!
+0ade Menina>Quem é você, moço?/De onde você veio?
+0b12 Balconista>Bem-vindo!
+0b2c Balconista>Muito obrigado.
+0b4c Menino>Ei, moço, você é espadachim?|1>Hum?|Ah, sou, mais ou menos.|Menino>Um dia me ensina a lutar com a espada?|Eu quero ficar mais forte!
+0bf8 Filho do armeiro>Meu pai e meu avô saíram para buscar material para as armas.|Por isso eu estou ajudando.
+0c80 Filho do armeiro>Moço, você por acaso é espadachim?|Então fique com este livro.|1>Isto é... um livro de técnicas secretas?!
+0d06 {1} aprendeu <9:94>.
+0d28 Filho do armeiro>Aliás, aquele livro serviu para alguma coisa?
+0d64 Filho do armeiro>Bem-vindo!
+0d84 Filho do armeiro>Obrigado, moço!
+0dac Aldeão>A leste desta vila há uma caverna.|Ela é chamada de Caverna dos Espíritos.
+0e1c Ancião>Ah, sim: o meu nome é Lenios.|Lenios>Muito prazer.|1>O prazer é nosso.|(Lenios...)|(Já ouvi esse nome em algum lugar...)|Lenios>Mas dizer que a magia é um "poder perdido" é bem estranho...|1>Uma vez a minha mãe me contou.|Antigamente havia neste mundo um poder chamado magia, mas um dia ele desapareceu...|2>Senhor Lenios, o senhor não conhece mesmo a arte sagrada?|É um poder de cura.|Lenios>Poder de cura?
+103e Lenios>Ooooh...|Que sensação agradável...
+1080 Lenios>Mas não conheço.
+109c Lenios>Então...|Agora é a minha vez de mostrar a magia!
+10ee Lenios>Venha, fogo!!!
+110e 1>In...
+1122 1>Incrível!!|2>Será este o poder capaz de derrotar Dhaos?!
+1174 Lenios>O quê?!|Você disse Dhaos?!|1>O senhor conhece Dhaos?|Lenios>E quem não conhece...?|Ele é o inimigo do mundo!|Neste momento deve estar aumentando ainda mais o seu domínio.|2>Como?!|Mas Dhaos acabou de despertar do selo...|Lenios>Selo?|Do que está falando?|Faz muito tempo que ele apareceu...|1>Muito tempo?!
+1346 1>Será que aqui é o futuro?!|2>O quê? O futuro?
+139a 2>Ah, não... Acho que este é o mundo de antes de Dhaos ser selado.
+13ea 1>...|É isso!|Eu sabia que já tinha ouvido o nome do ancião em algum lugar!|É o nome da igreja de Toltus, o nome do fundador da vila!!|Estamos no passado!
+14f0 Lenios>Futuro, passado... Do que estão falando?|Estamos no ano 4202 da Era Asélia...|{1} e {2}>...
+1582 {1} e {2}>Cem anos atrás!!|2>É difícil de acreditar...|1>É, custa a crer...|2>Mas agora entendo por que o ancião não conhece a arte sagrada.|Dizem que ela só tomou a forma que usamos depois do ano 4210 da Era Asélia.|1>Então, nesta época, a arte sagrada ainda não estava completa...
+16ec Aldeão>Ancião!|O que o senhor está fazendo?!
+172c Lenios>Que surpresa...|As primeiras visitas em tanto tempo, e vêm do futuro...|Ainda não consigo acreditar...|2>Eu também não sinto como se fosse verdade...|Mas acho que não há engano.|1>Eu mesmo ainda estou em dúvida.|Mas, mudando de assunto...|O senhor poderia nos falar de Dhaos e da magia?|Lenios>Claro.
+188c Lenios>Dizem que só a magia pode ferir Dhaos.|Sem ela, é impossível derrotá-lo.|A magia é indispensável.|Porém...|Vocês não podem usá-la.|1>Como? Por quê?|Lenios>Tenho sangue de elfo, por isso percebo.|Vocês parecem ser humanos puros.|Só quem tem sangue de elfo pode usar magia.|2>Elfo?|Lenios>Isso mesmo...|Só os elfos e os mestiços deles conseguem tecer a mana de que a magia precisa.
+1ad2 2>...|Não pode ser...|1>Então não temos como derrotar Dhaos...
+1b3c Lenios>Ora, não se preocupem.|Basta pedir ajuda a alguém que domine uma magia poderosa.|1>O senhor poderia nos apresentar um bom mago?|Lenios>Esperem um pouco.|Vocês pretendem mesmo derrotar Dhaos?|1>É claro!|Nós precisamos fazer isso!|Lenios>Ah, mas...|2>Por favor!|1>Temos que derrotar Dhaos de qualquer jeito!
+1d24 2>Pelo senhor Morrison, por {5}...
+1d56 Lenios>Infelizmente, não conheço nenhum mago para apresentar...|1>E-entendo...|2>Então, poderia nos dizer aonde ir para encontrar um elfo?
+1e08 Lenios>Calma, não se afobem.
+1e2e Lenios>Na vila de Euclid, ao norte daqui, mora alguém chamado {4}.|É humano, mas ninguém tem tanta paixão pela magia.|Estuda dia após dia para que um dia os humanos também possam usá-la.|1>Então basta procurar esse tal de {4}, certo?
+1f3a Lenios>Isso.|Mas ele é meio esquisito, meio seco...|No começo talvez trate vocês com frieza.|No fundo é um bom sujeito.|Se explicarem a situação, com certeza vai ajudar.|1>Entendido. Muito obrigado!|Lenios>Ora, não há de quê.|Na idade de vocês eu também me fazia de mago valente.|Vivia treinando e dizendo que ia proteger este mundo.|2>Ancião, muito obrigada.|Lenios>Entendo bem o que vocês sentem, mas não façam loucuras.|Hoje, passem a noite na minha casa.|Fiquem à vontade.|1>Muito obrigado.|2>Agradecemos a hospitalidade.
+223a Lenios>Bem, já é tarde. Vão dormir.|1>Sim, com licença.
+2288 2>Ahn...|{1}...
+22ba 1>Hã? O que foi?
+22d2 2>É que... bem...|N-nós vamos... dormir aqui esta noite?|1>Hã?
+234c 1>Ah! N-não! E-eu durmo no chão...
+23aa 1>B-boa noite...
+23c8 1>Cem anos no passado...|Será que vamos conseguir voltar para a nossa época?|Se derrotarmos o Dhaos deste tempo...
+2460 1>Será que a história muda e conseguimos salvar o senhor Morrison e {5}?
+24a6 2>{1}, ainda está acordado?
+24d2 1>Hum... estou...|2>A partir de amanhã...|Vamos dar o nosso melhor.|1>É, vamos sim...
+254c 2>{1}...
+2566 2>{1}, bom dia!
+2590 2>O ancião me deu isto.
+25c2 Você obteve <8:90>.|FIM DO TRECHO TRADUZIDO/A história em português da beta termina aqui.|A partir da próxima vila, as falas continuam em japonês, com algumas letras trocadas.|Obrigado por jogar! Conte o que achou.
+25e2 1>Um baú de ferro!|Mas não é certo sair abrindo...
+2630 1>Um baú de ferro!
+2650 Filho do armeiro>Não mexa nisso sem pedir!
+267c 1>Ah, desculpe...|Filho do armeiro>Se sumir alguma coisa daí, meu pai me dá um soco!|1>Foi mal...
+2704 1>...E foi isso que aconteceu.|Lenios>Hum.|Dhaos foi derrotado, mas, se Yggdrasil secar, de nada terá adiantado, é isso?|2>Sim.|1>O senhor conhece algum jeito?|Lenios>Hum...
+27ee Lenios>...Não sei.|Lamento não poder ajudar...|2>Imagine, o senhor já nos ajudou tanto!|Somos muito gratos.|Lenios>É bom ouvir isso...|Enfim.|Passem a noite aqui.|1>Sim, muito obrigado.

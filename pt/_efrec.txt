@@ -1,0 +1,33 @@
+0 Todos recuperaram 10+<9:300>% dos HP
+1 Todos recuperaram 10+<9:300>% dos HP/Efeito extra: cura veneno
+2 Todos recuperaram 12+<9:300>% dos HP
+3 Todos recuperaram 12+<9:300>% dos HP/Efeito extra: cura veneno
+4 Todos recuperaram 15+<9:300>% dos HP/Efeito extra: cura paralisia e petrificação
+5 Todos recuperaram 20+<9:300>% dos HP
+6 Todos recuperaram 20+<9:300>% dos HP/Efeito extra: cura veneno
+7 Todos recuperaram 20+<9:300>% dos HP/Efeito extra: cura paralisia
+8 Todos recuperaram 20+<9:300>% dos HP/Efeito extra: cura petrificação
+9 Todos recuperaram 25+<9:300>% dos HP
+10 Todos recuperaram 7+<9:300>% dos TP
+11 Todos recuperaram 25+<9:300>% dos HP/Efeito extra: cura veneno
+12 Todos recuperaram 30+<9:300>% dos HP
+13 Todos recuperaram 35+<9:300>% dos HP
+14 Todos recuperaram 15+<9:300>% dos HP/Efeito extra: cura veneno e paralisia
+15 Todos recuperaram 25+<9:300>% dos HP/Todos recuperaram 1% dos TP
+16 Todos recuperaram 20+<9:300>% dos HP/Efeito extra: revive
+17 Todos recuperaram 20+<9:300>% dos HP/Todos recuperaram 5% dos TP
+18 Todos recuperaram 40+<9:300>% dos HP
+19 Todos recuperaram 15+<9:300>% dos TP
+20 Todos recuperaram 35+<9:300>% dos HP/Efeito extra: cura veneno e paralisia
+21 Todos recuperaram 25+<9:300>% dos TP
+22 Todos recuperaram 20+<9:300>% dos HP/Todos recuperaram 10% dos TP
+23 Todos recuperaram 50+<9:300>% dos HP
+24 Todos recuperaram todos os HP e TP/Efeito extra: revive
+25 Todos recuperaram 1% dos HP
+26 Todos recuperaram 1% dos HP/Todos recuperaram 1% dos TP
+27 Todos recuperaram 5% dos HP
+28 Mas, por um efeito inesperado,/todos os males foram curados
+29 Todos recuperaram 5% dos TP
+30 Mas, por um efeito inesperado, todos/recuperaram 20% dos HP e 5% dos TP
+31 Todos recuperaram 1% dos HP/Todos recuperaram 10% dos TP
+32 Mas, por um efeito inesperado,/todos recuperaram todos os HP

@@ -1,0 +1,31 @@
+0000 Vila de Toltus
+0010 1>Esta é a Ponte do Bordo.|Dizem que o amor jurado sobre ela dura para sempre.|Só não sei de onde veio essa história.
+00bc 1>É o sino de alarme, tocado quando há incêndio ou outro perigo na vila.
+00fc No mapa 3D, aperte <6:3>SELECT<6:2> para o grupo conversar.|Quase sempre as conversas indicam o próximo objetivo, mas há papos que só surgem em certas situações.
+01d0 Tristan>Ei, {1}!
+01ec 1>Já vai embora, mestre?|Tristan>É que há pouco apareceu um desconhecido me chamando com urgência.|Nem disse do que se trata.|Que sujeito sem modos!|E você, aonde vai?|1>Vou caçar javalis na floresta ao sul.|Tristan>Ah, é? Então capriche!
+0326 Moça>Ah, é você, {1}!|Que susto!|Nós vamos nos casar no mês que vem, sabe?|Estávamos conversando sobre como vai ser a cerimônia.
+03c0 Rapaz>E aí!|Vê se arruma logo alguém também, {1}!
+03fc Menino>Me ensina esgrima de novo qualquer dia!|Eu quero ficar muito, muito forte!
+0464 Menina>Ai, ai, eu também quero me casar logo...
+049a Viajante>Quer ouvir umas dicas de viagem?
+04ca Viajante>Antes de tudo, é preciso olhar bem o mundo ao redor.|Depois, confira a sua posição e a direção.|Para saber a posição, o melhor é olhar o mapa.|A direção você confere na bússola.
+059e No mapa-múndi, use <9:205> e <9:206> para girar a visão.|No mapa do canto direito, o ponto branco é a sua posição e a área amarela é o que você enxerga.|A direção aparece na bússola, no canto superior esquerdo.|Para mostrar ou esconder o mapa e a bússola, aperte START.
+06c4 Viajante>Então fica para outra ocasião...
+06ec Viajante>Que pessoa antipática...
+070e Viajante>Eu viajo a pé pelo mundo.|Este lugar é ótimo, cheio de natureza.|Pretendo ficar na vila por um tempo.
+07a0 Jovem>Fala, {1}! Vai caçar de novo?|Ultimamente não acontece nada que me faça tocar este sino. Que tédio...|A paz é ótima, mas vou acabar sem emprego...
+084c 5>Então, estou indo caçar.
+0876 Ami>Cuidado, irmão!
+089e 5>Pode deixar. Cuide da casa.
+08c0 Ami>Irmão, diga a {1} que tenho uma coisa para dar de presente.
+0910 5>Certo, eu aviso.|Ami>Boa viagem!
+094c 5>Ei, {1}! Vamos nessa!
+0974 1>Foi mal pela demora!|5>Esquenta não.|Mas me diz, tem visita aí?|O pessoal parece treinar com mais garra do que nunca...|1>É que o mestre está aqui.|5>O mestre? Aquele velhinho, o Tristan?|Ele não parece grande coisa.|1>Mas dizem que ele foi muito duro quando ensinou meu pai a lutar...|???>{1}!
+0b1a 1>Mãe, você ainda está se recuperando! Não pode sair de casa!|Maria, mãe de {1}>Mas eu me preocupo com você.|Maria>Cuidado para não se machucar.|1>Pode deixar.
+0bd2 1>Com o arco de {5} e a minha espada, vai dar tudo certo!
+0c00 5>Não se preocupe, dona Maria.|A gente vai trazer um monte de caça!|Maria>Está bem.
+0c62 Maria>Mas nada de se arriscar, ouviu?
+0c96 Maria>Tomem, levem isto.
+0cc2 Você obteve <8:77>.<6:0>|5>Bom, vamos andando?
+0d14 1>É, vamos.|5>Ah, é mesmo, ia esquecendo!|A Ami disse que tem uma coisa para dar a você.

@@ -1,0 +1,167 @@
+2 : item obtido!
+6 Loja
+7 Técnicas
+8 Equipar
+9 Itens
+10 Estratégia
+11 Formação
+12 Título
+13 Cozinhar
+14 Estado
+15 Ajustes
+16 Salvar
+17 Objetos-chave
+18 Digitar nome
+19 Continuar
+20 Frasco Rúnico
+21 Bateria
+22 Livro de Coleção
+23 Sim
+24 Não
+25  Jogar fora?
+26 Usar em quem?
+27 Equipar em quem?
+28 Acabou
+29 Não é possível tirar
+30 <7:1> não quer
+31  Jogar fora?
+32 Trocar quem?
+33 <7:1>: trocar com quem?
+34 Equipa a arma considerada melhor/na soma de corte e estocada
+35 Equipa a arma com o melhor corte
+36 Equipa a arma com a melhor estocada
+37 <9:201> usa a técnica
+38 <9:200> e as direções definem as técnicas/usadas em combate (<9:204> remove)
+39 <9:203> proíbe ou permite o uso/da técnica em combate
+40 AJUSTAR TELA
+41 Ajuste a posição da tela
+42 Confirmar
+43 Desfazer
+44 Padrão
+45 TP insuficiente
+46 Quem está paralisado, petrificado ou/fora de combate na reserva não pode/ser trocado
+47 Não pode ser usado aqui
+48 Nenhum item para equipar
+49 Mochila cheia: não é possível tirar
+50 Nenhum item equipado
+51 Botões de luta
+52 Atacar/Confirmar
+53 Técnica/Cancelar
+54 Defender
+55 Menu
+56 Formação
+57 Alvo
+60 Comprar
+61 Vender
+62 Equipar
+63 Sair da loja
+64 Escolher item
+65 Aumentar
+66 Diminuir
+67 Confirmar
+68 Mudar descrição
+69 Galds insuficientes
+70 Está bem assim?
+71 Mochila cheia: não é possível comprar
+72 Você não tem nada que possa/ser vendido
+73 Sair do menu?
+74 Está bem assim?
+75 Interromper mesmo?
+76 Parar de salvar?
+77 <6:1>Os dados do final serão salvos./Atenção: eles guardam o estado/do começo da história./Os livros dos monstros e do/colecionador serão mantidos.<6:0>
+78 Cartão 1
+79 Cartão 2
+80 Memory Card 1
+81 Memory Card 2
+82 Escolha a entrada do/Memory Card
+83 O Memory Card não está/formatado
+84 O Memory Card não tem/blocos livres
+85 Não há Memory Card
+86 O Memory Card não está/formatado./Deseja formatar?
+87 Formatando.../Não retire o Memory Card
+88 A formatação falhou
+89 Verificando os dados.../Não retire o Memory Card
+90 Não há dados de/Tales of Phantasia
+91 Salvar os dados?
+92 Salvando os dados.../Não retire o Memory Card
+93 Dados salvos
+94 Não foi possível salvar
+95 Faltam blocos livres no/Memory Card
+96 Carregar os dados?
+97 Carregando os dados.../Não retire o Memory Card
+98 Não foi possível carregar
+99 Os dados estão corrompidos
+100 Todo o grupo ganhou beleza
+101 Todo o grupo ganhou charme
+102 Todo o grupo ficou deslumbrante
+103 Uma aura sagrada parece envolver o corpo
+104 Uma aura maligna parece envolver o corpo
+105 Escolha a frequência de inimigos
+106 <8:1>: novo item!
+107 <8:1>: você não pode levar mais
+108 <8:1>: acesa
+109 <8:1>: apagada
+110 Quem vai cozinhar?
+111 Receita desconhecida
+112 Faltam ingredientes
+113 Todos acabaram de comer e estão cheios
+114 <7:1> errou a receita
+115 A partir de hoje, a bateria é sua!
+116 Bumbo
+117 Caixa
+118 Chimbal fechado
+119 Chimbal aberto
+120 Tom agudo
+121 Tom grave
+122 Prato (E)
+123 Prato (D)
+124 Apito
+125 Palmas
+126 Não identificado
+127 Objeto-chave
+128 Mercadoria
+129 Comida
+130 Ferramenta
+131 Remédio
+132 Frasco
+133 Espada<6:0>/<6:2>Arma
+134 Lança<6:0>/<6:2>Arma
+135 Machado<6:0>/<6:2>Arma
+136 Alabarda<6:0>/<6:2>Arma
+137 Arco<6:0>/<6:2>Arma
+138 Cajado<6:0>/<6:2>Arma
+139 Livro<6:0>/<6:2>Arma
+140 Vassoura<6:0>/<6:2>Arma
+141 Adaga<6:0>/<6:2>Arma
+142 Espada especial<6:0>/<6:2>Arma
+143 Armadura<6:0>/<6:2>Corpo
+144 Roupa<6:0>/<6:2>Corpo
+145 Escudo<6:0>/<6:2>Escudo
+146 Elmo<6:0>/<6:2>Cabeça
+147 Chapéu<6:0>/<6:2>Cabeça
+148 Fita<6:0>/<6:2>Cabeça
+149 Manopla<6:0>/<6:2>Braços
+150 Luvas<6:0>/<6:2>Braços
+151 Amuleto<6:0>/<6:2>Outro
+152 Capa curta<6:0>/<6:2>Outro
+153 Botas<6:0>/<6:2>Outro
+154 Capa<6:0>/<6:2>Outro
+155 Invocação<6:0>/<6:2>Outro
+156 Anel<6:0>/<6:2>Outro
+157 Boneco<6:0>/<6:2>Outro
+158 Joia<6:0>/<6:2>Outro
+159 Emblema<6:0>/<6:2>Outro
+160 Acessório<6:0>/<6:2>Outro
+161 Peça de coleção
+162 Põe os itens mais novos primeiro
+163 Põe primeiro os itens de combate
+164 Organiza os itens por tipo
+165 Põe primeiro o que pode ser usado agora
+166 Organiza em ordem silábica japonesa
+167 Põe as armas primeiro
+168 Põe primeiro o que se veste no corpo
+169 Põe primeiro escudos, cabeça e braços
+170 Põe primeiro os outros equipamentos
+171 Põe a comida primeiro
+172 Põe primeiro remédios e frascos
+173 Põe as ferramentas primeiro

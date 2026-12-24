@@ -1,0 +1,76 @@
+1 Discípulo da esgrima do estilo Albane
+2 Título de quem aprendeu Demônio e Andorinha, do estilo Albane
+3 Título dado ao espadachim que passou do LV 30
+4 Título dado ao espadachim que passou do LV 50
+5 Título de quem passou do LV 60 e aprendeu algumas técnicas secretas
+6 Título de quem passou do LV 70 e aprendeu todas as técnicas
+7 Título de quem domina muitas técnicas secretas e tem vasta experiência
+8 Herdeiro da última técnica secreta/Albane: <9:203>+<9:202>+<9:201>
+9 Prova de quem tem o contador e o comando de combo
+10 Título de quem venceu muitas batalhas difíceis
+11 Título do campeão do torneio da arena
+12 Prova de um grande cozinheiro que domina todas as receitas
+13 Você é o grande mestre do pega-pedra!
+14 Título de quem obteve a Espada Eterna
+15 Prova de quem reuniu todas as armas e armaduras da lenda de Ishtar
+16 Você venceu o Menino Veloz. Um título à altura de suas pernas
+17 Clériga em treinamento
+18 Título dado à clériga que passou do LV 7
+19 Título dado à clériga que passou do LV 12
+20 Título dado à clériga que passou do LV 20
+21 Título dado só a clérigas escolhidas
+22 Título dado à maior de todas as clérigas
+25 Prova de quem uniu Nancy e Elwin no amor
+26 Parece que ela tem mais curvas do que se imagina
+27 Prova da donzela pura aceita pelo unicórnio
+28 Prova de uma grande cozinheira que domina todas as receitas
+29 Título da mulher que canta bem
+30 Professora de piano andarilha. Pode deixar com ela♥
+33 Título de quem pode usar magia
+34 Título da maga que aprendeu mais de 5 magias
+35 Título da maga que aprendeu mais de 10 magias
+36 Título da maga que aprendeu mais de 15 magias
+37 Título da maga que aprendeu mais de 20 magias
+38 Título da maga que domina todas as magias
+41 Título de quem bebe muito
+42 "Eu sou uma tábua, que inveja"... é o que ela diz
+43 Acho que não é bom querer resolver tudo com charme...
+44 Prova de uma grande cozinheira que domina todas as receitas...?
+45 Má fama de quem cozinha mal. E má fama só some com treino
+46 Prova de quem passou de 200000 pontos. Quer dizer "demais!"
+49 Estudioso que pesquisa a arte da invocação
+50 Título de quem conseguiu um contrato com um espírito
+51 Título de quem tem a ajuda de Maxwell
+52 Título de quem tem a ajuda de Origin
+53 Prova de quem firmou muitos contratos de invocação
+54 Prova do maior invocador, que firmou todos os contratos
+57 Prova de quem encontrou todos os inimigos
+58 Prova de um grande colecionador de itens. Parabéns!
+59 Prova de quem achou o tesouro do pirata Aifread: o amor
+60 Prova de um grande cozinheiro que domina todas as receitas
+61 Título de quem abaixa a cabeça para a namorada ou a esposa
+62 Um amor à distância que atravessa o tempo. Que romântico...
+65 Arqueiro em treinamento
+66 Título dado ao arqueiro que passou do LV 5
+67 Título dado ao arqueiro que passou do LV 10
+68 Título dado ao arqueiro que passou do LV 30
+69 Título dado só a arqueiros escolhidos
+70 Título dado ao maior de todos os arqueiros
+73 Prova de um irmão carinhoso que pensa na irmã
+74 Título de quem treinou mais que os outros
+75 Título dado por <7:3>. Ah, a juventude...
+76 Prova de um grande cozinheiro que domina todas as receitas
+77 Um sujeito rápido demais. Sim, o Ultraveloz é você!
+78 Robustez que até <7:1> reconhece. Você é incrível...
+81 Nome da ninja em treinamento
+82 Título da ninja que passou do LV 20
+83 Título da ninja que passou do LV 30
+84 Título da ninja que passou do LV 40
+85 Título da ninja escolhida
+86 Título permitido só à maior das ninjas
+89 Aquela que não tem piedade. Um fardo que vem com as leis ninja
+90 Esperada como a próxima líder da aldeia ninja
+91 É assim que se chama quem adora doces
+92 Prova de uma grande cozinheira que domina todas as receitas
+93 Superou as cinco provações. O caminho ninja é também suportar
+94 Quando vi você, senti um choque no corpo. Será amor?

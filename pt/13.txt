@@ -1,0 +1,23 @@
+0000 Vila de Belladam
+0010 Aldeão>Como será que era esse tal de Dhaos?|Dizem que ele comandava um exército poderoso...
+008c Aldeão>Como será esse tal de Dhaos?|Dizem que ele comanda um exército poderoso...
+0100 Aldeão>Que dia bonito! Nada como a paz!
+0138 Menino>Não tenho medo de monstro nenhum!|Eu acabo com todos!!
+017c Mulher>Eu também uso um pouco de magia, mas ultimamente sinto que minha força diminui...|Por que será?
+01fc 1>Quem diria que esta é aquela mesma ponte de Toltus...
+023a Aldeão 1>Ei, quem são aqueles?|Aldeão 2>Gente de fora.|Aldeão 3>É mesmo...|Aldeão 1>De onde vieram?
+02ac 1>Com licença...|Onde estamos...?
+02e0 1>Com licença...|???>Visitantes?|Que coisa rara!|Sou eu quem cuida desta vila.|Ancião>De onde vocês vieram?|2>Ah, bem... é que...
+03b4 1>Eu me chamo {1}, sou da vila de Toltus.
+03e2 1>E esta é {2}.
+03fa 1>Uma pessoa nos mandou para longe com uma arte sagrada...|Quando percebemos, estávamos no campo aqui perto.|Ancião>...|Toltus?|...|Nunca ouvi falar...
+04ce Ancião>Alguém aqui conhece?
+04ee 1>O quê?!
+0502 Ancião>Hum...|Não parece que estejam mentindo...|Mas também nunca ouvi falar dessa tal de arte sagrada...|Não seria magia?
+05b0 1>Magia?|Não pode ser, a magia é um poder que se perdeu há muito tempo...|Ancião>A magia "se perdeu"?|Pelo visto, há uma história aí...|De pé aqui não dá para conversar. Que tal virem à minha casa?|Lá falamos com calma.
+069a Ancião>É por aqui, venham comigo.
+06c0 Aldeão 1>Ei, isso parece interessante!|Aldeão 2>Vamos lá ver!
+0704 ???>Ah, é você, {1}!
+0720 1>Senhor Lenios!|2>Há quanto tempo!|4>Como vai, ancião?|Lenios>Soube que enfim derrotaram Dhaos!|1>Sim.|Lenios>Que tal passar lá em casa, como nos velhos tempos?|Contem-me as histórias da viagem!
+0822 1>O que fazemos?|2>Já que estamos aqui, vamos passar lá?|1>É, vamos.
+088c Lenios>Então, venham comigo.|A minha velha vai ficar contente.

@@ -1,0 +1,12 @@
+Usa técnicas fortes sem se/preocupar com os TP
+Ataca normalmente e usa técnicas/em alvos com muitos HP
+Não toma a iniciativa: ataca quem/entrar no seu alcance
+Só ataca normalmente, sem gastar TP
+Não ataca nem revida: só se defende
+Usa só magias de cura, sem apoio
+Usa magias de apoio sem se/preocupar com os TP
+Usa magias de apoio, com menos/frequência se os TP baixarem
+Não faz ataques que gastem TP
+Usa as magias fortes aprendidas
+Usa magias com moderação, conforme/os TP
+Ataca com magias os inimigos/do fundo

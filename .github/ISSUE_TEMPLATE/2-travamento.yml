@@ -1,0 +1,40 @@
+name: Travamento ou problema técnico
+description: O jogo não abre, trava, mostra a tela corrompida ou o aplicador falha
+title: "[Técnico] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Por favor, não envie a imagem do jogo nem links para ela.
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu
+      description: Conte o que você fez antes do problema e, se puder, arraste para cá uma foto ou captura.
+    validations:
+      required: true
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde você joga
+      options: [DuckStation, PCSX-Redux, Mednafen ou Beetle PSX, RetroArch com outro núcleo, MiSTer FPGA, PlayStation, Outro]
+    validations:
+      required: true
+  - type: input
+    id: detalhes
+    attributes:
+      label: Versão do emulador, do núcleo ou modelo do console
+  - type: dropdown
+    id: original
+    attributes:
+      label: O mesmo problema acontece com o jogo japonês original?
+      options: ["Não", "Sim", "Não testei"]
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      value: beta 1
+    validations:
+      required: true

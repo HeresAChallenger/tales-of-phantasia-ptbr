@@ -1,0 +1,135 @@
+0 Cress
+1 Mint
+2 Arche
+3 Klaus
+4 Chester
+5 Suzu
+6 Lia
+7 Brambard
+8  Albane
+9  Adenade
+10  Klein
+11  F. Lester
+12  Burklight
+13 Fujibayashi 
+14  Scarlet
+15  Mirene
+16 <7:1> Albane
+17 <7:2> Adenade
+18 <7:3> Klein
+19 <7:4> F. Lester
+20 <7:5> Burklight
+21 Fujibayashi <7:6>
+22 <7:7> Scarlet
+23 <7:8> Mirene
+28 Falta
+30 Força
+31 Vigor
+32 Agilidade
+33 Sorte
+34 Ataque
+35 Corte
+36 Estocada
+37 Defesa
+38 Precisão
+39 Esquiva
+40 Arma
+41 Corpo
+42 Escudo
+43 Cabeça
+44 Braços
+45 Outro 1
+46 Outro 2
+47 Corte
+48 Estocada
+49 Precisão
+50 Agilidade
+51 Defesa
+52 Esquiva
+53 Sorte
+54 Elemento
+55 Ataque
+56 Galds 
+57 Tempo de jogo 
+58 Encontros 
+59 Maior combo 
+60 Equipar
+61 Tirar
+62 Melhor
+63 Mais corte
+64 Mais estocada
+65 Automático
+66 Ver objetos-chave
+67 Restam
+68 Usar em qual item?
+69 Restam
+70 Voltar
+71 Trocar
+73 Custo de TP
+74 Domínio
+75 Mestre
+76 Auto
+77 Semi
+78 Manual
+79 Desfazer
+80 Padrão
+81 Velocidade do texto
+82 Cor das janelas
+83 Vibração do controle
+84 Saída de som
+85 Ajuste de volume
+86 Vozes nas cenas
+87 Vozes em combate
+88 Exibição do grupo
+89 Exibição do campo 3D
+90 Dificuldade
+91 Botões de luta
+92 Taxa de encontros
+93 Aviso de alvo
+94 Exibir combos
+95 Cor da janela principal
+96 Cor dos dados do inimigo
+97 Cor da janela de ajuda
+101 Volume da música
+102 Volume dos efeitos
+103 Volume das vozes
+104 Sim
+105 Não
+106 Rápida
+107 Normal
+108 Lenta
+109 Mono
+110 Estéreo
+111 Personagem
+112 Rosto
+113 Miniatura
+114 Normal
+115 Difícil
+116 Mania
+117 Oculta por trás
+118 Cenário translúcido
+119 OK
+120 Auto
+121 Padrão
+122 ABCDEFGHIJKLMNOPQRSTUVWXYZ                             
+123 abcdefghijklmnopqrstuvwxyz                             
+124 ÁÂÃÀÇÉÊÍÓÔÕÚ                  0123456789               
+125 áâãàçéêíóôõú                  .,!?:;'-()/+♥            
+126 Total
+127 Cartão 1
+128 Cartão 2
+129 Vazio
+130 Erro
+131 Quase não aparecem
+132 Normal
+133 Aparecem muito
+134 Ingredientes necessários
+135 e
+136 Use      tipo(s)
+137 Domínio na cozinha
+138 Ingredientes usados
+139 Coleção completa
+162 Sim
+163 Não
+171 <6:1>SELECT  <6:0>Escolher linha de base
+172 <6:1>START  <6:0>Voltar ao menu de itens

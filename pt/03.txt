@@ -1,0 +1,16 @@
+0000 "Árvore do Espírito"|"Dizem que nesta árvore vive um espírito."|"Pedimos a colaboração de todos para não feri-la./Associação de Turismo de Euclid"
+00a4 1>Deste lado não dá para ler.
+00c8 1>Ué?|Será que perdemos o rastro...?|5>Ele tem que estar por aqui...
+0136 5>Vou procurar aqui perto.
+015a 1>Tenho certeza de que veio para cá...
+0194 ???>Não... maculem...<5:8> <5:4>a árvore...<5:ffff>
+01e8 5>Por ali, nada.|E aí, achou?|{1}, o que foi?|1>Não, é que...
+025a 5>Achei!
+026e 1>É dos grandes!
+0286 5>Com esta caça, já está bom.|Vamos voltar para a vila!
+02d2 5>O q-que foi isso?!|1>Isso é...|É o sino da vila!|Será que aconteceu alguma coisa?!|5>Vamos, rápido!!
+035e 5>Ah, um javali!!
+0378 5>Vamos atrás dele!
+0392 1>Ali está ele!!
+03b0 5>Você não escapa!
+03ca 5>Já quer voltar?|Ainda não caçamos quase nada!

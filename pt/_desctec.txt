@@ -1,0 +1,111 @@
+0 Lança uma onda da espada contra o inimigo
+1 Sequência de dois chutes e uma estocada
+2 Provoca um raio que atinge os inimigos ao redor
+3 Retalha o inimigo com inúmeras estocadas
+4 Golpe duplo, de cima e de baixo, como as presas de uma fera
+5 Sobe envolto na aura da fênix e mergulha sobre o inimigo
+6 Lança energia de luta e arremessa o inimigo
+7 Estocada giratória que ergue energia de luta ao céu
+8 Técnica do espaço-tempo. Retalha com uma energia intensa
+9 Técnica do espaço-tempo. Surge diante do inimigo e ataca em série
+10 Técnica do espaço-tempo. Distorce o espaço e parte o inimigo ao meio
+11 Corta o inimigo com uma onda de vácuo
+12 Arremessa a arma em chamas e incendeia o inimigo
+13 Crava a arma no chão e ergue uma parede de luz
+14 Concentra a energia e aumenta o ataque por um tempo
+15 Concentra a energia e aumenta a precisão por um tempo
+16 Absorve a energia do ar e recupera HP
+17 Sequência que encadeia os ataques normais
+18 Técnica secreta: Lâmina Demoníaca com Chutes da Andorinha
+19 Técnica secreta: Lâmina Demoníaca com Presa do Tigre
+20 Técnica secreta: Lâmina Demoníaca com Chuva de Outono
+21 Técnica secreta: Lâmina Demoníaca com Rajada Perfurante
+22 Técnica secreta: Rugido do Leão com Chutes da Andorinha
+23 Técnica secreta: Rugido do Leão com Presa do Tigre
+24 Técnica secreta: Rugido do Leão com Chuva de Outono
+25 Técnica secreta: Rugido do Leão com Rajada Perfurante
+26 Técnica secreta: Garra Relâmpago com Chutes da Andorinha
+27 Técnica secreta: Garra Relâmpago com Presa do Tigre
+28 Técnica secreta: Garra Relâmpago com Chuva de Outono
+29 Técnica secreta: Garra Relâmpago com Rajada Perfurante
+30 Técnica secreta: Voo da Fênix com Chutes da Andorinha
+31 Técnica secreta: Voo da Fênix com Presa do Tigre
+32 Técnica secreta: Voo da Fênix com Chuva de Outono
+33 Técnica secreta: Voo da Fênix com Rajada Perfurante
+34 Técnica secreta: Corte Dimensional com Corte do Vazio
+35 Técnica secreta: Salto Espacial com Corte do Vazio
+36 Dispara uma flecha em chamas
+37 Dispara uma flecha congelante
+38 Dispara uma flecha com raios
+39 Dispara uma flecha perfurante
+40 Dispara várias flechas com rapidez
+41 Explode o chão e causa dano
+42 Faz chover flechas sobre o inimigo
+43 Dispara uma flecha que fica gigante
+44 Dispara um golpe forte, cheio de energia de luta
+45 Cria uma cópia de si e causa o dobro de dano
+46 Retalha o inimigo com ataques em série
+47 Cai sobre a cabeça do inimigo e causa dano
+48 Foge em meio a uma tempestade de folhas
+49 Rouba um item do inimigo
+50 Arremessa uma shuriken em chamas
+51 Faz cair um raio na espada arremessada
+52 Retalha o inimigo com uma onda de vácuo
+53 Invoca um sapo gigante para atacar
+54 A magia de fogo mais simples. Lança bolas de fogo
+55 Magia de fogo. Faz surgir lava em volta do alvo
+56 Magia de fogo. Cria uma tempestade de chamas em volta do alvo
+57 Magia de fogo. Provoca uma grande explosão em volta do alvo
+58 A magia de trovão mais simples. Lança um pequeno raio
+59 Magia de trovão. Faz cair raios em volta do inimigo
+60 Magia de trovão. Derruba o raio divino em volta do inimigo
+61 A magia de água mais simples. Lança inúmeras lâminas de gelo
+62 Magia de água. Envolve o inimigo em um tornado de gelo
+63 Magia de água. Abre um grande redemoinho sob o inimigo
+64 Magia de água. Provoca uma inundação em volta do inimigo
+65 A magia de terra mais simples. Lança pedras
+66 Magia de terra. Faz lanças de rocha brotarem do chão
+67 Magia de terra. Esmaga o inimigo com uma rocha gigante
+68 Magia de terra. Provoca um grande terremoto
+69 Magia de vento. Levanta rajadas em volta do inimigo
+70 Magia de vento. Cria um tornado em volta do inimigo
+71 Magia de vento. Cria uma grande tempestade em volta do inimigo
+72 Magia de vento. Esmaga o inimigo com a pressão do ar
+73 Magia de luz. Queima o inimigo com inúmeros raios
+74 Magia proibida de luz. Provoca uma superexplosão
+75 Magia sem elemento. Ergue o inimigo no ar e o deixa cair
+76 Magia sem elemento. Faz meteoritos caírem sobre o inimigo
+77 Magia proibida de trevas. Abre um buraco negro que suga o inimigo
+78 Invoca Sylph, espírito do vento, um dos quatro elementos
+79 Invoca Undine, espírito da água, um dos quatro elementos
+80 Invoca Gnome, espírito da terra, um dos quatro elementos
+81 Invoca Ifrit, espírito do fogo, um dos quatro elementos
+82 Invoca Maxwell, que comanda os espíritos dos quatro elementos
+83 Invoca Luna, espírito da lua
+84 Invoca Shadow, espírito das trevas
+85 Invoca Aska, espírito da luz
+86 Invoca Volt, espírito do trovão
+87 Invoca Origin, espírito da origem de todas as coisas
+88 Magia proibida e antiga. Invoca inúmeros diabretes do submundo
+89 Magia proibida e antiga. Invoca o rei do submundo
+90 Recupera HP de um aliado
+91 Recupera HP de um aliado
+92 Recupera HP de um aliado
+93 Recupera HP de todo o grupo
+94 Recupera HP de todo o grupo
+95 Remove o veneno de um aliado
+96 Cura veneno, paralisia e petrificação de um aliado
+97 Revive um aliado fora de combate
+98 Derruba um martelo na cabeça do inimigo, que desmaia
+99 Derruba um martelo gigante na cabeça do inimigo, que desmaia
+100 Faz cair uma chuva ácida que reduz a defesa do inimigo
+101 Cria uma névoa que reduz a precisão do inimigo
+102 Impede as magias do inimigo
+103 Para os inimigos por um tempo
+104 Divide TP com um aliado
+105 Aumenta a defesa de um aliado
+106 Aumenta o ataque de um aliado
+107 Desfaz as alterações de estado de um aliado
+108 Cria uma parede de luz que barra os inimigos
+109 Aumenta a velocidade de um aliado
+110 Reduz a velocidade do inimigo

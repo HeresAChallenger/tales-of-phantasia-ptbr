@@ -1,0 +1,25 @@
+1 Carne grelhada no pão./Todos: recupera poucos HP
+2 Bolinho de arroz feito com amor./Todos: poucos HP e cura veneno
+3 Carne suculenta enrolada em repolho./Todos: recupera poucos HP
+4 Ovo e caldo no vapor, bem macio./Todos: poucos HP e cura veneno
+5 Arte japonesa. Todos: poucos HP e/cura paralisia e petrificação
+6 Reforçado com queijo derretido./Todos: recupera HP médios
+7 Harmonia curiosa de leite e ovo./Todos: HP médios e cura veneno
+8 Camadas do que você quiser./Todos: HP médios e cura paralisia
+9 Sabor de tomate que todos amam./Todos: HP médios, cura petrificação
+10 Carne assada com requinte. É leve./Todos: recupera HP médios
+11 Muita vitamina e doçura natural./Todos: recupera poucos TP
+12 A beleza do Japão, bem fresca./Todos: HP médios e cura veneno
+13 O sabor da comida da mamãe./Todos: recupera HP médios
+14 Carne escolhida e bem grelhada./Todos: recupera muitos HP
+15 Espaguete de frutos do mar. Todos:/poucos HP, cura veneno e paralisia
+16 Arte branca feita com dois molhos./Todos: HP médios e pouquíssimos TP
+17 Cozido de carne para dar energia./Todos: HP médios e revive
+18 Prato dos homens do mar./Todos: HP médios e poucos TP
+19 Carne cozida em molho secreto./Todos: recupera muitos HP
+20 Frutas variadas em um sonho./Todos: recupera TP médios
+21 Tempero na medida de ouro. Todos:/muitos HP, cura veneno e paralisia
+22 Frutas em um mar de calda./Todos: recupera muitos TP
+23 As bênçãos da terra em salada./Todos: HP médios e poucos TP
+24 Carne ao molho, sabor de saudade./Todos: recupera muitos HP
+25 Sabor lendário do Japão. Todos:/recupera HP e TP e revive

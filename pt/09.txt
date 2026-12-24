@@ -1,0 +1,100 @@
+0000 Casa de {1}
+000a Casa de {5}
+0014 Igreja de São Lenios
+0024 Armas Tisel
+003a Pousada Descanso
+004c Armazém do Gori
+005e Miguel>{1}, não atrapalhe!
+0088 Quer descansar?
+009e 1>Pai, estou indo caçar.
+00c6 Miguel>Tome cuidado.|E volte antes de escurecer.
+010e Recepcionista>Oi, {1}! Vai a algum lugar?
+013a 1>Vou caçar.|Vou trazer uma presa das grandes!
+0176 Recepcionista>Cuidado, hein?
+0190 1>Está dormindo profundamente...
+01b0 Ajudante>Ah, {1}. Sua mãe está dormindo, então não faça barulho.
+01ea Irmã>Ah, {1}.|O que o traz aqui hoje?|1>Achei que seria bom passar na igreja de vez em quando...
+0264 Irmã>Você não me disse isso ainda há pouco?|Bem, tudo bem.|Que a bênção de Deus esteja com você...|1>O-obrigado...
+0310 Irmã>É um belo gesto.|Que a bênção de Deus esteja com você...
+0368 Homem>Adorar a natureza é bonito, mas em exagero vira problema...|Tem gente que entende tudo errado e acha que quebrar um galhinho já é crueldade.
+03fc Homem>A estátua do altar da igreja é bem sensual, não acha?|Epa! É uma deusa, não é?|Que falta de respeito a minha...
+0478 Armeiro>Fala, {1}! Veio comprar alguma coisa?
+04a8 Armeiro>Volte sempre!
+04c0 Armeiro>Fala, {1}!|Olha, não basta carregar uma arma.|Se você não equipar, ela não serve para nada!
+0548 Dona da pousada>Boa tarde!|Se quer descansar, vá dormir na sua própria casa!
+059a Dona da pousada>Muito obrigada.|Tome aqui um trocado.
+05da Você recebeu 10 galds.
+05fe Dona da pousada>Olha só, chegou na hora certa!|Queria que você carregasse aquela estátua.|Tome, isto é para você.
+0688 Você obteve <8:77>.
+06a8 Dona da pousada>Vamos, leve logo aquela estátua para o corredor.|Deixe-a bem encostada do lado da janela.|Se ficar no meio do corredor, vai atrapalhar os hóspedes.
+0760 Dona da pousada>É você, {1}?|Desculpe pedir, mas pode levar aquela estátua para o corredor?|1>Que estátua?|Aquela ali, de pedra?|><6:2>Levar a estátua?<6:0>
+081e Dona da pousada>Deixe-a bem encostada do lado da janela.|Se ficar no meio do corredor, vai atrapalhar os hóspedes.|Conto com você!
+08b6 Dona da pousada>Ah, é? Esses jovens de hoje em dia, francamente...
+08fc Senhora>Estou viajando com meu marido.|Que lugar agradável...|Dá vontade de ficar para sempre.|Meu marido saiu para passear.
+0980 Gori>Ora, {1}, precisa de alguma coisa?
+09ac Gori>Volte sempre.
+09c4 Gori>Ora, é você, {1}.|Quer alguma coisa?|Que tempo bom, não é?|Mas tem nuvens surgindo no céu a oeste...|Pode ser que chova.
+0a78 Gori>Ah, {5}, sua irmã vai bem?
+0aa0 Gori>Tome, leve isto.
+0ac8 Você obteve <8:5a>.
+0ae8 Balconista>Droga, esse velho explora os empregados!|E nem aparece freguês nesta loja...
+0b42 Gori>Disse alguma coisa?!|Trabalhe com mais vontade!|Balconista>S-sim, senhor!
+0b98 Balconista>A <8:77> é um remédio que recupera a energia.|É bom comprar algumas antes de sair.
+0c00 Gori>Que moleza é essa?!|Trabalhe com mais vontade!|Balconista>S-sim, senhor!
+0c58 Balconista>A <8:95> revela informações sobre o inimigo durante a luta.|Vale a pena ter uma.
+0cce Gori>Que moleza é essa?!|Trabalhe com mais vontade!|Balconista>S-sim, senhor!
+0d26 Espadachim>Enfim me tornei aluno do mestre Albane!|Com ele vou aperfeiçoar a minha espada!
+0d94 Espadachim>Quem só avança contra o inimigo não é um grande espadachim.|É dominando a defesa que se mantém a calma no campo de batalha.
+0e3c Na luta, use <9:201> para atacar e <9:203> para se defender.|Os botões podem ser trocados no menu, em "Ajustes", na opção "Botões de luta".
+0ecc Espadachim>Olá! Você é {1}, o filho do mestre Albane, não é?|Gostaria de treinar com você um dia desses.|A propósito, você sabe como funciona a formação do grupo?|><6:2><5:0>1. Sim, eu sei./2. Não, explique, por favor./3. Sei mais do que você.<6:0><5:ffff>
+0fda Espadachim>Ah, certo.
+0ff0 Espadachim>A formação é a posição de cada um durante a luta.|Você é espadachim, {1}, então deve lutar na linha de frente.|E {5} fica atrás, dando apoio com o arco.
+1090 A formação pode ser alterada no menu, em "Formação".|Normalmente a frente é o lado direito da tela, mas em ataques pelas costas ela se inverte. Cuidado!
+1122 Espadachim>E isto, você sabe?|O que fazer quando atacam pelas costas...|{1}, você enfrenta os inimigos de trás para proteger os companheiros, enquanto eles escapam para a frente.
+11d8 Na luta, aperte o botão de formação (<9:205>) uma vez para o grupo parar onde está.|Use isso para manter alguém na retaguarda.|Com o grupo parado, aperte de novo para inverter a formação.|Se atacarem pelas costas, inverta a formação na hora.
+12d6 Espadachim>Que frieza...
+12f4 Ami>Ah, {1}! Boa tarde!
+131c Ami>Olha...|Fui eu que fiz.
+1350 Você obteve <8:31>.
+1372 5>É um boneco igual a {1}!
+1396 5>Hahaha! Ficou muito bom!|Então era isso que você costurava até tarde todas as noites?|1>Obrigado! Vou guardar com carinho.|5>Ei, Ami, e o meu?|Ami>...|5>Ah, seu irmão ficou triste!|Ami>Ai, tchau, então!|Este aqui é para você, irmão.
+14cc Você obteve <8:16a>.
+14ec 5>Ami, o velho do armazém mandou isto para você.|Ami>Ué, não foi você que ganhou, irmão?|5>Não, é para você mesmo.|Não é, {1}?|><6:2>Você deu a maçã para Ami.<6:0>|Ami>Então depois preciso ir lá agradecer!
+15fe {5} recebeu o título "<9:1c9>".
+1628 Ami>Boa viagem!|Tomem cuidado!
+1660 Espadachim>Um espadachim deve estar sempre pronto para usar suas técnicas.
+16a8 Ao subir de nível, o grupo aprende várias técnicas.|Escolha antes, em "Técnicas" no menu, quais usar na luta.|Na luta, combine as setas com o botão de técnica (<9:202>) para usá-las.
+1778 Espadachim>Hum, é mesmo a vila de um mestre da espada...|Só tem arma boa por aqui.|...|Desculpe, foi só por educação...
+180c Espadachim>De nada vale ter uma boa espada se você não souber usá-la. Isso não é ser um espadachim de verdade.
+1868 Aluno>Iá!
+187e Aluno>Tó!
+1894 Alunos>Até quando a gente vai ficar fazendo isto?
+18ee Aluno>Que fome...
+1910 Tristan>{1}, está treinando direito?|Trate de se tornar um espadachim melhor que seu pai!
+1978 1>Olá, mestre Tristan!
+19a0 1>Há quanto tempo!
+19bc Tristan>Ora, é você, {1}?|Faz muito tempo mesmo.
+19fe Miguel, pai de {1}>{1}.
+1a1e 1>O que foi, pai?
+1a3a Miguel>Como está a sua mãe?
+1a68 1>A febre baixou, então acho que ela já está bem.
+1aa6 Miguel>Na verdade, {1}...|Precisamos conversar sobre o pingente que eu lhe dei.
+1b0a 1>O pingente?
+1b24 1>Ah, aquele que ganhei quando fiz quinze anos?
+1b6a 1>Eu o guardo com cuidado, como você me pediu.
+1ba8 1>O que tem ele?
+1bc8 Miguel>Essa voz é de {5}?
+1bea 1>Ah, pai, desculpe!
+1c08 1>É que eu combinei de sair com {5} hoje.
+1c36 Miguel>Tudo bem. Falamos do pingente na hora do jantar.|1>Certo.
+1c88 1>Mestre Tristan, fique à vontade.
+1cc0 Padre>Ora, {1}.|Algo o aflige?|1>Não, nada em especial.|Padre>Em breve celebraremos um casamento aqui.|Você poderia nos ajudar?|1>Claro, com prazer!|Padre>Obrigado.|O nome desta igreja homenageia Lenios, o fundador da vila de Toltus.|Quero uma cerimônia bonita, à altura do nome do nosso grande fundador.
+1e62 Padre>Viver junto à natureza, assim como somos: esse é o ensinamento da mãe terra, a deusa Martel.
+1ec0 1>Olha, curry de mapo!|5>Deve ter sido a Ami que fez.|Ela adora cozinhar.|1>Vou só provar um pouquinho...|5>Ei, ei, não exagera!|1>Eu sei, eu sei.
+1f8c 1>Hum! Que delícia!
+1fa6 1>Ai, está quente!
+1fbe A caixa secreta de Ami.
+1fd6 O ursinho preferido de Ami.
+1ff8 "História da Esgrima Albane"
+2014 Placas com os nomes dos alunos.
+2032 Um alvo de dardos.

@@ -1,0 +1,73 @@
+0000 1>Não posso entrar assim na casa dos outros.
+0028 Quer descansar?
+003e 1>Uau!
+0052 ???>Acordou, {1}?
+0072 1>...|{5}!
+009c Morrison>Eu disse que soube do seu nome por alguém da sua amizade, não disse?
+00e0 Morrison>Você não percebeu?
+0106 5>{1}, o senhor Morrison chegou à vila logo depois que você saiu.
+014c 5>Com a ajuda dele, consegui enterrar todo mundo bem antes do que esperava.|1>Então foi isso...
+01b8 1>Mas por que o senhor foi até lá?|Morrison>Estou atrás do homem da armadura negra.|Se eu tivesse sabido antes, talvez pudesse ter protegido a vila...|Mas com Miguel lá, como isso foi acontecer...?|E a Maria também...<5:20> <5:ffff>Que tristeza.
+02fc 1>O senhor conhecia os meus pais?!|Morrison>Sim, os dois eram velhos amigos meus.
+0364 Morrison>E também conheço bem a Meryl, a mãe desta moça.
+03b8 Morrison>Talvez até melhor que vocês.
+03e4 2>Minha mãe...
+0408 1>...
+0420 Morrison>Aliás, Miguel tinha uma joia que guardava com muito cuidado...|{1}, você não sabe dela?|1>Se for aquela joia, eu a ganhei de aniversário, em um pingente...|Morrison>Está com ela agora?
+0524 1>É que...<5:10> <5:ffff>|Ela foi roubada...
+056c Morrison>O que disse?!|1>Quando fui capturado, o homem da armadura negra a tomou de mim.|Afinal, o que há naquele pingente?
+0606 Morrison>...|Mas que desastre...<5:10> <5:ffff>|Estamos sempre um passo atrás.|Isto é grave...
+0692 Morrison>Preciso ir ao mausoléu subterrâneo.|Vocês ficam aqui.|1>O homem da armadura está nesse mausoléu, não está?|Nós também vamos!|Deixe-nos vingar todo mundo!|Morrison>Não!
+0780 5>Mas...!|1>Por favor!|Morrison>Do jeito que estão, vocês só iriam me atrapalhar.|5>O senhor não pode decidir isso!|1>Sem tentar, não dá para saber...|Morrison>Você conseguiria lutar de igual para igual com Miguel?|1>Isso...
+0884 Morrison>Desculpe.|Se eu puser em perigo os filhos dos meus melhores amigos...|...não terei como encará-los no outro mundo.|Por isso, peço que não insistam.
+0954 2>{1}, você já se sente bem?
+0984 1>Já. Desculpe ter preocupado você.|Estou ótimo.|2>Que bom...
+09d6 Mascate>Eu vendo de tudo um pouco. Quer comprar algo?
+0a0c Mascate>Ah, com licença.|O senhor Morrison está?|Já chamei várias vezes e ninguém responde...|Ah, você também não quer comprar alguma coisa?
+0abc Mascate>Obrigado!
+0ad2 Ajudante>Boa tarde!|Um conhecido me indicou para trabalhar nesta casa.|Mas sabe, o senhor Morrison é...<5:10>/ma-ra-vi-lho-so ♥
+0b6e Ajudante>Ai, falei! ♥
+0b94 1>...
+0bac Morrison>Por que não vai lá fora respirar um pouco de ar puro?|Vai lhe fazer bem.
+0c04 Ajudante>Eu ajudo nesta casa.|Este lugar é ótimo.|O ar e a água são puros, e há natureza por todo lado...
+1c1e 2>E nós, o que fazemos agora?
+1c56 5>O senhor Morrison disse aquilo, mas eu me recuso a ficar esperando!
+1cac 2>Eu...
+1ccc 1>...|5>O que você acha, {1}?|Pretende ficar esperando?|Os caras que atacaram a vila...
+1d44 5>Fala logo!|Você prometeu naquela hora!!|Prometeu que a gente ia vingar todo mundo!
+1dc6 5>Pode ser que o senhor Morrison tenha razão.|Pode ser que a gente lute só para perder...
+1e46 5>Mas mesmo assim, agora é hora de lutar!!
+1e88 5>Ei, fala alguma coisa!
+1ea0 2>Parem de brigar!|Por favor...
+1ede ???>Mas que barulheira é essa?
+1efe Tristan>Ô, Morrison!
+1f26 Tristan>Ué, não está?
+1f4c 1>Mestre Tristan?!|O que o senhor faz aqui?|Tristan>Ora, é você, {1}?|Eu sempre venho aqui tomar um chazinho.|E você, o que faz neste lugar?
+2022 1>É que...
+2038 1>...e foi isso que aconteceu.
+205e Tristan>Hum...|Mas que coisa terrível.|Então fizeram Maria de refém, e Miguel tombou...|1>Quem chamou o senhor para fora da vila talvez fosse gente deles...|Tristan>Não, mesmo que eu tivesse ficado na vila...|Um velho caduco como eu não duraria nem um minuto.|1>...|Tristan>Mas então o Morrison disse que vocês só iriam atrapalhar...
+223e 2>Sim...|Tristan>Ho, ho, ho...|Só porque sabe umas artes sagradas, aquele lá vive de nariz empinado!|2>O senhor Morrison também é clérigo?
+230e Tristan>"Também"...?|...|Ora, ora, você é a filha da Meryl!|É a cara da mãe!|Vai ficar uma beleza!
+23c8 1>Mas por quê?
+23e2 1>Por que todo mundo sabe de mim, da {2} e até dos nossos pais?
+2432 Tristan>Quer saber?|1>Quero. Por favor, conte.|E nós ainda queremos vingar todo mundo!
+24aa 5>{1}!|2>{1}!|1>Talvez o senhor Morrison tenha razão...|Mas eu não tenho mais dúvida!
+253a 1>Mestre, por favor!!|Tristan>Está bem.|Mas...|Com esse equipamento, fico um tanto preocupado.|Há um mascate aí fora. Preparem-se bem com ele.|Quando estiverem prontos, vão para a caverna a sudeste.|Eu vou na frente e espero vocês lá.
+2684 1>Ué?|5>O que foi, {1}?|1>(O <8:32>...)|(O <8:32> que ganhei no calabouço sumiu!)|(Será que deixei cair?)|(Onde será que perdi?)
+2742 2>Aconteceu alguma coisa, {1}?
+276e 1>Ah, n-não...|Não é nada. Vamos!
+27aa ???>Você está bem?
+27c2 1>Onde estou...?|???>Você está na minha casa.
+27fa ???>Eu me chamo Trinicus D. Morrison.|1>Eu... fui envenenado...|Foi o senhor que me salvou?|Morrison>Bem, pode-se dizer que sim.|1>Muito obrigado!|Morrison>Você é {1}, certo?|Soube por alguém da sua amizade.|A moça também me contou como vocês chegaram até aqui.|Acho que entendo bem a situação.
+299e 2>{1}, você acordou?
+29c8 2>Que bom...<5:10> <5:ffff>|Morrison>Agradeça muito a esta moça.|Com esses bracinhos, ela carregou você até aqui.
+2a62 2>Senhor Morrison...!/Não diga isso...
+2a92 1>Obrigado... {2}.
+2ab4 2>Não foi nada...
+2ace 2>Ah, bem... {1}...|Coma isto para recuperar as forças.
+2b1c 1>Que gostoso!|{2}, isto está uma delícia!|Você me ensina a fazer?
+2b8a Você aprendeu a cozinhar chawanmushi (pudim salgado de ovos).
+2bc0 2>E isto também é para você.
+2be4 Você obteve <8:9e>.<6:0>|1>O que é isto?|2>Acho que vai ser útil.
+2c3e Morrison>{1}, que tal respirar um pouco de ar puro lá fora para se distrair?
+2c8a 1>Ah, sim.

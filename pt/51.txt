@@ -1,0 +1,59 @@
+02fc 1>O que será isto?|2>Sinto um poder misterioso...|5>Vamos levar, por via das dúvidas.|1>É, pode ser útil para alguma coisa.|Vou guardar com cuidado.
+03ce Você obteve <8:33>.
+03ee 1>Parece que dá para mover esta estátua.|Ué?|Ela se mexeu agora mesmo...?
+0446 Você recuperou <8:33>.
+0466 Há uma alavanca./Quer puxá-la?
+0490 Quer mover a tampa do caixão?
+04b2 Você obteve <8:151>.
+04d2 Você obteve <8:8e>.
+04f2 Você obteve <8:92>.
+0512 Você obteve <8:11e>.
+0532 Você obteve <8:8d>.
+0552 1>Está bem fechada...|Parece selada por um poder misterioso...
+05ac 1>Não abre?!|O que será este lugar...?
+05e6 "Que ninguém entre aqui"
+05fc 1>Esta porta...|Não tem maçaneta nem fechadura.|Será que abre de algum jeito especial?
+065a 1>O que é isto?
+067c 1>M-mas o que é isso?|Está flutuando...|Que legal!|5>...
+06e0 Morrison>As suas tramas acabam aqui!/Mars Uldor!!|Mars>Hum, você veio até aqui só para assistir...|Olhe, seus companheiros também chegaram.
+0782 Morrison>Vocês...|Eu avisei para não virem!
+07c4 Morrison>Essa não!!|Mars>Hahaha! Que idiotas...
+0806 5>O q-que é isso?|Mars>Contemplem! É o retorno do antigo rei!|1>O quê?!|Mars>Bem, vou contar a vocês, como lembrança para levarem ao outro mundo...
+0896 Mars>A Guerra de Valhalla...|Vocês devem conhecer essa guerra de cem anos atrás...|Um rei mostrou poder esmagador contra a aliança das duas maiores nações da época.|O nome dele era Dhaos!!|Mas até ele acabou derrotado por certos aventureiros.|Morrison>Sei disso.|Tenho nas veias o sangue desses aventureiros.|1>?!|Morrison>E não sou só eu.|{1}, você e esta moça...|...também descendem de quem lutou contra Dhaos.
+0a9a 1>Eu?|2>Eu também?!|Morrison>Não atacaram vocês por acaso.|Foi por causa de um antigo destino que nos liga a Dhaos.|E este homem tramou o retorno dele por pura ganância.|Não é mesmo...?/Mars Uldor, ex-comandante dos Cavaleiros de Euclid!|Mars>Hum... O retorno de Dhaos já estava escrito! Ninguém pode impedi-lo!|1>...|5>Cala a boca!
+0c46 5>Dhaos, destino... Eu não quero nem saber disso!|Você...<5:10>|<5:ffff>Você matou a Ami!! É só isso que me importa!|Mars>Seus tolos! É tarde demais!
+0d1c Mars>Ooh...<5:10>|<5:ffff>Este é Dhaos, o antigo rei!|Dhaos, antigo rei, ouça as minhas ordens!|Meu nome é Mars...<5:10>|<5:ffff>Mars Uldor...|Dhaos>Hehehe... Um tolo que nem notou os fios do destino que o moviam.
+0e36 Mars>Do que está falando?!|Eu quebrei o selo, eu sou o seu mestre!!|Dhaos>Fui eu quem fez você matar aqueles que me selaram e tomar a chave do selo...|Quer que eu refresque a sua memória?|O que houve quando você veio aqui, há três meses...
+0f58 Mars>B-bobagem!!
+0f76 Morrison>Cuidado, desviem!!
+0f98 Mars>O quê?!
+0fae Dhaos>Você já não me serve mais.
+0fd4 Mars>A-aaaaaah!!!!
+0ff6 Dhaos>Humanos que só pensam em si, sem conhecer o grave destino que carrego...|E os descendentes daqueles que me selaram...
+1098 Dhaos>Vocês aí!!
+10b4 Dhaos>Eu jamais os perdoarei.
+10da Morrison>Espadas não podem derrotá-lo!|Vou usar uma arte sagrada para mandar vocês a um certo lugar.|Lá, aprendam como derrotá-lo!|É a única saída!!
+1192 1>Como assim?!|Morrison>Não há tempo para explicar!!|E levem este livro...|1>Mas isto...?!|Morrison>Continuem o que Miguel e Maria deixaram!!|Conto com vocês...
+1272 Dhaos>Hehehe...<5:20> <5:ffff>Morram!
+1294 5>Droga, não vai dar tempo!!
+12b8 1>{5}!!|2>{5}!!
+12e4 Morrison>{5}, aguente firme!
+1306 1>Ah!!
+131c 1>Deixei cair o <8:33>...
+1348 Tristan>Até que enfim!|Morrison já entrou no mausoléu, lá no fundo.|Não baixem a guarda!|1>Certo!|Tristan>Muito bem.|Antes de você ir, um presente de despedida.|Vou ensinar o que é uma técnica secreta...|1>Técnica secreta?|Tristan>Isso mesmo...|Você já concluiu a terceira lição?|1>Já, e há pouco terminei a quarta.|Tristan>Ora...|Então logo vai conseguir.|Ouça bem.|A técnica secreta nasce da união de duas técnicas...|É preciso treinar a mente e o corpo todos os dias.|E levar as duas técnicas ao limite. Só então se consegue usá-la.|1>...|Na teoria, eu entendi...|Tristan>Por ora, basta guardar isso na memória.|Junte a Lâmina Demoníaca com os Chutes da Andorinha...|...e terá <9:93>.|1>Será que eu consigo dominar uma técnica secreta?|Tristan>Ora, Miguel já a dominava aos catorze anos.|Confie no seu sangue...|E como diz o ditado: os grandes talentos demoram a florescer!|1>...|Entendi.|Tristan>Boa sorte!
+1848 {1} aprendeu <9:93>.
+186c {1} recebeu o título "<9:182>".
+1896 Guardião do Tesouro>Este tesouro não será seu!
+18c2 1>Ah!!|Essa não...|Caiu no andar de baixo...
+190e ???>S-seus malditos!!
+1930 ???>Por que estão aqui?!
+1956 ???>Pareeeeeem!!!/Nãããããããão!!!
+1982 ???>Com isto...
+19a0 ???>...termina a missão que a minha família herdou por gerações.
+19e0 Dhaos>Aquele brilho era a luz de um salto no tempo.|Responda...|Para onde os mandou?|Morrison>Acha que eu vou contar?!|Dhaos>Atrevido...|Não sei para que época os mandou...|Mas você ainda é fraco demais: nem consegue transportar a si mesmo.|Morrison>...|Droga!!|Dhaos>Hehehehe...|Apodreça neste lugar!!
+1b74 Dhaos>V-vocês?!|Morrison>Oh...|5>{1}...|1>Não vou deixar você fazer o que quiser com meus companheiros nem com o mundo!!|Dhaos>Hum, é o que eu quero.|Tenho uma missão que preciso cumprir!!|Não posso cair em um lugar como este!!
+0000 Tristan>Os grandes talentos demoram a amadurecer.|A propósito, {1}, não há momentos em que você quer que alguém do grupo use uma técnica?
+0076 Tristan>Para essas horas, basta combinar antes qual técnica deve ser usada.
+00dc Os atalhos de técnica servem para pedir a mesma técnica várias vezes a alguém do grupo.|No menu Técnicas, durante a luta, aperte um botão de atalho (normalmente <9:207> ou <9:208>) para registrar a técnica.|Se ela precisar de alvo, escolha o alvo também.|Depois, na luta, aperte o botão de atalho e a técnica será usada assim que for possível.
+023e Tristan>Por mais forte que seja, um espadachim não vence sozinho.|Só juntando forças com os companheiros é que se luta de verdade.
+02d0 Tristan>Em tudo na vida, nada de arrogância.

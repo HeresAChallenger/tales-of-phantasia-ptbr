@@ -1,0 +1,25 @@
+1 Hambúrguer
+2 Bolinho de Arroz
+3 Charuto de Repolho
+4 Pudim de Ovo
+5 Sushi
+6 X-Burger
+7 Rabanada
+8 Sanduíche
+9 Espaguete Napolitano
+10 Carne Poêlé
+11 Suco de Frutas
+12 Sashimi
+13 Carne com Batatas
+14 Bife
+15 Pescatore
+16 Gratinado
+17 Cozido de Carne
+18 Cozido de Peixe
+19 Ensopado de Carne
+20 Taça de Frutas
+21 Arroz com Curry
+22 Ponche de Frutas
+23 Salada de Legumes
+24 Arroz Hayashi
+25 Oden com Missô
